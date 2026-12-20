@@ -149,3 +149,7 @@ Added [Gorbach et al. (2006)](papers/sgw-2006-3027.md) and revised the [comparis
 ## 2026-12-20 · Reading a former vent in quartzose sinter
 
 Added [Lynne (2013)](papers/sgw-2013-19079.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish evidence of a former vent from evidence of present flow.
+
+## 2026-12-20 · Checking for acid residue before mapping a spring
+
+Added [Cook et al. (2001)](papers/sgw-2001-132.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish acid-leached residue from spring sinter before reconstructing surface flow.
