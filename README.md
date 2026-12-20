@@ -2,7 +2,7 @@
 
 [Start reading](wiki/index.md) · [Rate comparison](wiki/concepts/throughput.md) · [Editorial instructions](AGENTS.md)
 
-Awaiting review · [1,000 general geothermal papers](review/general-geothermal.md) · [467 silica and superhot resource candidates](review/README.md)
+Awaiting review · [1,000 general geothermal papers](review/general-geothermal.md) · [466 silica and superhot resource candidates](review/README.md)
 
 The pilot compares two published software papers. The shared synthesis identifies a missing benchmark. Source records live separately from the public notes.
 

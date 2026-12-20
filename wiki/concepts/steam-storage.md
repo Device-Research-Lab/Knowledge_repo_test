@@ -43,3 +43,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## Where leaching preceded mineral filling
 
 [Sternfeld and Walters (1989)](../papers/sgw-1989-2582.md) (pp. 2–6, Table I and Fig. 3) infer acid attack before filling of cavities and again after boiling. The later [Moore et al. (1998)](../papers/sgw-1998-359.md) study (pp. 1–3, Fig. 3 and pp. 7–8) cites the same 15-of-19 survey, then identifies corrosion within a growing quartz crystal at SB-15-D. That internal surface adds evidence for interrupted growth at one site. The repeated well count supplies no second survey, and correlating individual dissolution episodes still requires matching vein generations.
+
+## Gas origin and the trigger for boiling
+
+[Truesdell et al. (1994)](../papers/sgw-1994-2386.md) (pp. 2–4, Table 2 and Fig. 3) add evidence for a magmatic noble gas source to [Truesdell’s heating proposal](../papers/sgw-1991-2313.md) (pp. 3–4). [Allis and Shook (1999)](../papers/sgw-1999-272.md) (pp. 3–5, Fig. 4) generate steam by dilation without venting in a pure-water model. That calculation leaves noble gas retention untested. To separate the mechanisms, compare gas supply and loss through time under both histories, accounting for injected water before treating spatial gradients as original reservoir boundaries.

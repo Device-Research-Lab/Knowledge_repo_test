@@ -125,3 +125,7 @@ Added [Moore (1992)](papers/sgw-1992-2288.md) and revised the [comparison](conce
 ## 2026-12-20 · Where leaching preceded mineral filling
 
 Added [Sternfeld and Walters (1989)](papers/sgw-1989-2582.md) and revised the [comparison](concepts/steam-storage.md) to distinguish quartz fraction from net silica addition.
+
+## 2026-12-20 · Gas origin and the trigger for boiling
+
+Added [Truesdell et al. (1994)](papers/sgw-1994-2386.md) and revised the [comparison](concepts/steam-storage.md) to distinguish magmatic noble gases from the origin of bulk steam.
