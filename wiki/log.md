@@ -361,3 +361,7 @@ Added [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) and revised the [compa
 ## 2026-12-20 · Can the Newberry model assign permeability to an intrusion?
 
 Added [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a mapped intrusion from a tested interval with a permeability estimate.
+
+## 2026-12-20 · What could the Newberry stress survey predict?
+
+Added [Cladouhos et al. (2011)](papers/sgw-2011-7253.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish regional extension inferred from surface traces from stress at the fluid entry zone.

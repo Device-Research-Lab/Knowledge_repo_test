@@ -71,3 +71,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Can the Newberry model assign permeability to an intrusion?
 
 [Mark-Moser et al. (2016)](../papers/sgw-2016-26476.md) (pp. 4–6, Fig. 3 and §3.2) place wells 23-22 and 55-29 in a shared geological model. [Spielman and Finger (1998)](../papers/sgw-1998-375.md) (pp. 25–26, Fig. 7) derive 0.26 mD for 23-22 assuming intake across 3,089 ft of slotted liner. Assigning that value to the intrusion at 55-29 would extend a well-specific average across an uncertain geological boundary. Register the actual intake depths against the model using a common elevation datum and test the contact at 55-29 independently.
+
+## What could the Newberry stress survey predict?
+
+[Cladouhos et al. (2011)](../papers/sgw-2011-7253.md) (pp. 4–7, Figs. 2 and 5, Discussion) infer east–west extension from surface traces. Their images stop above the suspected intake, leaving the local slip direction unresolved. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 2–3, §2.1 and pressure plots) reproduce roughly fourfold injection rate growth over two weeks using a shear model driven by changing wellhead pressure. A rate history can constrain the hydraulic response without identifying which fracture set slipped. To test the surface inference, compare depth-resolved failure orientations with the mapped strikes at the same site.
