@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:27926",
+  "version": "Published proceedings PDF",
+  "title": "The Flow Path of Geothermal Fluid Identification and the Reservoir Temperature Evaluation in Geothermal Area of Ilan, Taiwan",
+  "authors": [
+    "Ching-Huei Kuo",
+    "Chia-Mei Liu",
+    "Chia-Jung Chiang",
+    "Yu-Wei Tsai"
+  ],
+  "year": 2017,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2017/Kuo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-212",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=27926",
+  "sha256": "0c056fadc8a845c66f97246a48977994510a4cc720f4613c4d977706c398a08a",
+  "archive_authors": "Ching-Huei KUO, Chia-Mei LIU, Chia-Jung CHIANG, Yu-Wei TSAI",
+  "archive_title": "The Flow Path of Geothermal Fluid Identification and the Reservoir Temperature Evaluation in the Geothermal Area of Ilan, Taiwan"
+}

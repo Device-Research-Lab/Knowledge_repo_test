@@ -77,3 +77,7 @@ Added [Chen et al. (2016)](papers/sgw-2016-26396.md) and revised the [comparison
 ## 2026-12-20 · Match the samples before interpreting a temperature change
 
 Added [Liu et al. (2017)](papers/sgw-2017-27935.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish vein growth stages from host minerals.
+
+## 2026-12-20 · Test equilibrium before ranking sites
+
+Added [Kuo et al. (2017)](papers/sgw-2017-27926.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish field temperatures from modeled equilibria.

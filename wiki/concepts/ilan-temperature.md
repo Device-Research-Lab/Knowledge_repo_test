@@ -15,3 +15,7 @@ A borehole probe samples present conditions at a known depth. Water chemistry ca
 ## Match the samples before interpreting a temperature change
 
 [Liu et al. 2017](../papers/sgw-2017-27935.md) (pp. 1–4) group four intervals as Type II. One overlaps the 797.72–797.90 m interval in [Chen et al. 2016](../papers/sgw-2016-26396.md) (pp. 3–5). The later interpretation of a hotter event and the earlier 238.3 °C calcite value cannot be compared as two independent estimates of one event. The upper interval also ends at 749.59 m in Liu (p. 1) and 759.59 m in Chen (p. 4). Resolve specimen IDs and the growth zone of each inclusion before combining them.
+
+## Test equilibrium before ranking sites
+
+[Kuo et al. 2017](../papers/sgw-2017-27926.md) (pp. 3–6) find dispersed mineral intersections in the plain. [Liu et al. 2015](../papers/sgw-2015-20546.md) (pp. 2, 5) require equilibrium and no mixing when converting silica to temperature. The 113 °C IP-02 estimate exceeds the 96 °C upper bound of the later plain estimates. That gap cannot establish bias in either method without verifying that the same intake, date and fluid were used. Recalculate both estimates from one aliquot and compare against an independent log.
