@@ -229,3 +229,7 @@ Added [Horton et al. (2012)](papers/sgw-2012-8279.md) and revised the [compariso
 ## 2026-12-20 · A pressure fit leaves the location of damage open
 
 Added [Arkan et al. (2002)](papers/sgw-2002-4.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish pressure history matches from independently located calcite deposits.
+
+## 2026-12-20 · Changing storage shifts the inferred permeability
+
+Added [Akin (2012)](papers/sgw-2012-8214.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted pressure-test permeability from the simulated fracture permeability map.

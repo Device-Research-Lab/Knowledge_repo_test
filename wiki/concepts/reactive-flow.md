@@ -89,3 +89,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A pressure fit leaves the location of damage open
 
 [Arkan et al. (2002)](../papers/sgw-2002-4.md) (PDF pp. 2–5, Eq. 2 and Tables 2–4) fit the same Kizildere KD-6 test with permeabilities spanning nearly sevenfold. Their interporosity parameter also depends on well radius. [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–6, Figs. 6–7) checked clearance, recovered calcite and compared deep inflow after broaching Ngatamariki NM5. That combination separates two contributors to decline. A fractional change in fitted permeability cannot establish the fraction of production recoverable by cleaning without comparable clearance and inflow data.
+
+## Changing storage shifts the inferred permeability
+
+[Akin (2012)](../papers/sgw-2012-8214.md) (PDF pp. 4–5, Fig. 1) increased the late permeability estimate by about 24% by changing the storage treatment for one simulated buildup. [Arkan et al. (2002)](../papers/sgw-2002-4.md) (PDF p. 4, Tables 2–3) obtained 38.9–264 mD for one KD-6 field test by changing several assumptions together. Both comparisons show sensitivity to the fit. The simulation supplies no correction factor for KD-6 because the field fits also change fracture and boundary descriptions. Would the spread persist with measured storage and the same boundary model across fits?

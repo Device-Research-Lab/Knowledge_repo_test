@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Akin (2012)](papers/sgw-2012-8214.md) — Can changing wellbore storage mask the pressure response to calcite?
 - [Arkan et al. (2002)](papers/sgw-2002-4.md) — Can pressure tests locate calcite damage after reaming at Kizildere?
 - [Horton et al. (2012)](papers/sgw-2012-8279.md) — What does Ngatamariki vein calcite reveal about earlier fluids?
 - [Allan et al. (2019)](papers/sgw-2019-28978.md) — How much calcite can accumulate before NM12 flow visibly declines?
