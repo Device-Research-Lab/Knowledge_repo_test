@@ -81,3 +81,7 @@ Added [Liu et al. (2017)](papers/sgw-2017-27935.md) and revised the [comparison]
 ## 2026-12-20 · Test equilibrium before ranking sites
 
 Added [Kuo et al. (2017)](papers/sgw-2017-27926.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish field temperatures from modeled equilibria.
+
+## 2026-12-20 · Separate local dilution from deep recharge
+
+Added [Chou et al. (2020)](papers/sgw-2020-29233.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish rainfall responses at springs and artesian outlets.

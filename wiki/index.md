@@ -33,6 +33,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## [Which temperature does an Ilan sample record?](concepts/ilan-temperature.md)
 
+- [Chou et al. (2020)](papers/sgw-2020-29233.md) — How quickly does rainfall change thermal water in Ilan?
 - [Kuo et al. (2017)](papers/sgw-2017-27926.md) — How tightly do mineral equilibria constrain Chingshui temperatures?
 - [Liu et al. (2017)](papers/sgw-2017-27935.md) — Was the later calcite episode hotter?
 - [Chen et al. (2016)](papers/sgw-2016-26396.md) — Which inclusions give the highest temperatures at HongTsaiLing?

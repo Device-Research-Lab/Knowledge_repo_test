@@ -19,3 +19,7 @@ A borehole probe samples present conditions at a known depth. Water chemistry ca
 ## Test equilibrium before ranking sites
 
 [Kuo et al. 2017](../papers/sgw-2017-27926.md) (pp. 3–6) find dispersed mineral intersections in the plain. [Liu et al. 2015](../papers/sgw-2015-20546.md) (pp. 2, 5) require equilibrium and no mixing when converting silica to temperature. The 113 °C IP-02 estimate exceeds the 96 °C upper bound of the later plain estimates. That gap cannot establish bias in either method without verifying that the same intake, date and fluid were used. Recalculate both estimates from one aliquot and compare against an independent log.
+
+## Separate local dilution from deep recharge
+
+[Chou et al. 2020](../papers/sgw-2020-29233.md) (pp. 3–7) report rain sensitivity at natural outlets. That finding qualifies the [Chingshui equilibrium interpretation](../papers/sgw-2017-27926.md) (pp. 5–6). A field-wide cluster can coexist with short-lived dilution at individual sites. Compare natural and artesian outlets separately and match dates to rainfall. The [Tuchang survey](../papers/sgw-2023-35626.md) (pp. 1–2) overlaps part of the monitoring period. Match sample codes before treating the two surveys as independent evidence for [carbonate control](carbonate-control.md).
