@@ -15,3 +15,9 @@ A retained sol may be used directly [Potapov 2016](../papers/sgw-2016-26505.md) 
 **Proposed comparison.** At matched feed and residual dissolved silica, measure electricity per kilogram of dry recovered silica, membrane replacement and the remaining [scaling burden](scale-diagnosis.md). Include solids discarded during cleaning. Do those losses reverse the preferred route?
 
 [Research index](../index.md)
+
+## Which stream sets the product specification?
+
+At [Mammoth Lakes](../papers/osti-894007.md) (pp. 4–6, Table 1), concentration preceded the choice between slurry and precipitate. This adds an upstream constraint to the [ceramic filtration comparison](../papers/sgw-2007-5065.md) (p. 7). Changing the membrane feed changes which particles reach the separator. The 600–900 ppm operating range proposed at Mammoth cannot be divided directly by 250 mg/L to infer recovery. Confirm the ppm basis, obtain density for mass-to-volume conversion and measure both outlet flows and silica concentrations.
+
+For the solid product, a rinse raised the reported silica fraction while leaving measurable arsenic. Require a trace-element specification alongside surface area and a mass balance across rinsing before comparing saleable yield. The composition table gives no uncertainty for the difference between rinses. [Bourcier et al., pp. 5–6](../papers/osti-894007.md)

@@ -15,3 +15,9 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 **Test to run.** Track dissolved, suspended and attached silica separately at the inlet and outlet of a section with known residence time. Can the particle pulse be detected before pressure loss begins? Compare [field interventions](scale-diagnosis.md) and [intentional particle removal](silica-recovery.md).
 
 [Research index](../index.md)
+
+## Why a cooler outlet can still need cleaning
+
+[Downs et al.](../papers/osti-886849.md) (p. 1, Fig. 8) found scale in the 280 °C tubing and none in the 65 °C exchanger. [Bohlmann et al.](../papers/osti-7096233.md) (pp. 8, 12–13) saw deposits at both ends of their cooling train, with softer material at the cold end. The cold sections give different answers to a practical question about where to inspect.
+
+The quartz calculation follows dissolved concentration with an area-to-volume term. The glass train collected solids, including material the authors attribute to settling during shutdowns. A deposit can therefore mark a collection point even when local crystal growth is slow. To test that interpretation, measure suspended solids across each section during steady flow and restart. Compare retained mass per wetted area per exposure time separately from the time needed for cleaning. Neither a visual observation nor minutes in a cleaning bath supplies that mass flux. [Downs, pp. 1, 4](../papers/osti-886849.md) · [Bohlmann, pp. 8, 13](../papers/osti-7096233.md)

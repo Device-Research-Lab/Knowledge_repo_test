@@ -29,3 +29,7 @@ Added 100 papers from 1975–2026. Separated laboratory reaction data from reser
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md) · 12 papers
 
 [Home](index.md)
+
+## 2026-12-20 · Silica deposition and recovery
+
+Added [Downs](papers/osti-886849.md), [Bohlmann](papers/osti-7096233.md) and [Bourcier](papers/osti-894007.md). The [kinetics comparison](concepts/silica-kinetics.md) distinguishes growth from settling and cleaning time. The [recovery comparison](concepts/silica-recovery.md) separates concentration, yield and product purity.

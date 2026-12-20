@@ -19,6 +19,12 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [What must survive drilling and completion?](concepts/superhot-wells.md)
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md)
 
+## Silica experiments and product recovery
+
+- [Downs et al. (1976)](papers/osti-886849.md) — Where quartz deposits during cooling
+- [Bohlmann et al. (1977)](papers/osti-7096233.md) — How cooling changes the tenacity of silica scale
+- [Bourcier et al. (2006)](papers/osti-894007.md) — Concentrating dilute brine for two silica products
+
 ## Superhot geothermal systems and silica
 
 [From a superhot well to silica on a wall](concepts/superhot-silica.md) follows pressure, phase and particle transport.

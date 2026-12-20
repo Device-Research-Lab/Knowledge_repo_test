@@ -4,15 +4,18 @@
 
 ## Silica and superhot resources
 
-[Browse 500 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (427) and OSTI (73). The 500 PDFs span 4,991 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
+[Browse 497 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (427) and OSTI (70). The remaining PDFs span 4,961 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
 
 ## Where to start
 
-The first 82 titles match the silica or superhot resource vocabulary. Start with these questions and use the linked PDF pages to check the authors' conclusions.
+The first 79 titles match the silica or superhot resource vocabulary. Start with these questions and use the linked PDF pages to check the authors' conclusions.
 
 - [Menengai silencer deposits, p. 8](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Auko.pdf#page=8) — Which measurements distinguish the two deposits? Can solid composition establish a rate of deposition?
 - [Silicic acid polymerization, p. 7](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2024/Juhri.pdf#page=7) — How do the authors distinguish polymerization from adsorption? What could confound the relationship with iron?
-- [Dynamic loop testing, p. 10](https://www.osti.gov/servlets/purl/7096233#page=10) — How did the authors assess adhesion? How would a change in temperature affect comparisons between tests?
+
+## Citation hold
+
+OSTI 15013195 remains queued. The preprint requests author permission before citation (PDF p. 2). Check for a published version or permission before using its results.
 
 ## Using the CSV
 
