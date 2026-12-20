@@ -137,3 +137,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Check the iron source before fitting permeability loss
 
 [Potter et al. (1980)](../papers/sgw-1980-3505.md) (pp. 317–320, Fig. 1) measured partial recovery after interrupting flow in a steel system. Their $K/K_0$ uses a room-temperature baseline. [Tsypkin (2008)](../papers/sgw-2008-5268.md) (p. 2, Fig. 1 and permeability relation) assigns $k_2/k_0$ to a brine zone according to the fraction of pore space filled by salt. The sandstone curves give no solid volume fraction, and the suspected iron source lies upstream. Measure retained solid volume and its location under matched fluid and temperature conditions before fitting a salt model to a permeability decline.
+
+## Calcite supersaturation can accompany aragonite deposition
+
+[Stănăşel et al. (2000)](../papers/sgw-2000-259.md) (pp. 2–4, Figs. 2 and 4) found aragonite at Bors despite a wellhead calcite index above one. [Stănăşel et al. (2002)](../papers/sgw-2002-53.md) (pp. 3–4, Figs. 4 and 6 and conclusions) report an index above one at Felix and identify calcite in the pipes. The shared threshold indicates a driving force for calcite precipitation. It cannot select the carbonate crystal structure that will accumulate. Compare local plate temperatures, gas loss and saturation with respect to both phases before attributing the difference to water composition.

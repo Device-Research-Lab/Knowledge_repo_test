@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:259",
+  "version": "Published proceedings PDF",
+  "title": "Scaling Problems Recorded at Geothermal Wells from Bors and Sacuieni, Romania",
+  "authors": [
+    "Oana Stănăşel",
+    "Ludovic Gilau",
+    "Alina Tarcă",
+    "Vasilica Merca"
+  ],
+  "year": 2000,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2000/Stanasel.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 25th Workshop, SGP-TR-165, PDF pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=259",
+  "sha256": "8abc52211bee448b9930a87dc1721d67d6699f83032e45d654ced5f91dcae69c",
+  "archive_authors": "Oana Stanasel, Ludovic Gilau, Alina Tarca, Vasilica Merca",
+  "archive_title": "SCALING PROBLEMS RECORDED AT GEOTHERMAL WELLS FROM BORS AND SACUIENI, ROMANIA"
+}

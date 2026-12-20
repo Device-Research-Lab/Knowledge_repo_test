@@ -119,6 +119,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Stănăşel et al. (2000)](papers/sgw-2000-259.md) — What grew on the Bors and Sacuieni test plates?
 - [Potter et al. (1980)](papers/sgw-1980-3505.md) — Could the plumbing explain permeability loss in hot sandstone?
 - [Tsypkin (2008)](papers/sgw-2008-5268.md) — Where can salt accumulate as injected brine boils?
 - [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) — When does slower injection vaporize more of each kilogram?

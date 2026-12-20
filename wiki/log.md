@@ -305,3 +305,7 @@ Added [Tsypkin (2008)](papers/sgw-2008-5268.md) and revised the [comparison](con
 ## 2026-12-20 · Check the iron source before fitting permeability loss
 
 Added [Potter et al. (1980)](papers/sgw-1980-3505.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish flow-dependent iron fouling from a direct temperature effect on quartz sandstone.
+
+## 2026-12-20 · Calcite supersaturation can accompany aragonite deposition
+
+Added [Stănăşel et al. (2000)](papers/sgw-2000-259.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a calcite saturation prediction from the aragonite identified at Bors.
