@@ -19,3 +19,7 @@ Even saturation indices need translation. [Olkaria](../papers/sgw-2024-36472.md)
 ## A discriminating test
 
 Split one water between inert and steel surfaces, vary iron independently and hold pH, temperature and residence time fixed. Measure filtered and unfiltered iron, silica and aluminum alongside coupon mass, composition and steel loss. Report retained silica per wetted area per time with replicate uncertainty. This would connect [batch kinetics](silica-kinetics.md) to [equipment diagnosis](scale-diagnosis.md) without assuming that every missing milligram reached the wall.
+
+## Aluminum inventory during feldspar replacement
+
+[Moller et al. (2007)](../papers/sgw-2007-5098.md) (pp. 4–5, Figs. 5–7) show how potassium transfer can accompany low equilibrium total aluminum in a feldspar system at 100 °C. [Olkaria](../papers/sgw-2024-36472.md) (pp. 3–4, 7–8) tracks reactive aluminum passing a 0.45 µm filter at 85 °C. A decrease in that fraction alone cannot diagnose feldspar exchange. Comparing with the model requires a dissolved total, speciation and a solvent mass basis. For volume-based assays obtain density and water mass fraction. Even after conversion, a time series needs independent evidence of equilibration and mineral identity.

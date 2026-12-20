@@ -137,3 +137,7 @@ Added [Potapov et al. (2009)](papers/sgw-2009-5546.md) and revised the [comparis
 ## 2026-12-20 · Checking a silica-derived depth against well temperatures
 
 Added [Kuo et al. (2015)](papers/sgw-2015-20539.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish tabulated heat flow from the estimate obtained with the printed equation.
+
+## 2026-12-20 · Aluminum inventory during feldspar replacement
+
+Added [Moller et al. (2007)](papers/sgw-2007-5098.md) and revised the [comparison](concepts/metals-in-silica.md) to distinguish equilibrium total aluminum from time-dependent reactive aluminum loss.

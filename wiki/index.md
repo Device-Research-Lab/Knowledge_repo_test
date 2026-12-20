@@ -72,6 +72,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 [How to interpret iron and aluminum measurements](concepts/metals-in-silica.md) compares deposit chemistry, filtered water and model predictions.
 
+- [Moller et al. (2007)](papers/sgw-2007-5098.md) — Can feldspar replacement leave little aluminum in solution?
 - [Auko et al. (2025)](papers/sgw-2025-37963.md) — Why is Menengai silencer scale rich in iron?
 - [Wanyonyi et al. (2024)](papers/sgw-2024-36472.md) — How fast does silica leave the filtrate at Olkaria?
 - [Juhri et al. (2024)](papers/sgw-2024-36364.md) — Can water chemistry predict silica loss in a batch test?
