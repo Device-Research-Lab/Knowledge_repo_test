@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:27905",
+  "version": "Published proceedings PDF",
+  "title": "Enhancement of Silica-Enthalpy Mixing Model to Predict Enthalpy of Geothermal Reservoir",
+  "authors": [
+    "Jodhi P. Giriarso",
+    "M. Husni Thamrin",
+    "Eben Ezer Siahaan"
+  ],
+  "year": 2017,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2017/Giriarso.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-212",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=27905",
+  "sha256": "2e718912f345db29f0ae9222f42ba5d5b58d8183c9db7b0e29f0d8620c937460",
+  "archive_authors": "Jodhi P. GIRIARSO, M. Husni THAMRIN, Eben Ezer SIAHAAN",
+  "archive_title": "Enhancement of Silica-Enthalpy Mixing Model to Predict Enthalpy of Geothermal Reservoir"
+}

@@ -21,6 +21,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## Reservoir chemistry and mixing
 
+- [Giriarso (2017)](papers/sgw-2017-27905.md) — Can a spring constrain reservoir enthalpy at Ulubelu?
 - [Truesdell (1979)](papers/sgw-1979-3548.md) — Can wellhead chemistry conceal aquifer boiling?
 
 ## Field tests and mapping

@@ -45,3 +45,7 @@ Compared [Río Perlas](papers/sgw-2018-28149.md), [Klausturholar](papers/sgw-200
 ## 2026-12-20 · Check the boiling front before interpreting silica loss
 
 Added [Truesdell (1979)](papers/sgw-1979-3548.md) and revised the [comparison](concepts/reactive-flow.md) to address can wellhead chemistry conceal aquifer boiling.
+
+## 2026-12-20 · Distinguish mixing from mineral removal
+
+Added [Giriarso (2017)](papers/sgw-2017-27905.md) and revised the [comparison](concepts/reactive-flow.md) to address can a spring constrain reservoir enthalpy at Ulubelu.

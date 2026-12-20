@@ -21,3 +21,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Check the boiling front before interpreting silica loss
 
 [Truesdell](../papers/sgw-1979-3548.md) (pp. 1–3, Fig. 1) explains why residual water can become supersaturated even when bulk chloride at a common separation pressure stays unchanged. [Downs et al.](../papers/osti-886849.md) (p. 1) observed scale in hot tubing but none in a cooler exchanger with longer residence. Together they motivate measuring pressure and residence time along the flow path. A decrease in dissolved silica alone cannot locate a restriction or quantify a permeability change. Compare paired phases at matched separator pressure before attributing the signal to quartz left in the rock.
+
+## Distinguish mixing from mineral removal
+
+[Giriarso et al.](../papers/sgw-2017-27905.md) (pp. 3–5) use a silica balance to reconstruct the hot component. [Truesdell](../papers/sgw-1979-3548.md) (pp. 2–3) describes a way that balance can fail even when both fluid phases reach the well. Boiling can raise the residual liquid concentration while quartz deposition removes dissolved silica. Before fitting a dilution line, reconstruct the total discharge from measured phase fractions and silica in each phase. A missing solids inventory leaves the original silica concentration uncertain.
