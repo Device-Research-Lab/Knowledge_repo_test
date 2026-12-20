@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "name": "Lab Literature Wiki",
+  "alias": "lab-wiki-oauth",
+  "description": "Search DRL research literature and retrieve wiki pages and sources.",
+  "transport": "streamable-http",
+  "url": "https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp",
+  "auth": {
+    "type": "oauth",
+    "issuer": "https://drl-mcp-auth-1504794036.drlab-mit.workers.dev",
+    "scopes": [
+      "wiki:read"
+    ]
+  },
+  "tools": [
+    "search_wiki",
+    "get_page",
+    "get_source"
+  ],
+  "verification": {
+    "tool": "search_wiki",
+    "arguments": {
+      "query": "throughput",
+      "limit": 1
+    }
+  }
+}
