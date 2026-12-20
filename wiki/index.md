@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Quinao et al. (2017)](papers/sgw-2017-27971.md) — Why did clearing calcite restore only part of NM5 output?
 - [Akin et al. (2015)](papers/sgw-2015-20482.md) — How far above gas breakout does calcite reach saturation at Kizildere?
 - [Wamalwa (2015)](papers/sgw-2015-20597.md) — How reliably can pressure surveys locate calcite risk at Olkaria Domes?
 - [Chauhan et al. (2022)](papers/sgw-2022-35384.md) — Can an existing calcite constriction concentrate flashing at Svartsengi?

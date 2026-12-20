@@ -213,3 +213,7 @@ Added [Wamalwa (2015)](papers/sgw-2015-20597.md) and revised the [comparison](co
 ## 2026-12-20 · First bubbles can precede calcite saturation
 
 Added [Akin et al. (2015)](papers/sgw-2015-20482.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish first gas formation from modeled calcite saturation and observed wall growth.
+
+## 2026-12-20 · Removing calcite tests how much decline the blockage explains
+
+Added [Quinao et al. (2017)](papers/sgw-2017-27971.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish confirmed NM5 blockage from the unexplained reduction in deep inflow.

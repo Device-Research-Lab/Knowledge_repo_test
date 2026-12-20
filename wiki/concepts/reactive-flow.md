@@ -73,3 +73,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## First bubbles can precede calcite saturation
 
 [Akin et al. (2015)](../papers/sgw-2015-20482.md) (pp. 4–7, Figs. 3–6 and Table 2) separate first gas formation at 998.8 m from predicted calcite saturation near 920 m in one Kizildere well. The separator chemistry checks an endpoint. [Wamalwa (2015)](../papers/sgw-2015-20597.md) (pp. 2–4, Figs. 1–2) also finds deeper breakout at higher discharge at Olkaria, but the plotted pressure crossings alone give no saturation interval. The Kizildere flow sweep used simulated profiles while Olkaria plots survey curves. Transferring the 80 m difference would require local carbonate chemistry and pressure and temperature profiles at matched rates. Where does a repeat diameter log first show growth relative to both predicted depths?
+
+## Removing calcite tests how much decline the blockage explains
+
+[Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–7, Figs. 6–8) identify calcite in NM5 and report partial recovery after broaching. The deep inflow deficit persisted despite renewed clearance. [Akin et al. (2015)](../papers/sgw-2015-20482.md) (pp. 4–6, Figs. 3–5) predict a saturation crossing above first gas formation at Kizildere. NM5 provides mineral identification near flashing, but the tool stop gives no precise distance between the first bubble and initial deposition. Pairing mineral recovery with repeat inflow logs helps separate a removable restriction from deeper changes.
