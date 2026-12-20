@@ -377,3 +377,7 @@ Added [Kiryukhin and Tsuchiya (2022)](papers/sgw-2022-35413.md) and revised the 
 ## 2026-12-20 · Did reducing the friction drop resolve the Mutnovsky mismatch?
 
 Added [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the geometry of earthquake clusters from evidence for magma injection.
+
+## 2026-12-20 · Do the Krafla fracture directions identify a flow path?
+
+Added [Tang et al. (2005)](papers/sgw-2005-806.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish fracture orientations inferred from seismic waves from evidence for hydraulic communication.

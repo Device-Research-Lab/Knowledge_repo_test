@@ -87,3 +87,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Did reducing the friction drop resolve the Mutnovsky mismatch?
 
 [Kiryukhin et al. (2018)](../papers/sgw-2018-28222.md) (pp. 4–6 and 8, scenario 1 and Fig. 7) proposed bringing dynamic friction closer to static friction. [Kiryukhin and Tsuchiya (2022)](../papers/sgw-2022-35413.md) (pp. 5–6, Fig. 4 and Table 2, case 10) use a drop of 0.01 instead of 0.05. The simulated maximum falls from 6.03 to 4.07 while the count rises from 339 to 7,318. Both runs inject 2,000 kg/s for one day, but viscosity also changes from 2 to 0.00009 Pa·s and the later catalogue extends through October 2020. Isolate friction in paired runs and compare both against the same catalogue window before attributing the change to friction.
+
+## Do the Krafla fracture directions identify a flow path?
+
+[Tang et al. (2005)](../papers/sgw-2005-806.md) (pp. 2–4 and 7, Figs. 2–4 and Discussion) infer two major fracture directions around K-26 from waves crossing a volume of rock. [Bakht (2001)](../papers/sgw-2001-123.md) (pp. 1–2, drilling history) reports circulation loss above 40 L/s at KJ-28 and no cuttings below 808 m. Neither the loss rate at a separate well nor delay in ms/km establishes a connection between the wells. A pressure response at an isolated KJ-28 interval during a controlled K-26 rate change would test that connection.

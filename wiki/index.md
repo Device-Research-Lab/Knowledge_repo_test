@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Tang et al. (2005)](papers/sgw-2005-806.md) — Did stopping injection at Krafla change the seismic signature of fractures?
 - [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) — Did a single simulated dyke reproduce the Mutnovsky earthquake clusters?
 - [Kiryukhin and Tsuchiya (2022)](papers/sgw-2022-35413.md) — Can earthquake magnitudes constrain magma input beneath Mutnovsky?
 - [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) — How far could supercritical water extend above Mutnovsky magma?
