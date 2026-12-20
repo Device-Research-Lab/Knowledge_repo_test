@@ -1,0 +1,15 @@
+{
+  "identifier": "10.21105/joss.00861",
+  "version": "Version of record",
+  "title": "UMAP: Uniform Manifold Approximation and Projection",
+  "authors": [
+    "Leland McInnes",
+    "John Healy",
+    "Nathaniel Saul",
+    "Lukas Großberger"
+  ],
+  "year": 2018,
+  "status": "Published",
+  "full_text": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.00861/10.21105.joss.00861.pdf",
+  "retrieved": "2026-12-20"
+}

@@ -1,0 +1,14 @@
+{
+  "identifier": "10.21105/joss.00205",
+  "version": "Version of record",
+  "title": "hdbscan: Hierarchical density based clustering",
+  "authors": [
+    "Leland McInnes",
+    "John Healy",
+    "Steve Astels"
+  ],
+  "year": 2017,
+  "status": "Published",
+  "full_text": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.00205/10.21105.joss.00205.pdf",
+  "retrieved": "2026-12-20"
+}

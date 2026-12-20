@@ -1,0 +1,5 @@
+.quartz/
+preview/
+__pycache__/
+*.pdf
+.obsidian/
