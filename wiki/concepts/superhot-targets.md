@@ -99,3 +99,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Which Newberry observations test the simulation?
 
 [Sherman and Morris (2017)](../papers/sgw-2017-27981.md) (pp. 4–6, Figs. 4–5) prescribe flow and report equivalent wellhead pressure after 17 hours. Their longer seismic record supplies a calibration target. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 2–3, §2.1 and pressure plots) prescribe measured wellhead pressure and reproduce roughly fourfold injection rate growth over two weeks. Compare the predicted variable in each test against independent observations over the same pumping interval before judging which fracture model explains the response.
+
+## Why a quiet surface network can coexist with Newberry circulation
+
+[Nakata et al. (2026)](../papers/sgw-2026-38358.md) (pp. 2, 5 and 7, §§2, 3.3 and 3.6) recover weak signals near the injector even when the surface network cannot resolve arrivals. The fiber geometry limits earthquake locations. [Bonneville et al. (2026)](../papers/sgw-2026-38262.md) (p. 11, conclusions) use early circulation to establish hydraulic connection and combine tracer, production logs and seismic observations to infer a more complex volume. A sparse surface catalogue therefore gives little basis for ruling out connection. Compare tracer returns by stage with location uncertainties before assigning flow to a specific seismic cluster.

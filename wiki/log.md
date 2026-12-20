@@ -389,3 +389,7 @@ Added [Bodvarsson et al. (1982)](papers/sgw-1982-3431.md) and revised the [compa
 ## 2026-12-20 · Which Newberry observations test the simulation?
 
 Added [Sherman and Morris (2017)](papers/sgw-2017-27981.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a magnitude-weighted field map from an absolute seismic moment rate.
+
+## 2026-12-20 · Why a quiet surface network can coexist with Newberry circulation
+
+Added [Nakata et al. (2026)](papers/sgw-2026-38358.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish additional detections from relocated earthquakes and evidence for hydraulic connection.
