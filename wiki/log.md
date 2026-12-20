@@ -73,3 +73,7 @@ Added [Liu et al. (2015)](papers/sgw-2015-20546.md) and revised the [comparison]
 ## 2026-12-20 · Separate the age of the fluid from the depth of the core
 
 Added [Chen et al. (2016)](papers/sgw-2016-26396.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish inclusion types at a single depth.
+
+## 2026-12-20 · Match the samples before interpreting a temperature change
+
+Added [Liu et al. (2017)](papers/sgw-2017-27935.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish vein growth stages from host minerals.

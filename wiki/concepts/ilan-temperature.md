@@ -11,3 +11,7 @@ A borehole probe samples present conditions at a known depth. Water chemistry ca
 ## Separate the age of the fluid from the depth of the core
 
 [Chen et al. 2016](../papers/sgw-2016-26396.md) (pp. 3–6) describe recrystallized quartz near 859 m. Their highest homogenization temperature there comes from a secondary inclusion. Do not connect it to the [shallow gradient](../papers/sgw-2015-20546.md) (pp. 2–3) as another point on a present-day temperature profile. No shared well trajectory, pressure correction or age constraint establishes such a profile.
+
+## Match the samples before interpreting a temperature change
+
+[Liu et al. 2017](../papers/sgw-2017-27935.md) (pp. 1–4) group four intervals as Type II. One overlaps the 797.72–797.90 m interval in [Chen et al. 2016](../papers/sgw-2016-26396.md) (pp. 3–5). The later interpretation of a hotter event and the earlier 238.3 °C calcite value cannot be compared as two independent estimates of one event. The upper interval also ends at 749.59 m in Liu (p. 1) and 759.59 m in Chen (p. 4). Resolve specimen IDs and the growth zone of each inclusion before combining them.
