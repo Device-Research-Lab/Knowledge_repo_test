@@ -373,3 +373,7 @@ Added [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) and revised the [c
 ## 2026-12-20 · Which mass flow does a Mutnovsky model prescribe?
 
 Added [Kiryukhin and Tsuchiya (2022)](papers/sgw-2022-35413.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a fit to earthquake magnitudes from a match to observed event counts.
+
+## 2026-12-20 · Did reducing the friction drop resolve the Mutnovsky mismatch?
+
+Added [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the geometry of earthquake clusters from evidence for magma injection.

@@ -83,3 +83,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Which mass flow does a Mutnovsky model prescribe?
 
 [Kiryukhin and Tsuchiya (2022)](../papers/sgw-2022-35413.md) (pp. 4–6, Table 2, case 10) inject magma at 2,000 kg/s into a fault for one day. [Pashkevich and Taskin (2009)](../papers/sgw-2009-5541.md) (pp. 3–4, Table 1 and Fig. 2) supply 3 or 600 kg/s of fluid released by degassing to a fractured zone. Converting between those inputs requires a volatile mass fraction, the fraction released and delivered to the zone, and a release history. The earthquake fit alone cannot choose between the two thermal scenarios.
+
+## Did reducing the friction drop resolve the Mutnovsky mismatch?
+
+[Kiryukhin et al. (2018)](../papers/sgw-2018-28222.md) (pp. 4–6 and 8, scenario 1 and Fig. 7) proposed bringing dynamic friction closer to static friction. [Kiryukhin and Tsuchiya (2022)](../papers/sgw-2022-35413.md) (pp. 5–6, Fig. 4 and Table 2, case 10) use a drop of 0.01 instead of 0.05. The simulated maximum falls from 6.03 to 4.07 while the count rises from 339 to 7,318. Both runs inject 2,000 kg/s for one day, but viscosity also changes from 2 to 0.00009 Pa·s and the later catalogue extends through October 2020. Isolate friction in paired runs and compare both against the same catalogue window before attributing the change to friction.
