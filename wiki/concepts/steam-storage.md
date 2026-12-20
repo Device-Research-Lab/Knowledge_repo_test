@@ -15,3 +15,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## Early pressure loss at Big Geysers
 
 [Ramey (1990)](../papers/sgw-1990-2443.md) (pp. 3–4, Figs. 6–7 and p. 6, Table 1) shows why fitting only later production can conceal early curvature. The roughly 1% liquid saturation for equal phase masses in his example has a different denominator from the 1% porosity assumed by [Bertani et al. (1996)](../papers/sgw-1996-1972.md) (p. 6, Conclusion). One divides by pore volume, the other by bulk volume. Testing the field interpretation requires local rock measurements along the declining pore pressure path and a way to relate that pressure to the wellhead record.
+
+## Why similar flow can hide different storage
+
+[Ramey (1990)](../papers/sgw-1990-2443.md) (pp. 3–4, Figs. 6–7) examines pressure against cumulative mass. [Pruess and O’Sullivan (1992)](../papers/sgw-1992-2293.md) (pp. 6–8, Table 3 and Figs. 5–8) obtain the same pressure-squared slope against log time at fixed radius with roughly threefold different inferred compressibility. The slopes have different units and cannot be compared directly. Their initially wet tank also shows the largest pressure separation late in depletion. Assigning the early Big Geysers drop to vapor pressure lowering would require independent evidence for low local liquid saturation and a model of pressure losses to the wellhead.

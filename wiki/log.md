@@ -97,3 +97,7 @@ Added [Bertani et al. (1996)](papers/sgw-1996-1972.md) and revised the [comparis
 ## 2026-12-20 · Early pressure loss at Big Geysers
 
 Added [Ramey (1990)](papers/sgw-1990-2443.md) and revised the [comparison](concepts/steam-storage.md) to distinguish wellhead pressure trends from inferred desorption.
+
+## 2026-12-20 · Why similar flow can hide different storage
+
+Added [Pruess and O’Sullivan (1992)](papers/sgw-1992-2293.md) and revised the [comparison](concepts/steam-storage.md) to distinguish suction-driven flow from vapor pressure lowering.
