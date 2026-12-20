@@ -41,3 +41,7 @@ Compared [Menengai solids](papers/sgw-2025-37963.md), [Olkaria batch tests](pape
 ## 2026-12-20 · Field indicators and treatment outcomes
 
 Compared [Río Perlas](papers/sgw-2018-28149.md), [Klausturholar](papers/sgw-2003-107.md) and [Tuchang](papers/sgw-2023-35626.md) in [carbonate control](concepts/carbonate-control.md). Added [Tatun](papers/sgw-2018-28230.md), [Chingshui](papers/sgw-2018-28225.md) and [Mutnovsky](papers/sgw-2008-5294.md) to distinguish records of alteration from present-day [flow paths](concepts/alteration-pathways.md).
+
+## 2026-12-20 · Check the boiling front before interpreting silica loss
+
+Added [Truesdell (1979)](papers/sgw-1979-3548.md) and revised the [comparison](concepts/reactive-flow.md) to address can wellhead chemistry conceal aquifer boiling.

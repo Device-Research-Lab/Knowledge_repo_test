@@ -19,6 +19,10 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [What must survive drilling and completion?](concepts/superhot-wells.md)
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md)
 
+## Reservoir chemistry and mixing
+
+- [Truesdell (1979)](papers/sgw-1979-3548.md) — Can wellhead chemistry conceal aquifer boiling?
+
 ## Field tests and mapping
 
 [Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.

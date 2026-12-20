@@ -17,3 +17,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 Compare paired inlet and outlet mass balances with interval pressure tests and fracture images before and after a change in flow. For cleaning, distinguish throughput-dependent silica dissolution [Rose 2007](../papers/sgw-2007-5078.md) (p. 5, Fig. 9 and discussion) from simultaneous attack on other minerals [Xu 2009](../papers/sgw-2009-5526.md) (p. 7, Fig. 10 and conclusions). Reconcile phases and pressure paths with [deep models](deep-models.md) and consider [mechanical alternatives](fracture-control.md). Does flow recover where solid volume actually fell?
 
 [Research index](../index.md)
+
+## Check the boiling front before interpreting silica loss
+
+[Truesdell](../papers/sgw-1979-3548.md) (pp. 1–3, Fig. 1) explains why residual water can become supersaturated even when bulk chloride at a common separation pressure stays unchanged. [Downs et al.](../papers/osti-886849.md) (p. 1) observed scale in hot tubing but none in a cooler exchanger with longer residence. Together they motivate measuring pressure and residence time along the flow path. A decrease in dissolved silica alone cannot locate a restriction or quantify a permeability change. Compare paired phases at matched separator pressure before attributing the signal to quartz left in the rock.
