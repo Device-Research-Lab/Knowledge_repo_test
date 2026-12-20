@@ -257,3 +257,7 @@ Added [Petty (1983)](papers/sgw-1983-3121.md) and revised the [comparison](conce
 ## 2026-12-20 · A carbonate transition does not locate the hydraulic bottleneck
 
 Added [McLin et al. (2008)](papers/sgw-2008-5296.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a change in carbonate mineralogy from a hydraulic restriction.
+
+## 2026-12-20 · A positive calcite index leaves the deposition rate open
+
+Added [Stănăşel et al. (2002)](papers/sgw-2002-53.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish calcite saturation from mineral identification in pipe deposits.

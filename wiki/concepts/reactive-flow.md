@@ -117,3 +117,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A carbonate transition does not locate the hydraulic bottleneck
 
 [McLin et al. (2008)](../papers/sgw-2008-5296.md) (PDF pp. 2–4, Figs. 2–5) bracket a carbonate change on inhibitor tubing between 1,112 and 1,125 m. [Petty (1983)](../papers/sgw-1983-3121.md) (pp. 217–219, cases 1–2 and conclusions) describes a moving flash zone and estimates the remaining flow area when a restriction chokes. Mineral percentages on the tube cannot supply that area. A depth survey of the open annulus paired with pressure and rate histories could test whether the carbonate transition coincides with the narrowest passage.
+
+## A positive calcite index leaves the deposition rate open
+
+[Stănăşel et al. (2002)](../papers/sgw-2002-53.md) (PDF pp. 2–4, Table 2 and Figs. 4–6) found calcite in Felix piping while Nufăr had more calcium in mg/L and no reported scaling problem. [McLin et al. (2008)](../papers/sgw-2008-5296.md) (PDF pp. 2–3, Figs. 2–3) found that the dominant carbonate on a dosing tube changed with depth in a flashing well. A dimensionless saturation index and a mineral percentage each leave the growth rate unknown. Could timed coupons at matched local temperatures and documented gas losses establish carbonate mass per area per day in each flow regime?

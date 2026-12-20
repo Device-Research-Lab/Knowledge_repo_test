@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Stănăşel et al. (2002)](papers/sgw-2002-53.md) — Why did Felix Spa report scale while the hotter Nufăr well did not?
 - [McLin et al. (2008)](papers/sgw-2008-5296.md) — Does the carbonate transition in Dixie Valley well 28-33 mark inhibitor failure?
 - [Petty (1983)](papers/sgw-1983-3121.md) — Can a production test locate a scale restriction?
 - [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) — When could heating release kaolinite from quartz?

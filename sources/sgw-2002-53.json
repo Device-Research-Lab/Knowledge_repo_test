@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:53",
+  "version": "Published proceedings PDF",
+  "title": "Chemical Interpretation and Scaling Potential in Oradea Geothermal Area, Romania",
+  "authors": [
+    "Oana Stănăşel",
+    "Hrefna Kristmannsdottir",
+    "Ludovic Gilău"
+  ],
+  "year": 2002,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2002/Stanasel.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 27th Workshop, SGP-TR-171, PDF pp. 1–4",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=53",
+  "sha256": "3a7550824201f693c22fb83792e9fbd720949b5ff4af379c831945eb6113e1b3",
+  "archive_authors": "Oana Stanasel, Hrefna Kristmannsdottir, Ludovic Gilau",
+  "archive_title": "CHEMICAL INTERPRETATION AND SCALING POTENTIAL IN ORADEA GEOTHERMAL AREA, ROMANIA"
+}
