@@ -53,3 +53,7 @@ Added [Giriarso (2017)](papers/sgw-2017-27905.md) and revised the [comparison](c
 ## 2026-12-20 · Check the mass basis before comparing temperatures
 
 Added [Verma (2000)](papers/sgw-2000-266.md) and revised the [comparison](concepts/reactive-flow.md) to check the vapor fraction used at Cerro Prieto.
+
+## 2026-12-20 · Compare accessible area with particle size
+
+Added [Potapov et al. (2011)](papers/sgw-2011-7231.md) and revised the [comparison](concepts/silica-recovery.md) to examine [Does a coarser silica sol produce less powder surface area?](papers/sgw-2011-7231.md)

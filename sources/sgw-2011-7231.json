@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:7231",
+  "version": "Published proceedings PDF",
+  "title": "Silica Powders Production from Hydrothermal Solutions",
+  "authors": [
+    "V. V. Potapov",
+    "V. A. Gorbach",
+    "S. A. Tatarinov",
+    "V. N. Portnyaguin",
+    "A. O. Sadovnikova",
+    "I. A. Kashutina"
+  ],
+  "year": 2011,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/potapov.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-191",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7231",
+  "sha256": "1a2b4b9b4bf38026a569cafb88ecd94ac7a57493f156d8886c9699db40e391be",
+  "archive_authors": "Potapov V.V., Gorbach V.A., Tatarinov S.A., Portnyaguin V.N., Kashutina I.A.",
+  "archive_title": "Silica Powders Production from Hydrothermal Solutions"
+}

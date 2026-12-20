@@ -25,6 +25,10 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [Giriarso (2017)](papers/sgw-2017-27905.md) — Can a spring constrain reservoir enthalpy at Ulubelu?
 - [Truesdell (1979)](papers/sgw-1979-3548.md) — Can wellhead chemistry conceal aquifer boiling?
 
+## Silica products from separated water
+
+- [Potapov et al. (2011)](papers/sgw-2011-7231.md) — Does a coarser silica sol produce less powder surface area?
+
 ## Field tests and mapping
 
 [Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.

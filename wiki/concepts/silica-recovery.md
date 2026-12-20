@@ -21,3 +21,7 @@ A retained sol may be used directly [Potapov 2016](../papers/sgw-2016-26505.md) 
 At [Mammoth Lakes](../papers/osti-894007.md) (pp. 4–6, Table 1), concentration preceded the choice between slurry and precipitate. This adds an upstream constraint to the [ceramic filtration comparison](../papers/sgw-2007-5065.md) (p. 7). Changing the membrane feed changes which particles reach the separator. The 600–900 ppm operating range proposed at Mammoth cannot be divided directly by 250 mg/L to infer recovery. Confirm the ppm basis, obtain density for mass-to-volume conversion and measure both outlet flows and silica concentrations.
 
 For the solid product, a rinse raised the reported silica fraction while leaving measurable arsenic. Require a trace-element specification alongside surface area and a mass balance across rinsing before comparing saleable yield. The composition table gives no uncertainty for the difference between rinses. [Bourcier et al., pp. 5–6](../papers/osti-894007.md)
+
+## Compare accessible area with particle size
+
+[Potapov et al. 2011](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b) connect each liquid sample to a powder measurement. The coarsest sol yielded the largest specific area in this series. The [2010 drying study](../papers/sgw-2010-5689.md) (p. 6) asks whether particles enlarge during drying. That is a separate question. Doubling a light-scattering radius gives a hydrodynamic diameter, but it cannot predict internal pore area per gram. Keep the sample ID, size method and adsorption measurement together.
