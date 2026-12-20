@@ -357,3 +357,7 @@ Added [Spielman and Finger (1998)](papers/sgw-1998-375.md) and revised the [comp
 ## 2026-12-20 · Counting Newberry earthquakes and grouping their waveforms
 
 Added [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish grouping existing events by waveform similarity from searching continuous records for additional earthquakes.
+
+## 2026-12-20 · Can the Newberry model assign permeability to an intrusion?
+
+Added [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a mapped intrusion from a tested interval with a permeability estimate.

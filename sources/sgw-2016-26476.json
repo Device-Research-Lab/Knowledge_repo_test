@@ -1,0 +1,24 @@
+{
+  "identifier": "IGAstandard:26476",
+  "version": "Published proceedings PDF",
+  "title": "A Conceptual Geologic Model for the Newberry Volcano EGS Site in Central Oregon: Constraining Heat Capacity and Permeability Through Interpretation of Multicomponent Geosystems Data",
+  "authors": [
+    "MacKenzie Mark-Moser",
+    "Jeremy Schultz",
+    "Adam Schultz",
+    "Benjamin Heath",
+    "Kelly Rose",
+    "Scott Urquhart",
+    "Esteban Bowles-Martinez",
+    "Paul Vincent"
+  ],
+  "year": 2016,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2016/Markmoser.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 41st Workshop, SGP-TR-209, pp. 1–7",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=26476",
+  "sha256": "6ad95c1e7510e656a293e7865b91be44548faf699e9338fd41501a3c165bd628",
+  "archive_authors": "Mackenzie MARK-MOSER, Jeremy SCHULTZ, Adam SCHULTZ, Ben HEATH, Kelly ROSE, Scott URQUHART, Esteban BOWLES-MARTINEZ, Paul VINCENT",
+  "archive_title": "A Conceptual Geologic Model for the Newberry Volcano EGS Site in Central Oregon: Constraining Heat Capacity and Permeability Through Interpretation of Multicomponent Geosystems Data"
+}

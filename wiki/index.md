@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) — Which Newberry rock properties did the 2016 model actually constrain?
 - [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) — When do similar waveforms link two Newberry earthquakes?
 - [Spielman and Finger (1998)](papers/sgw-1998-375.md) — Why did the hot Newberry exploration wells stop flowing?
 - [Sato et al. (2005)](papers/sgw-2005-757.md) — How fast did tracers return from deep reinjection at Kakkonda?

@@ -67,3 +67,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Counting Newberry earthquakes and grouping their waveforms
 
 [Aguiar and Myers (2016)](../papers/sgw-2016-26370.md) (pp. 2–4, Figs. 2–5) search for links among 226 AltaRock events. [Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 1–2, §§2.1–2.2) start with 228 AltaRock and seven other local events, then identify 164 more in continuous records. An indirect waveform link adds a relationship between catalog entries. It does not add an earthquake to the count. Resolve the two-event difference in the AltaRock totals using origin times and catalog versions before measuring what fraction of the expanded catalog belongs to either family.
+
+## Can the Newberry model assign permeability to an intrusion?
+
+[Mark-Moser et al. (2016)](../papers/sgw-2016-26476.md) (pp. 4–6, Fig. 3 and §3.2) place wells 23-22 and 55-29 in a shared geological model. [Spielman and Finger (1998)](../papers/sgw-1998-375.md) (pp. 25–26, Fig. 7) derive 0.26 mD for 23-22 assuming intake across 3,089 ft of slotted liner. Assigning that value to the intrusion at 55-29 would extend a well-specific average across an uncertain geological boundary. Register the actual intake depths against the model using a common elevation datum and test the contact at 55-29 independently.
