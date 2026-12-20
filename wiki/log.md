@@ -85,3 +85,7 @@ Added [Kuo et al. (2017)](papers/sgw-2017-27926.md) and revised the [comparison]
 ## 2026-12-20 · Separate local dilution from deep recharge
 
 Added [Chou et al. (2020)](papers/sgw-2020-29233.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish rainfall responses at springs and artesian outlets.
+
+## 2026-12-20 · Monteverdi power depends on assumed storage
+
+Added [Bertani et al. (1995)](papers/sgw-1995-2405.md) and revised the [comparison](concepts/steam-storage.md) to distinguish assumed storage from measurable release.

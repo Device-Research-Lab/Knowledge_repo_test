@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:2405",
+  "version": "Published proceedings PDF",
+  "title": "An Experimental Measurement of the Adsorption of Super-Heated Steam",
+  "authors": [
+    "Ruggero Bertani",
+    "Renato Perini",
+    "Bruno Tarquini"
+  ],
+  "year": 1995,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1995/Bertani.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-150, pp. 145–149",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2405",
+  "sha256": "b92424f66d7a4353bf078ca80321c3dd8efb5e88e433e94e657371b1229ff121",
+  "archive_authors": "R. Bertani, R. Perini, B. Tarquini",
+  "archive_title": "An Experimental Measurement of the Adsorption of Superheated Steam"
+}

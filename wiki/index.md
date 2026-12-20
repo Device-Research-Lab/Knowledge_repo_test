@@ -39,6 +39,10 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [Chen et al. (2016)](papers/sgw-2016-26396.md) — Which inclusions give the highest temperatures at HongTsaiLing?
 - [Liu et al. (2015)](papers/sgw-2015-20546.md) — Where does the shallow temperature gradient reverse?
 
+## [Where does steam come from as reservoir pressure falls?](concepts/steam-storage.md)
+
+- [Bertani et al. (1995)](papers/sgw-1995-2405.md) — How much does assumed water storage change the Monteverdi forecast?
+
 ## Field tests and mapping
 
 [Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.
