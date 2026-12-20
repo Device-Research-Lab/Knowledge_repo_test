@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:28273",
+  "version": "Published proceedings PDF",
+  "title": "Silica Extraction from Hydrothermal Solution",
+  "authors": [
+    "V. V. Potapov",
+    "D. S. Gorev",
+    "E. P. Ivanova",
+    "S. V. Zubaha",
+    "E. V. Shunina"
+  ],
+  "year": 2018,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2018/Potapov.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 43rd Workshop, February 12–14, 2018",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=28273",
+  "sha256": "23e5025cb5af9de4ca5a2cd539ee4ae015c6ec86c4b2a8dc29345d9c70441e9e",
+  "archive_authors": "Vadim POTAPOV, Denis GOREV, Elena IVANOVA, Svetlana ZUBAHA, Elena SHUNINA",
+  "archive_title": "Silica Extraction from Hydrothermal Solution"
+}

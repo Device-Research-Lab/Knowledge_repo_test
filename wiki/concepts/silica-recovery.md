@@ -29,3 +29,7 @@ For the solid product, a rinse raised the reported silica fraction while leaving
 ## Convert sol volume to dry additive dose
 
 The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 115 g SiO₂ per litre of sol and 0.05% silica relative to cement mass. At that concentration, one tonne of cement requires 0.5 kg silica, or about 4.35 L of sol before losses. Include its water in the mix balance. Compare the [2016 sol study](../papers/sgw-2016-26505.md) (p. 5) only after matching dose and plasticizer. A single compressive strength does not measure durability under freeze–thaw cycles.
+
+## Separate production capacity from reuse evidence
+
+[The 2018 module report](../papers/sgw-2018-28273.md) (pp. 2–3) gives daily silica mass for ultrafiltration and hourly liquid volume for drying. Matching the units requires a simultaneous inlet concentration, operating hours and solids yield. The annual resource estimate cannot stand in for measured powder production. The concrete strength ranges on pp. 5–6 match [the 2016 report](../papers/sgw-2016-26505.md) (p. 5). Count them once unless distinct runs can be identified. The [2017 kerbstones](../papers/sgw-2017-27969.md) (p. 3) used one fortieth of the silica dose per cement mass, so they offer no matched replication either.

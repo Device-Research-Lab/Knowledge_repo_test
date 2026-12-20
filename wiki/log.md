@@ -61,3 +61,7 @@ Added [Potapov et al. (2011)](papers/sgw-2011-7231.md) and revised the [comparis
 ## 2026-12-20 · Convert sol volume to dry additive dose
 
 Added [Potapov et al. (2017)](papers/sgw-2017-27969.md) and revised the [comparison](concepts/silica-recovery.md) to examine [How much silica went into the Kamchatka kerbstones?](papers/sgw-2017-27969.md)
+
+## 2026-12-20 · Separate production capacity from reuse evidence
+
+Added [Potapov et al. (2018)](papers/sgw-2018-28273.md) and revised the [comparison](concepts/silica-recovery.md) to examine [What throughput did the Mutnovsky silica module demonstrate?](papers/sgw-2018-28273.md)
