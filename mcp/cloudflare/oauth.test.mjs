@@ -16,13 +16,11 @@ const {default: worker} = await import("./oauth.mjs");
 hooks.deregister();
 
 const endpoint = "https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp";
-const oldKey = "a".repeat(64);
 const env = {
-  LAB_WIKI_MCP_TOKEN: oldKey,
   AUTH_SERVER: {
     async validateToken(audience, token) {
       assert.equal(audience,endpoint);
-      if (token === "invalid") return null;
+      if (!["oauth-reader","wrong-site","wrong-scope"].includes(token)) return null;
       return {
         audience: token === "wrong-site" ? "https://example.org/mcp" : audience,
         scope: token === "wrong-scope" ? [] : ["wiki:read"],
@@ -45,13 +43,12 @@ test("discovery identifies the wiki and the lab issuer", async () => {
   assert.deepEqual(data.authorization_servers,["https://drl-mcp-auth-1504794036.drlab-mit.workers.dev"]);
 });
 
-test("require valid wiki audience and read scope, preserve legacy access", async () => {
+test("require valid wiki audience and read scope, reject static keys", async () => {
   assert.equal((await list("invalid")).status,401);
   assert.equal((await list("wrong-site")).status,401);
   assert.equal((await list("wrong-scope")).status,403);
-  for (const credential of ["oauth-reader",oldKey]) {
-    const result = await list(credential);
-    assert.equal(result.status,200);
-    assert.equal((await result.json()).result.tools.length,3);
-  }
+  assert.equal((await list("a".repeat(64))).status,401);
+  const result = await list("oauth-reader");
+  assert.equal(result.status,200);
+  assert.equal((await result.json()).result.tools.length,3);
 });

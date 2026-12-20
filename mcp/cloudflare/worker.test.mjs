@@ -1,9 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import worker from "./worker.mjs";
+import { handleWiki } from "./worker.mjs";
 
-const token = "a".repeat(64);
-const env = { LAB_WIKI_MCP_TOKEN: token };
 const endpoint = "https://lab.example/mcp";
 
 function request(method, params, headers = {}) {
@@ -15,18 +13,14 @@ function request(method, params, headers = {}) {
 }
 
 async function rpc(method, params) {
-  const response = await worker.fetch(request(method, params, { Authorization: `Bearer ${token}` }), env);
+  const response = await handleWiki(request(method, params));
   assert.equal(response.status, 200);
   return (await response.json()).result;
 }
 
-test("requires a configured secret and rejects unauthenticated and cross-origin requests", async () => {
-  assert.equal((await worker.fetch(request("tools/list"), {})).status, 503);
-  assert.equal((await worker.fetch(request("tools/list"), env)).status, 401);
-  const wrong = request("tools/list", {}, { Authorization: `Bearer ${"b".repeat(64)}` });
-  assert.equal((await worker.fetch(wrong, env)).status, 401);
-  const crossOrigin = request("tools/list", {}, { Authorization: `Bearer ${token}`, Origin: "https://elsewhere.example" });
-  assert.equal((await worker.fetch(crossOrigin, env)).status, 403);
+test("rejects a cross-origin request after authentication", async () => {
+  const crossOrigin = request("tools/list", {}, { Origin: "https://elsewhere.example" });
+  assert.equal((await handleWiki(crossOrigin)).status, 403);
 });
 
 test("negotiates MCP and reads the reviewed wiki and metadata", async () => {

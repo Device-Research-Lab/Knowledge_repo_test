@@ -1,5 +1,3 @@
-import { timingSafeEqual } from "node:crypto";
-import { Buffer } from "node:buffer";
 import snapshot from "./.generated/snapshot.mjs";
 
 const versions = ["2025-11-25", "2025-06-18", "2025-03-26"];
@@ -7,7 +5,6 @@ const repository = "https://github.com/Device-Research-Lab/Knowledge_repo_test";
 const serverInfo = { name: "lab-wiki", version: "1.0.0" };
 const readOnly = { readOnlyHint: true, openWorldHint: false };
 const string = { type: "string", minLength: 1, maxLength: 512 };
-const tokenPattern = /^[a-f0-9]{64}$/;
 const definitions = [
   {
     name: "search_wiki",
@@ -106,73 +103,46 @@ function reply(payload, status = 200) {
   return Response.json(payload, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-    if (url.pathname !== "/mcp") return new Response("Not found", { status: 404 });
-    const token = env.LAB_WIKI_MCP_TOKEN;
-    if (!configured(token)) {
-      return new Response("Service unavailable", { status: 503, headers: { "Cache-Control": "no-store" } });
-    }
-    if (!validSharedToken(request, token)) {
-      return new Response("Unauthorized", {
-        status: 401, headers: { "WWW-Authenticate": "Bearer", "Cache-Control": "no-store" },
-      });
-    }
-    return handleWiki(request);
-  },
-};
-
-function configured(token) {
-  return typeof token === "string" && tokenPattern.test(token);
-}
-
-export function validSharedToken(request, token) {
-  if (!configured(token)) return false;
-  const supplied = request.headers.get("Authorization")?.match(/^Bearer ([a-f0-9]{64})$/i)?.[1];
-  return !!supplied && timingSafeEqual(Buffer.from(supplied), Buffer.from(token));
-}
-
 export async function handleWiki(request) {
-    const url = new URL(request.url);
-    const origin = request.headers.get("Origin");
-    if (origin && origin !== url.origin) return new Response("Forbidden", { status: 403 });
-    if (request.method !== "POST") return new Response(null, { status: 405, headers: { Allow: "POST" } });
+  const url = new URL(request.url);
+  const origin = request.headers.get("Origin");
+  if (origin && origin !== url.origin) return new Response("Forbidden", { status: 403 });
+  if (request.method !== "POST") return new Response(null, { status: 405, headers: { Allow: "POST" } });
 
-    let rpc;
-    try {
-      rpc = await request.json();
-    } catch {
-      return reply({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }, 400);
-    }
-    const envelope = { jsonrpc: "2.0", id: rpc?.id ?? null };
-    if (rpc?.jsonrpc !== "2.0" || typeof rpc.method !== "string") {
-      return reply({ ...envelope, error: { code: -32600, message: "Invalid request" } }, 400);
-    }
-    if (!Object.hasOwn(rpc, "id")) return new Response(null, { status: 202 });
+  let rpc;
+  try {
+    rpc = await request.json();
+  } catch {
+    return reply({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }, 400);
+  }
+  const envelope = { jsonrpc: "2.0", id: rpc?.id ?? null };
+  if (rpc?.jsonrpc !== "2.0" || typeof rpc.method !== "string") {
+    return reply({ ...envelope, error: { code: -32600, message: "Invalid request" } }, 400);
+  }
+  if (!Object.hasOwn(rpc, "id")) return new Response(null, { status: 202 });
 
-    let result;
-    switch (rpc.method) {
-      case "initialize": {
-        const requested = rpc.params?.protocolVersion;
-        result = {
-          protocolVersion: versions.includes(requested) ? requested : versions[0],
-          capabilities: { tools: {} },
-          serverInfo,
-        };
-        break;
-      }
-      case "ping":
-        result = {};
-        break;
-      case "tools/list":
-        result = { tools: definitions };
-        break;
-      case "tools/call":
-        result = toolCall(rpc.params ?? {});
-        break;
-      default:
-        return reply({ ...envelope, error: { code: -32601, message: "Method not found" } });
+  let result;
+  switch (rpc.method) {
+    case "initialize": {
+      const requested = rpc.params?.protocolVersion;
+      result = {
+        protocolVersion: versions.includes(requested) ? requested : versions[0],
+        capabilities: { tools: {} },
+        serverInfo,
+      };
+      break;
     }
-    return reply({ ...envelope, result });
+    case "ping":
+      result = {};
+      break;
+    case "tools/list":
+      result = { tools: definitions };
+      break;
+    case "tools/call":
+      result = toolCall(rpc.params ?? {});
+      break;
+    default:
+      return reply({ ...envelope, error: { code: -32601, message: "Method not found" } });
+  }
+  return reply({ ...envelope, result });
 }

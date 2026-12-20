@@ -1,46 +1,28 @@
 # Lab wiki MCP on Cloudflare Workers
 
-The Worker serves `search_wiki`, `get_page`, and `get_source` over Streamable HTTP at `/mcp`. It serves only Git-tracked wiki Markdown and source JSON from the deployed revision. Results link to that revision. The package uses a single Worker and no paid bindings.
+The [DRL authorization service](https://github.com/Device-Research-Lab/drl_mcp_auth) checks active GitHub membership in Device-Research-Lab. The wiki accepts OAuth access tokens for its own URL with the wiki:read scope. No reader secrets are needed on this Worker or client.
 
-## GitHub sign-in
+## Connect
 
-Deploy the lab authorization Worker `drl-mcp-auth-1504794036` first in the same account. The Worker entrypoint in this directory is `oauth.mjs`. It publishes discovery metadata and validates wiki tokens through the AUTH_SERVER service binding. The wiki receives no GitHub credentials. Its original shared reader token remains valid during migration and bypasses membership checks. Retire this fallback after all clients migrate.
-
-For a pilot, keep the old connection in place and add a separate OAuth alias without an Authorization header. Sign in using an active Device-Research-Lab GitHub membership.
+Use the following in Codex. If the first command starts sign-in, complete it and skip the second. For an existing OAuth connection, reuse the alias.
 
 ```sh
 codex mcp add lab-wiki-oauth --url https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp
 codex mcp login lab-wiki-oauth
 ```
 
-In a fresh session check the tools for that specific alias and search for throughput. Confirm the returned revision matches the deployed SHA. For Claude Code, add the same URL with `claude mcp add --transport http lab-wiki-oauth https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp` and authenticate via `/mcp`.
-
-If the rollout fails, restore the earlier wiki Worker version before detaching the service binding.
-
-## Deploy from GitHub
-
-1. Keep the existing Cloudflare account, workers.dev subdomain, Worker name and /mcp path.
-2. Give this repository access to the organization Actions secrets `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` and `DRL_MCP_TOKEN`. Use **Workers Scripts: Edit** on the lab account for the Cloudflare API token. Check for same-name repository overrides before rotating credentials. The shared reader token must be 64 lowercase hex characters. The workflow maps it to the existing `LAB_WIKI_MCP_TOKEN` binding. Confirm all token holders may read the wiki before deployment.
-3. On the default branch, run **Actions → Deploy wiki MCP to Cloudflare → Run workflow** after review. The workflow checks the wiki, builds from the selected commit, tests the Worker, and deploys it with its access secret. The Wrangler output gives the `workers.dev` hostname. Rerun the workflow to publish newer reviewed wiki content.
-
-You can also deploy from a clean checkout of the reviewed revision using a locally authenticated Wrangler session and the shared reader value injected securely as `LAB_WIKI_MCP_TOKEN`.
+For Claude Code, run the following and authenticate through `/mcp`.
 
 ```sh
-cd mcp/cloudflare
-npm ci
-npm run build
-npm test
-npm run deploy
+claude mcp add --scope user --transport http lab-wiki-oauth https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp
 ```
 
-## Shared-token fallback for existing clients
+Check the client and return destination on the consent screen before authorizing GitHub. In a fresh session look for search_wiki, get_page and get_source. Search for throughput and compare the returned revision with the deployed commit.
 
-After deployment, set `DRL_MCP_TOKEN` in the Codex process environment using your approved secret manager. Register the actual Worker URL once.
+## Deploy
 
-```sh
-codex mcp add lab-wiki-cloudflare \
-  --url https://lab-literature-wiki-mcp.<workers-subdomain>.workers.dev/mcp \
-  --bearer-token-env-var DRL_MCP_TOKEN
-```
+Keep the existing account, Worker name and workers.dev hostname. The AUTH_SERVER service binding targets drl-mcp-auth-1504794036 in the same account. Deploy that service first. Give trusted deployment workflows access to CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN with Workers Scripts Edit for that account. GitHub credentials stay on the authorization service.
 
-For existing clients, update the credential reference and keep the URL unchanged. Only distribute this token to readers authorized for every participating server. Test retrieval in a fresh session and check that the superseded token is rejected after rotation. Rotating the shared token requires updating all participating Workers and clients.
+After review, run **Actions → Deploy wiki MCP to Cloudflare → Run workflow** on the default branch. It validates the wiki, builds the tracked Markdown and source JSON snapshot and tests the Worker before deployment. Confirm an anonymous request receives a 401 challenge and repeat the signed-in search. Only roll back to OAuth-only versions.
+
+For local verification from this directory run `npm ci`, `npm run build` and `npm test` with Node 24. For both Workers together see the auth repository's integration test instructions.
