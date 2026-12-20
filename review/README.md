@@ -1,5 +1,9 @@
 # Geothermal reading queue
 
+[Browse 1,000 additional general geothermal papers by topic](general-geothermal.md)
+
+## Silica and superhot resources
+
 [Browse 500 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (427) and OSTI (73). The 500 PDFs span 4,991 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
 
 ## Where to start
