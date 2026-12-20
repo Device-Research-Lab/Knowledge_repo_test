@@ -193,3 +193,7 @@ Added [Gorbach et al. (2005)](papers/sgw-2005-754.md) and revised the [compariso
 ## 2026-12-20 · Silica sales and product specifications
 
 Added [Bakane (2013)](papers/sgw-2013-18990.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish projected gross silica sales from measured product quality.
+
+## 2026-12-20 · A low outlet silica concentration can accompany flow loss
+
+Added [Moore et al. (1981)](papers/sgw-1981-3455.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish whole-core permeability decline from evidence for quartz at individual flow restrictions.
