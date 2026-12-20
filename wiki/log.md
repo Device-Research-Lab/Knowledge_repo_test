@@ -249,3 +249,7 @@ Added [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) and revised the [comp
 ## 2026-12-20 · Clay release leaves the fate of mobile particles open
 
 Added [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish modeled release from quartz from subsequent capture in pore throats.
+
+## 2026-12-20 · Pressure recovery can conceal a narrowing production well
+
+Added [Petty (1983)](papers/sgw-1983-3121.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish wellbore choking from near-well resistance in pressure tests.

@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Petty (1983)](papers/sgw-1983-3121.md) — Can a production test locate a scale restriction?
 - [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) — When could heating release kaolinite from quartz?
 - [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) — Does heating plug Berea sandstone with stable clay aggregates?
 - [Pająk et al. (2025)](papers/sgw-2025-38090.md) — How much of the Skierniewice GT-2 injection pressure rise was measured?

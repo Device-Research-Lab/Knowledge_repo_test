@@ -109,3 +109,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Clay release leaves the fate of mobile particles open
 
 [Rosenbrand et al. (2012)](../papers/sgw-2012-8343.md) (PDF pp. 5–7, Table 2 and Figs. 5–7) propose that cooling clears temporary bridges. [Rosenbrand et al. (2013)](../papers/sgw-2013-19124.md) (PDF pp. 4–9, Figs. 3–6) also allow suspended clay to increase flow resistance. These are related analyses. The earlier sphere model extrapolates mean potentials in mV to 150 °C. The later planar model varies face and edge charge density at 80 °C. Matching the two requires the same geometry and a potential–charge relation at the same temperature and ionic strength. Neither calculation establishes a safe salinity for injection.
+
+## Pressure recovery can conceal a narrowing production well
+
+[Petty (1983)](../papers/sgw-1983-3121.md) (pp. 218–220, cases 2–3 and Figs. 3–4) shows why a downhole pressure rebound during falling production can accompany worsening restriction. For single-phase injection, [Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 2–4, 7) separate thermal and partial penetration contributions from damage in a fit to wellhead pressure. A pressure change in psi or MPa cannot by itself determine dimensionless skin. Pair the rate history with pressures above and below the suspected restriction and establish whether flashing occurs before applying either interpretation.
