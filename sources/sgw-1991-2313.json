@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:2313",
+  "version": "Published proceedings PDF",
+  "title": "The Origin of High-Temperature Zones in Vapor-Dominated Geothermal Systems",
+  "authors": [
+    "Alfred H. Truesdell"
+  ],
+  "year": 1991,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1991/Truesdel.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-134, pp. 15–20",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2313",
+  "sha256": "587f93e3a5ee242b134fa96ae14cdb95e963e70dac2ac34a37db8b8958365908",
+  "archive_authors": "A. Truesdell",
+  "archive_title": "The Origin of High-Temperature Zones in Vapor-Dominated Geothermal Systems"
+}

@@ -19,3 +19,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## Why similar flow can hide different storage
 
 [Ramey (1990)](../papers/sgw-1990-2443.md) (pp. 3–4, Figs. 6–7) examines pressure against cumulative mass. [Pruess and O’Sullivan (1992)](../papers/sgw-1992-2293.md) (pp. 6–8, Table 3 and Figs. 5–8) obtain the same pressure-squared slope against log time at fixed radius with roughly threefold different inferred compressibility. The slopes have different units and cannot be compared directly. Their initially wet tank also shows the largest pressure separation late in depletion. Assigning the early Big Geysers drop to vapor pressure lowering would require independent evidence for low local liquid saturation and a model of pressure losses to the wellhead.
+
+## A steep thermal boundary beneath the steam zone
+
+[Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 1–4, Fig. 2 on p. 6) asks where returning condensate evaporates. A hot rock surface can supply heat without a continuous boiling layer underneath. [Pruess and O’Sullivan (1992)](../papers/sgw-1992-2293.md) (pp. 6–8, Figs. 4–8) ask how much liquid can remain within pores during drawdown. These mechanisms can coexist at different depths. Nearly equal pressures across the northwest Geysers transition leave the local pore inventory uncertain. A test would pair temperature and gas profiles with saturation measurements across that same interval.

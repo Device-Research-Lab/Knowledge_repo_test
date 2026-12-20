@@ -101,3 +101,7 @@ Added [Ramey (1990)](papers/sgw-1990-2443.md) and revised the [comparison](conce
 ## 2026-12-20 · Why similar flow can hide different storage
 
 Added [Pruess and O’Sullivan (1992)](papers/sgw-1992-2293.md) and revised the [comparison](concepts/steam-storage.md) to distinguish suction-driven flow from vapor pressure lowering.
+
+## 2026-12-20 · A steep thermal boundary beneath the steam zone
+
+Added [Truesdell (1991)](papers/sgw-1991-2313.md) and revised the [comparison](concepts/steam-storage.md) to distinguish reported thermal transitions from a proposed cooling history.
