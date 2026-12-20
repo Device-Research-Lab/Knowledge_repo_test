@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Horton et al. (2012)](papers/sgw-2012-8279.md) — What does Ngatamariki vein calcite reveal about earlier fluids?
 - [Allan et al. (2019)](papers/sgw-2019-28978.md) — How much calcite can accumulate before NM12 flow visibly declines?
 - [Quinao et al. (2017)](papers/sgw-2017-27971.md) — Why did clearing calcite restore only part of NM5 output?
 - [Akin et al. (2015)](papers/sgw-2015-20482.md) — How far above gas breakout does calcite reach saturation at Kizildere?

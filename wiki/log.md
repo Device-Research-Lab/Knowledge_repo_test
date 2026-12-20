@@ -221,3 +221,7 @@ Added [Quinao et al. (2017)](papers/sgw-2017-27971.md) and revised the [comparis
 ## 2026-12-20 · A later obstruction changes the interpretation of NM12
 
 Added [Allan et al. (2019)](papers/sgw-2019-28978.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted restriction in NM12 from a prediction of its growth rate.
+
+## 2026-12-20 · Reservoir veins and production scale record different events
+
+Added [Horton et al. (2012)](papers/sgw-2012-8279.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish vein carbonate formed in the reservoir from scale recovered during production.

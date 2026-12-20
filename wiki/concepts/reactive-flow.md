@@ -81,3 +81,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A later obstruction changes the interpretation of NM12
 
 [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 7–8, Fig. 8 and §5) reported no observed NM12 scale despite a high saturation index and described preventive treatment. [Allan et al. (2019)](../papers/sgw-2019-28978.md) (pp. 4–6, Figs. 6–8) trace decline from early 2017 and report full recovery after clearing NM12. The earlier observation is time limited. Treatment exposure through the decline would be needed to assess inhibitor performance. The 80 m between the tool stop and simulated flash point happens to resemble the [Kizildere estimate](../papers/sgw-2015-20482.md) (p. 4, Fig. 3). A tool stops where clearance fails, while the chemical calculation locates saturation. Their numerical agreement cannot validate either depth.
+
+## Reservoir veins and production scale record different events
+
+[Horton et al. (2012)](../papers/sgw-2012-8279.md) (PDF pp. 3–5, Table 1 and Fig. 3) sampled NM5 calcite at 1,775 and 2,903 m. Their quartz inclusion temperatures come from NM6. [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–6, Figs. 6–7) identified calcite recovered from a production obstruction in NM5 and found reduced deep inflow after clearing the bore. Mineral identity alone cannot date the obstruction or attribute the remaining deficit to deep carbonate growth. A comparison would need samples from the affected feed interval and flow logs bracketing the decline.
