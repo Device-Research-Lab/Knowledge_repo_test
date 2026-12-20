@@ -20,6 +20,10 @@
 
 [OSTI 2298933, p. 1](https://www.osti.gov/servlets/purl/2298933#page=1) · [OSTI 1478321, p. 1](https://www.osti.gov/servlets/purl/1478321#page=1) · [OSTI 1408810, p. 1](https://www.osti.gov/servlets/purl/1408810#page=1)
 
+## Incomplete full text
+
+[IGAstandard 431](https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=431) remains queued. The [Stanford PDF](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1997/Lowenstern.pdf) downloaded again on 2026-12-20 matched the archived hash. Printed p. 38 ends mid-sentence and p. 39 is a map. The file stops there. Retrieve the rest of the 1997 proceedings paper before citing its temperature estimates. The related [USGS report](https://doi.org/10.3133/ofr97291) has a different title and needs a version comparison.
+
 ## Using the CSV
 
 Filter by `core_title_match` for title hits. The remaining 407 are broader leads from text screening, including reservoir studies. Superhot search terms include site names such as Krafla and Newberry and related terms such as magma. A match alone establishes neither temperature nor relevance to precipitation. Quartz may refer to host rock.
