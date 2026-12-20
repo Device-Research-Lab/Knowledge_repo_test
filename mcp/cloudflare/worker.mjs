@@ -111,15 +111,30 @@ export default {
     const url = new URL(request.url);
     if (url.pathname !== "/mcp") return new Response("Not found", { status: 404 });
     const token = env.LAB_WIKI_MCP_TOKEN;
-    if (typeof token !== "string" || !tokenPattern.test(token)) {
+    if (!configured(token)) {
       return new Response("Service unavailable", { status: 503, headers: { "Cache-Control": "no-store" } });
     }
-    const supplied = request.headers.get("Authorization")?.match(/^Bearer ([a-f0-9]{64})$/i)?.[1];
-    if (!supplied || !timingSafeEqual(Buffer.from(supplied), Buffer.from(token))) {
+    if (!validSharedToken(request, token)) {
       return new Response("Unauthorized", {
         status: 401, headers: { "WWW-Authenticate": "Bearer", "Cache-Control": "no-store" },
       });
     }
+    return handleWiki(request);
+  },
+};
+
+function configured(token) {
+  return typeof token === "string" && tokenPattern.test(token);
+}
+
+export function validSharedToken(request, token) {
+  if (!configured(token)) return false;
+  const supplied = request.headers.get("Authorization")?.match(/^Bearer ([a-f0-9]{64})$/i)?.[1];
+  return !!supplied && timingSafeEqual(Buffer.from(supplied), Buffer.from(token));
+}
+
+export async function handleWiki(request) {
+    const url = new URL(request.url);
     const origin = request.headers.get("Origin");
     if (origin && origin !== url.origin) return new Response("Forbidden", { status: 403 });
     if (request.method !== "POST") return new Response(null, { status: 405, headers: { Allow: "POST" } });
@@ -160,5 +175,4 @@ export default {
         return reply({ ...envelope, error: { code: -32601, message: "Method not found" } });
     }
     return reply({ ...envelope, result });
-  },
-};
+}

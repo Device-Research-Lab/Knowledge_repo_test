@@ -1,7 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "lab-literature-wiki-mcp",
-  "main": "worker.mjs",
+  "main": "oauth.mjs",
+  "services": [{"binding": "AUTH_SERVER", "service": "drl-mcp-auth-1504794036"}],
   "compatibility_date": "2026-03-01",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
