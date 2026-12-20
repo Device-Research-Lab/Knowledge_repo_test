@@ -365,3 +365,7 @@ Added [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) and revised the [comp
 ## 2026-12-20 · What could the Newberry stress survey predict?
 
 Added [Cladouhos et al. (2011)](papers/sgw-2011-7253.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish regional extension inferred from surface traces from stress at the fluid entry zone.
+
+## 2026-12-20 · How deep does the evidence for a Mutnovsky flow path reach?
+
+Added [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the modeled response to degassing from the combined effects of permeability and initial conditions.

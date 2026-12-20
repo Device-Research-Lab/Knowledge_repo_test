@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) — How far could supercritical water extend above Mutnovsky magma?
 - [Cladouhos et al. (2011)](papers/sgw-2011-7253.md) — Could surface faults predict which fractures would slip at Newberry?
 - [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) — Which Newberry rock properties did the 2016 model actually constrain?
 - [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) — When do similar waveforms link two Newberry earthquakes?

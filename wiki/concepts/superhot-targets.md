@@ -75,3 +75,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## What could the Newberry stress survey predict?
 
 [Cladouhos et al. (2011)](../papers/sgw-2011-7253.md) (pp. 4–7, Figs. 2 and 5, Discussion) infer east–west extension from surface traces. Their images stop above the suspected intake, leaving the local slip direction unresolved. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 2–3, §2.1 and pressure plots) reproduce roughly fourfold injection rate growth over two weeks using a shear model driven by changing wellhead pressure. A rate history can constrain the hydraulic response without identifying which fracture set slipped. To test the surface inference, compare depth-resolved failure orientations with the mapped strikes at the same site.
+
+## How deep does the evidence for a Mutnovsky flow path reach?
+
+[Manstein et al. (2008)](../papers/sgw-2008-5294.md) (pp. 1–2, Figs. 1–3) trace low electrical resistivity to mud pots at Donnoe in the upper six metres. [Pashkevich and Taskin (2009)](../papers/sgw-2009-5541.md) (pp. 2–4, Fig. 1, Table 1 and Fig. 2) assume a deep hydraulic connection at a different site, Active crater. Electrical resistivity in Ω·m cannot supply the fracture permeability in mD without a model for fluid composition and pore connectivity. The shallow anomaly leaves both the deep connection and the magmatic supply rate open.
