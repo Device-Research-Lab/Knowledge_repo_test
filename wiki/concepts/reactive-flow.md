@@ -85,3 +85,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Reservoir veins and production scale record different events
 
 [Horton et al. (2012)](../papers/sgw-2012-8279.md) (PDF pp. 3–5, Table 1 and Fig. 3) sampled NM5 calcite at 1,775 and 2,903 m. Their quartz inclusion temperatures come from NM6. [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–6, Figs. 6–7) identified calcite recovered from a production obstruction in NM5 and found reduced deep inflow after clearing the bore. Mineral identity alone cannot date the obstruction or attribute the remaining deficit to deep carbonate growth. A comparison would need samples from the affected feed interval and flow logs bracketing the decline.
+
+## A pressure fit leaves the location of damage open
+
+[Arkan et al. (2002)](../papers/sgw-2002-4.md) (PDF pp. 2–5, Eq. 2 and Tables 2–4) fit the same Kizildere KD-6 test with permeabilities spanning nearly sevenfold. Their interporosity parameter also depends on well radius. [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–6, Figs. 6–7) checked clearance, recovered calcite and compared deep inflow after broaching Ngatamariki NM5. That combination separates two contributors to decline. A fractional change in fitted permeability cannot establish the fraction of production recoverable by cleaning without comparable clearance and inflow data.

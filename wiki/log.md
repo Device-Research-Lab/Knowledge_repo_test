@@ -225,3 +225,7 @@ Added [Allan et al. (2019)](papers/sgw-2019-28978.md) and revised the [compariso
 ## 2026-12-20 · Reservoir veins and production scale record different events
 
 Added [Horton et al. (2012)](papers/sgw-2012-8279.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish vein carbonate formed in the reservoir from scale recovered during production.
+
+## 2026-12-20 · A pressure fit leaves the location of damage open
+
+Added [Arkan et al. (2002)](papers/sgw-2002-4.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish pressure history matches from independently located calcite deposits.
