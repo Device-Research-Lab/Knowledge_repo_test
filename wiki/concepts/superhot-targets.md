@@ -19,3 +19,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 ## Comparing Newberry seismic surveys requires a common station list
 
 [Matzel et al. (2014)](../papers/sgw-2014-19859.md) (pp. 1–3, Figs. 1–2) count 22 local stations for noise correlations, plus 12 regional stations. [Pauling et al. (2023)](../papers/sgw-2023-35651.md) (p. 5, seismic network history) describe a 15-station stimulation array with seven surface and eight borehole sensors. The restoration effort prioritized borehole sensors because surface records were noisy. The two counts may cover different networks. Match station identifiers, depths, operating dates and passbands before comparing event rates. Can a velocity anomaly still be recovered when both surveys use only shared paths? Even a repeatable anomaly needs independent temperature and flow measurements before drilling.
+
+## A thermal fluid entry can be better located than its heat source
+
+[Nielson et al. (2019)](../papers/sgw-2019-29061.md) (pp. 1–3, §§2–3) locate thermal fluid at 1,745 m in MH-2 but infer the shallow sill from indirect evidence. At Krafla, [Bakht (2001)](../papers/sgw-2001-123.md) (PDF pp. 1, 3–4) interprets upflow near the depth where circulation loss ended cutting recovery. Mountain Home’s inclusion maximum and Krafla’s minimum mineral formation temperatures constrain different parts of the thermal history. Neither can substitute for a present temperature log. Would isolated flow tests at the inferred faults show sustained production at the measured temperatures?

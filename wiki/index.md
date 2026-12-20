@@ -220,6 +220,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Nielson et al. (2019)](papers/sgw-2019-29061.md) — Did the Mountain Home wells intersect the proposed heat source?
 - [Matzel et al. (2014)](papers/sgw-2014-19859.md) — How much of the Newberry seismic signal did a 3D model reproduce?
 - [Kakkonda’s conductive root](papers/sgw-2000-256.md) — Shigeno 2000
 - [What quartz inclusions preserve](papers/sgw-2001-126.md) — Blamey 2001

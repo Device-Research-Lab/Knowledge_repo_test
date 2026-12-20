@@ -273,3 +273,7 @@ Added [Bakht (2001)](papers/sgw-2001-123.md) and revised the [comparison](concep
 ## 2026-12-20 · Comparing Newberry seismic surveys requires a common station list
 
 Added [Matzel et al. (2014)](papers/sgw-2014-19859.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish expanded seismic path coverage from improved earthquake detection.
+
+## 2026-12-20 · A thermal fluid entry can be better located than its heat source
+
+Added [Nielson et al. (2019)](papers/sgw-2019-29061.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish logged borehole temperatures from evidence for earlier boiling and modeled sill heating.
