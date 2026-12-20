@@ -241,3 +241,7 @@ Added [Satman and Toygar (2001)](papers/sgw-2001-173.md) and revised the [compar
 ## 2026-12-20 · A short pressure record leaves the sediment yield uncertain
 
 Added [Pająk et al. (2025)](papers/sgw-2025-38090.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish the 72-hour injection test from the 2,400-hour pressure forecast.
+
+## 2026-12-20 · Cooling and flow reversal probe different causes of resistance
+
+Added [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish recovery on cooling from recovery on reversing flow.

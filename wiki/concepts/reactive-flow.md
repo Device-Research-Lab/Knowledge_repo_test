@@ -101,3 +101,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A short pressure record leaves the sediment yield uncertain
 
 [Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 5–9, Tables 1–2 and both plots labeled Fig. 4) use a 72-hour pressure record to fit near-well damage and extrapolate to 2,400 hours. Their sediment input in kg/m³ does not identify a mineral. [Satman and Toygar (2001)](../papers/sgw-2001-173.md) (PDF pp. 4–7, Figs. 4–8) image calcite at a sandstone inlet but also report gas emerging during flow. Converting the core’s normalized liquid permeability to field skin requires the radial extent of damage and a correction for gas occupancy. Could filtered solids and corrosion analyses constrain the field mass balance before fitting pressure?
+
+## Cooling and flow reversal probe different causes of resistance
+
+[Rosenbrand et al. (2013)](../papers/sgw-2013-19124.md) (PDF pp. 1–4, 9) report a hot core whose apparent permeability responds to flow speed more than direction. [Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 5–9, Table 1 and Fig. 4) fit 72 hours of field injection pressure with accumulating sediment. The core response raises a testable alternative for a pressure rise. Does resistance persist at the original rate after cooling and correcting for fluid viscosity? Converting the model sediment concentration in kg/m³ to a viscosity correction would require the suspended fraction and its rheology. Clay transport in GT-2 remains unverified.
