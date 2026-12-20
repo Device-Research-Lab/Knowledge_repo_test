@@ -25,3 +25,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Distinguish mixing from mineral removal
 
 [Giriarso et al.](../papers/sgw-2017-27905.md) (pp. 3–5) use a silica balance to reconstruct the hot component. [Truesdell](../papers/sgw-1979-3548.md) (pp. 2–3) describes a way that balance can fail even when both fluid phases reach the well. Boiling can raise the residual liquid concentration while quartz deposition removes dissolved silica. Before fitting a dilution line, reconstruct the total discharge from measured phase fractions and silica in each phase. A missing solids inventory leaves the original silica concentration uncertain.
+
+## Check the mass basis before comparing temperatures
+
+[Verma](../papers/sgw-2000-266.md) (pp. 4–5, Fig. 5) reports a 34 °C shift in the quartz estimate for one well simply from changing the concentration basis. [Giriarso et al.](../papers/sgw-2017-27905.md) (pp. 3–4) reconstruct a spring end member under assumed steam loss. These are distinct corrections. Record the sampling point, mass fraction of steam and silica concentration in each phase before comparing estimates. Neither a quartz fit nor a mixing line independently establishes the vapor fraction.

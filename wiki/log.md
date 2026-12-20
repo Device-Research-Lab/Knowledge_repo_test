@@ -49,3 +49,7 @@ Added [Truesdell (1979)](papers/sgw-1979-3548.md) and revised the [comparison](c
 ## 2026-12-20 · Distinguish mixing from mineral removal
 
 Added [Giriarso (2017)](papers/sgw-2017-27905.md) and revised the [comparison](concepts/reactive-flow.md) to address can a spring constrain reservoir enthalpy at Ulubelu.
+
+## 2026-12-20 · Check the mass basis before comparing temperatures
+
+Added [Verma (2000)](papers/sgw-2000-266.md) and revised the [comparison](concepts/reactive-flow.md) to address how much does vapor change the silica temperature at Cerro Prieto.
