@@ -237,3 +237,7 @@ Added [Akin (2012)](papers/sgw-2012-8214.md) and revised the [comparison](concep
 ## 2026-12-20 · Heating and mixing can restrict opposite ends of a core
 
 Added [Satman and Toygar (2001)](papers/sgw-2001-173.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish observed calcite at a sandstone inlet from the predicted time to complete plugging.
+
+## 2026-12-20 · A short pressure record leaves the sediment yield uncertain
+
+Added [Pająk et al. (2025)](papers/sgw-2025-38090.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish the 72-hour injection test from the 2,400-hour pressure forecast.

@@ -97,3 +97,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Heating and mixing can restrict opposite ends of a core
 
 [Satman and Toygar (2001)](../papers/sgw-2001-173.md) (PDF pp. 4–7, Figs. 4–8) predict the greatest loss near the heated sandstone inlet and image calcite there. [Kottsova et al. (2024)](../papers/sgw-2024-36377.md) (pp. 3–5, Figs. 3–4) locate a large late pressure rise at the outlet where incompatible feeds could mix and precipitate barite. The contrast depends on where warming or mixing occurs. The first study normalizes liquid relative permeability while gas may occupy pores. The second estimates section permeability from pressure drops. Comparing fractional rock damage requires a gas saturation correction and separate pressure measurements across the end fittings.
+
+## A short pressure record leaves the sediment yield uncertain
+
+[Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 5–9, Tables 1–2 and both plots labeled Fig. 4) use a 72-hour pressure record to fit near-well damage and extrapolate to 2,400 hours. Their sediment input in kg/m³ does not identify a mineral. [Satman and Toygar (2001)](../papers/sgw-2001-173.md) (PDF pp. 4–7, Figs. 4–8) image calcite at a sandstone inlet but also report gas emerging during flow. Converting the core’s normalized liquid permeability to field skin requires the radial extent of damage and a correction for gas occupancy. Could filtered solids and corrosion analyses constrain the field mass balance before fitting pressure?

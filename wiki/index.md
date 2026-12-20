@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Pająk et al. (2025)](papers/sgw-2025-38090.md) — How much of the Skierniewice GT-2 injection pressure rise was measured?
 - [Satman and Toygar (2001)](papers/sgw-2001-173.md) — Does heating injected water plug the sandstone inlet first?
 - [Akin (2012)](papers/sgw-2012-8214.md) — Can changing wellbore storage mask the pressure response to calcite?
 - [Arkan et al. (2002)](papers/sgw-2002-4.md) — Can pressure tests locate calcite damage after reaming at Kizildere?
