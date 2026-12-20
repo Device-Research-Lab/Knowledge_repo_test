@@ -69,3 +69,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Gas breakout and wall growth need separate depth checks
 
 [Wamalwa (2015)](../papers/sgw-2015-20597.md) (pp. 2–4, §3 and Figs. 1–2) compares flowing pressure with a gas-plus-water threshold at Olkaria. The conflicting pressure inputs and well labels limit depth assignments. [Chauhan et al. (2022)](../papers/sgw-2022-35384.md) (pp. 2–4, Figs. 2–6) instead locate vapor transport in a measured Svartsengi constriction. A pressure crossing in metres and a radial vapor flux in kg per square metre per second answer different questions. To test whether breakout predicts new scale, align repeated diameter logs and pressure surveys to the same depth datum in one well at matched discharge.
+
+## First bubbles can precede calcite saturation
+
+[Akin et al. (2015)](../papers/sgw-2015-20482.md) (pp. 4–7, Figs. 3–6 and Table 2) separate first gas formation at 998.8 m from predicted calcite saturation near 920 m in one Kizildere well. The separator chemistry checks an endpoint. [Wamalwa (2015)](../papers/sgw-2015-20597.md) (pp. 2–4, Figs. 1–2) also finds deeper breakout at higher discharge at Olkaria, but the plotted pressure crossings alone give no saturation interval. The Kizildere flow sweep used simulated profiles while Olkaria plots survey curves. Transferring the 80 m difference would require local carbonate chemistry and pressure and temperature profiles at matched rates. Where does a repeat diameter log first show growth relative to both predicted depths?

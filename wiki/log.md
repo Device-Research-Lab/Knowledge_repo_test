@@ -209,3 +209,7 @@ Added [Chauhan et al. (2022)](papers/sgw-2022-35384.md) and revised the [compari
 ## 2026-12-20 · Gas breakout and wall growth need separate depth checks
 
 Added [Wamalwa (2015)](papers/sgw-2015-20597.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish an estimated gas breakout depth from the location of attached calcite.
+
+## 2026-12-20 · First bubbles can precede calcite saturation
+
+Added [Akin et al. (2015)](papers/sgw-2015-20482.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish first gas formation from modeled calcite saturation and observed wall growth.
