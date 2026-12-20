@@ -37,3 +37,7 @@ Added [Downs](papers/osti-886849.md), [Bohlmann](papers/osti-7096233.md) and [Bo
 ## 2026-12-20 · Metals in silica scale
 
 Compared [Menengai solids](papers/sgw-2025-37963.md), [Olkaria batch tests](papers/sgw-2024-36472.md) and [silica predictions](papers/sgw-2024-36364.md). The [comparison](concepts/metals-in-silica.md) distinguishes solid enrichment from dissolved concentration and predictive importance. The Olkaria reaction order remains unresolved.
+
+## 2026-12-20 · Field indicators and treatment outcomes
+
+Compared [Río Perlas](papers/sgw-2018-28149.md), [Klausturholar](papers/sgw-2003-107.md) and [Tuchang](papers/sgw-2023-35626.md) in [carbonate control](concepts/carbonate-control.md). Added [Tatun](papers/sgw-2018-28230.md), [Chingshui](papers/sgw-2018-28225.md) and [Mutnovsky](papers/sgw-2008-5294.md) to distinguish records of alteration from present-day [flow paths](concepts/alteration-pathways.md).

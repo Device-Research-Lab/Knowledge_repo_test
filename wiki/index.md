@@ -19,6 +19,20 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [What must survive drilling and completion?](concepts/superhot-wells.md)
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md)
 
+## Field tests and mapping
+
+[Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.
+
+- [Arias Molina and Rojas-Hernández (2018)](papers/sgw-2018-28149.md) — Which Río Perlas spring presents less silica risk?
+- [Oana Stănăşel et al. (2003)](papers/sgw-2003-107.md) — Does polyacrylate keep calcium in the water at Klausturholar?
+- [Chia-Mei Liu et al. (2023)](papers/sgw-2023-35626.md) — Which Tuchang waters carry calcium?
+
+[Mapping fluid pathways](concepts/alteration-pathways.md) compares mineral maps and electrical surveys.
+
+- [Chia-Mei Liu et al. (2018)](papers/sgw-2018-28230.md) — How does andesite change near Tatun fumaroles?
+- [Ching-Huei Kuo et al. (2018)](papers/sgw-2018-28225.md) — Which Chingshui minerals trace thermal discharge?
+- [Yu. A. Manstein et al. (2008)](papers/sgw-2008-5294.md) — Do conductive zones reach the mud pots at Mutnovsky?
+
 ## Metals in silica scale
 
 [How to interpret iron and aluminum measurements](concepts/metals-in-silica.md) compares deposit chemistry, filtered water and model predictions.
