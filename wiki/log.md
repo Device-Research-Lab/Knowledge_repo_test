@@ -321,3 +321,7 @@ Added [Goyal et al. (1980)](papers/sgw-1980-3481.md) and revised the [comparison
 ## 2026-12-20 · A plate cleanout and a discharge test can both restore flow
 
 Added [Ocampo et al. (1999)](papers/sgw-1999-300.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish steam gained after cleaning a surface plate from recovery after changing the choke.
+
+## 2026-12-20 · Slow decline can coexist with surface fouling
+
+Added [Ocampo et al. (1998)](papers/sgw-1998-365.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted decline factor from direct evidence of silica accumulation.

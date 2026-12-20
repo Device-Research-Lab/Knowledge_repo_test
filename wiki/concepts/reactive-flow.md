@@ -153,3 +153,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A plate cleanout and a discharge test can both restore flow
 
 [Ocampo et al. (1999)](../papers/sgw-1999-300.md) (pp. 2–3, Fig. 2 and Table 2) report 14 plate cleanouts for well 629 averaging 0.80 t/h gain. [Ocampo Diaz et al. (2000)](../papers/sgw-2000-240.md) (p. 4, discharge testing) single out 629 for recovery after varying choke diameter to clear a soft plug. The same well appears in both accounts. Match intervention dates and record plate condition and pressure across the choke before counting independent recoveries or locating the blockage. Integrate incremental steam flow over time and subtract outage losses once to compare net tonnes.
+
+## Slow decline can coexist with surface fouling
+
+[Ocampo et al. (1998)](../papers/sgw-1998-365.md) (pp. 29 and 31, Fig. 5 and conclusions) associate a 5% annual decline factor after workover at steam-rich well 615 with limited silica precipitation. [Ocampo et al. (1999)](../papers/sgw-1999-300.md) (pp. 2–3, Fig. 2 and Table 2) report 11 surface orifice cleanouts there in 1998 averaging 1.84 t/h gained per event. The observations concern different periods and locations. A gain in t/h cannot be subtracted from an annual percentage decline. Reconstruct the rate history with cleanout dates and choke settings, then examine the trend between interventions for evidence of a persistent subsurface restriction.

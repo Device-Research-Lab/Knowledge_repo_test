@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:365",
+  "version": "Published proceedings PDF",
+  "title": "Reservoir Characteristic Obtained from Steam Decline Trends in the Cerro Prieto Geothermal Field",
+  "authors": [
+    "J. Ocampo",
+    "A. Pelayo",
+    "J. De León",
+    "K. Goyal",
+    "T. Box"
+  ],
+  "year": 1998,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1998/Ocampo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 23rd Workshop, SGP-TR-158, pp. 27–32",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=365",
+  "sha256": "3afedcfd08c2e991b43327cdb72d38a7d3b89c1869d987112298a8d4cc3c55c9",
+  "archive_authors": "J. Ocampo, A. Pelayo, J. De Leon , K. Goya, T. Box",
+  "archive_title": "RESERVOIR CHARACTERISTIC OBTAINED FROM STEAM DECLINE TRENDS IN THE CERRO PRIETO GEOTHERMAL FIELD"
+}
