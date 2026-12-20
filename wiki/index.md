@@ -132,6 +132,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [When does dissolved silica become a deposit?](concepts/silica-kinetics.md)
 
+- [Gorbach et al. (2006)](papers/sgw-2006-3027.md) — Does salt predict how quickly silicic acid polymerizes?
 - [Cooling and water purity](papers/sgw-1975-3718.md) — Barnes 1975
 - [Quenching Salton Sea brine](papers/sgw-1976-3663.md) — Downs 1976
 - [Colloids before scale](papers/sgw-1978-3600.md) — Weres 1978

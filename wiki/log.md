@@ -141,3 +141,7 @@ Added [Kuo et al. (2015)](papers/sgw-2015-20539.md) and revised the [comparison]
 ## 2026-12-20 · Aluminum inventory during feldspar replacement
 
 Added [Moller et al. (2007)](papers/sgw-2007-5098.md) and revised the [comparison](concepts/metals-in-silica.md) to distinguish equilibrium total aluminum from time-dependent reactive aluminum loss.
+
+## 2026-12-20 · Shared observations in the Kamchatka polymerization studies
+
+Added [Gorbach et al. (2006)](papers/sgw-2006-3027.md) and revised the [comparison](concepts/silica-kinetics.md) to distinguish a salt addition experiment from a comparison between two fields.

@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:3027",
+  "version": "Published proceedings PDF",
+  "title": "Silicic Acid Polymerization in Hydrothermal Solution",
+  "authors": [
+    "V.A. Gorbach",
+    "V.V. Potapov",
+    "V.N. Kashpura",
+    "N.A. Tyurina",
+    "S.V. Zubaha"
+  ],
+  "year": 2006,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2006/gorbach.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-179",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3027",
+  "sha256": "29e0c605e8aadee8ec418cb2a3d313f39d9d2d2c4ebc61804a5d70b0c613bf48",
+  "archive_authors": "Gorbach V.A., Potapov V.V.",
+  "archive_title": "Silicic Acid Polymerization in Hydrothermal Solution"
+}
