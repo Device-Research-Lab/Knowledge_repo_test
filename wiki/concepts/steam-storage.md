@@ -11,3 +11,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## What the Monteverdi measurements constrain
 
 [Bertani et al. (1996)](../papers/sgw-1996-1972.md) (pp. 4–6, Figs. 3–10) provide the cuttings evidence anticipated by [the 1995 study](../papers/sgw-1995-2405.md) (pp. 2–4). At 18 g/mol the MV2B repeat fits imply about 1.21 and 0.70 mg/g for one layer. The earlier 0.79 mg/g scenario falls between them, but assumed total field storage and fitted monolayer capacity describe different quantities. Capillary filling at high relative pressure further complicates the comparison. What fraction of the loading leaves intact rock during the simulated 20 years?
+
+## Early pressure loss at Big Geysers
+
+[Ramey (1990)](../papers/sgw-1990-2443.md) (pp. 3–4, Figs. 6–7 and p. 6, Table 1) shows why fitting only later production can conceal early curvature. The roughly 1% liquid saturation for equal phase masses in his example has a different denominator from the 1% porosity assumed by [Bertani et al. (1996)](../papers/sgw-1996-1972.md) (p. 6, Conclusion). One divides by pore volume, the other by bulk volume. Testing the field interpretation requires local rock measurements along the declining pore pressure path and a way to relate that pressure to the wellhead record.

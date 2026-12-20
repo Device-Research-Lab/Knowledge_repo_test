@@ -93,3 +93,7 @@ Added [Bertani et al. (1995)](papers/sgw-1995-2405.md) and revised the [comparis
 ## 2026-12-20 · What the Monteverdi measurements constrain
 
 Added [Bertani et al. (1996)](papers/sgw-1996-1972.md) and revised the [comparison](concepts/steam-storage.md) to distinguish measured uptake from extrapolated steam inventory.
+
+## 2026-12-20 · Early pressure loss at Big Geysers
+
+Added [Ramey (1990)](papers/sgw-1990-2443.md) and revised the [comparison](concepts/steam-storage.md) to distinguish wellhead pressure trends from inferred desorption.
