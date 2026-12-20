@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:5078",
+  "version": "Published proceedings PDF",
+  "title": "Chemical Stimulation in Near-Wellbore Geothermal Formations: Silica Dissolution in the Presence of Calcite at High Temperature and High pH",
+  "authors": [
+    "Peter Rose",
+    "Tianfu Xu",
+    "Katie Kovac",
+    "Mike Mella",
+    "Karsten Pruess"
+  ],
+  "year": 2007,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2007/rose.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=5078"
+}

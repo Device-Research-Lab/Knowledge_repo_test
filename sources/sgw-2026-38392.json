@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:38392",
+  "version": "Published proceedings PDF",
+  "title": "Sub- and Supercritical Geothermal Fluids – A Global Database",
+  "authors": [
+    "Eva SCHILL",
+    "William KIBIKAS",
+    "Tatiana PYATINA",
+    "Meng MENG",
+    "Nicole TAVERNA",
+    "Scott MELLO",
+    "Travis BROADHURST",
+    "Patrick DOBSON"
+  ],
+  "year": 2026,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2026/Schill2.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=38392"
+}

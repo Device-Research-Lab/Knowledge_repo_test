@@ -1,0 +1,16 @@
+{
+  "identifier": "IGAstandard:240",
+  "version": "Published proceedings PDF",
+  "title": "Scaling Plug Problems Observed In Some Cerro Prieto Geothermal Production Wells",
+  "authors": [
+    "Juan De Dios Ocampo Diaz",
+    "Andrés Pelayo Ledesma",
+    "Tom Box"
+  ],
+  "year": 2000,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2000/Ocampo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=240"
+}

@@ -1,0 +1,19 @@
+---
+title: "Where does precipitation actually restrict flow?"
+---
+
+Lab synthesis · Locators count PDF pages from the first sheet.
+
+**A single well pair can gain permeability at one end and lose it at the other.** In [Xu 2025](../papers/sgw-2025-38154.md) (pp. 8–9, Figs. 9–10 and §5), quartz experiments cover 300–500 °C and 25–50 MPa. The subsequent simulation predicts a more permeable region above the injector but roughly a tenfold permeability loss near the depressurizing producer. Only the reaction measurements are experimental. The spatial contrast still needs field validation.
+
+## Why models place damage differently
+
+- **Injection can also clog.** Mixing fronts in [Li 1978](../papers/sgw-1978-3597.md) (pp. 4–5, simulation discussion) and the Otake history match [Sutopo 1999](../papers/sgw-1999-316.md) (p. 7, conclusions) concentrate deposition near injection. [Robinson 1989](../papers/sgw-1989-2574.md) (p. 5, discussion) instead finds only small aperture effects. Compare inlet saturation, the temperature path and connectivity before transferring a radius or a change in permeability.
+- **Mineral identity matters.** Deep Berlin calculations favor quartz [Castro 2006](../papers/sgw-2006-3078.md) (p. 8, conclusions). The Coso study models amorphous silica and leaves upstream equipment exposed even when injection is redistributed [Park 2006](../papers/sgw-2006-3073.md) (p. 7, comparison of three strategies). The FORGE simulation shows different minerals gaining and losing volume in overlapping regions [Kumar 2025](../papers/sgw-2025-38053.md) (p. 9, Figs. 7–8 and 12 discussion).
+- **The hydraulic model matters.** A calculation that reproduced sealing behavior in one lithology missed residual granite flow [Keith 1983](../papers/sgw-1983-3124.md) (p. 7, model comparison). Stress can open a fracture while production temperature declines [Rawal 2010](../papers/sgw-2010-5659.md) (p. 6, Fig. 8). Silica history can constrain a fitted porosity [Lai 1985](../papers/sgw-1985-3197.md) (p. 5, Fig. 13 discussion), but that fit does not isolate chemistry. Fault recovery in [Dempsey 2012](../papers/sgw-2012-8248.md) (p. 8, discussion and conclusion) occurs on a geological timescale.
+
+## A discriminating test
+
+Compare paired inlet and outlet mass balances with interval pressure tests and fracture images before and after a change in flow. For cleaning, distinguish throughput-dependent silica dissolution [Rose 2007](../papers/sgw-2007-5078.md) (p. 5, Fig. 9 and discussion) from simultaneous attack on other minerals [Xu 2009](../papers/sgw-2009-5526.md) (p. 7, Fig. 10 and conclusions). Reconcile phases and pressure paths with [deep models](deep-models.md) and consider [mechanical alternatives](fracture-control.md). Does flow recover where solid volume actually fell?
+
+[Research index](../index.md)

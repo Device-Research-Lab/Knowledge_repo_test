@@ -13,4 +13,19 @@ Read [UMAP](papers/umap.md) and [HDBSCAN](papers/hdbscan.md). Added a [benchmark
 - Added [superhot well and transport evidence](concepts/superhot-silica.md) from [Friðleifsson et al. (2017)](papers/fridleifsson-2017.md), [Gunnarsson et al. (2024)](papers/gunnarsson-2024.md), [Yanagisawa & Kurata (2024)](papers/yanagisawa-2024.md), [Meyer et al. (2022)](papers/meyer-2022.md), [Chauhan et al. (2018)](papers/chauhan-2018.md).
 - Compared [scaling and mitigation](concepts/silica-scaling.md) across [Chumari & Odongo (2023)](papers/chumari-2023.md), [Utami et al. (2014)](papers/utami-2014.md), [Tusara et al. (2014)](papers/tusara-2014.md), [Terashi et al. (2024)](papers/terashi-2024.md), [Caruso Carter et al. (2026)](papers/caruso-carter-2026.md). Kept pressure readings, potential deposits and hydraulic responses separate. No common deposition rate could be established.
 
+### Stanford workshop review · 2026-12-20
+
+Added 100 papers from 1975–2026. Separated laboratory reaction data from reservoir forecasts, linked overlapping well reports and flagged scale–corrosion tradeoffs. Several papers describe the same wells or experimental programs. The count refers to publications. The [directory](index.md) lists every record. The selection covers one proceedings archive. Checks for later journal versions and corrections outside that archive remain incomplete.
+
+- [Where does precipitation actually restrict flow?](concepts/reactive-flow.md) · 13 papers
+- [When does dissolved silica become a deposit?](concepts/silica-kinetics.md) · 10 papers
+- [What would demonstrate successful scale control?](concepts/scale-diagnosis.md) · 11 papers
+- [Can deliberate removal intercept silica before reinjection?](concepts/silica-recovery.md) · 8 papers
+- [Can a low scaling rate conceal corrosion risk?](concepts/steam-corrosion.md) · 5 papers
+- [When should a fracture stay open or close?](concepts/fracture-control.md) · 6 papers
+- [Which observations justify drilling a superhot target?](concepts/superhot-targets.md) · 14 papers
+- [How do deep models connect to downhole observations?](concepts/deep-models.md) · 11 papers
+- [What must survive drilling and completion?](concepts/superhot-wells.md) · 10 papers
+- [What separates a heat resource from sustained production?](concepts/superhot-development.md) · 12 papers
+
 [Home](index.md)

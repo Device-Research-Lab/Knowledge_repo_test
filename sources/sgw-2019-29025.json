@@ -1,0 +1,16 @@
+{
+  "identifier": "IGAstandard:29025",
+  "version": "Published proceedings PDF",
+  "title": "Seismic Imaging of Supercritical Geothermal Reservoir Using Full-waveform Inversion Method",
+  "authors": [
+    "Junzo Kasahara",
+    "Yoko Hasada",
+    "Takashi Yamaguchi"
+  ],
+  "year": 2019,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2019/Kasahara1.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=29025"
+}
