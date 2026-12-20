@@ -261,3 +261,7 @@ Added [McLin et al. (2008)](papers/sgw-2008-5296.md) and revised the [comparison
 ## 2026-12-20 · A positive calcite index leaves the deposition rate open
 
 Added [Stănăşel et al. (2002)](papers/sgw-2002-53.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish calcite saturation from mineral identification in pipe deposits.
+
+## 2026-12-20 · Similar power gains can accompany unequal injectivity changes
+
+Added [Malate et al. (1998)](papers/sgw-1998-356.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish production gains from changes in injectivity after treatment.

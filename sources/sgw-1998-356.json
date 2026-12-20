@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:356",
+  "version": "Published proceedings PDF",
+  "title": "Matrix Stimulation Treatment of Geothermal Wells Using Sandstone Acid",
+  "authors": [
+    "R. C. M. Malate",
+    "J. J. C. Austria",
+    "Z. F. Sarmiento",
+    "G. Di Lullo",
+    "P. A. Sookprasong",
+    "E. S. Francia"
+  ],
+  "year": 1998,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1998/Malate.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 23rd Workshop, SGP-TR-158, pp. 375–378",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=356",
+  "sha256": "0379f32e88d9835e20d0b4f2f9c4eb0e09b9c5f316a34524f4700ff9554d6781",
+  "archive_authors": "R. C. M. Malate, J. J. C. Austria, Z. F. Sarmiento, G. Di Lullo, P.A. Sookprasong, E. S. Francis",
+  "archive_title": "MATRIX STIMULATION TREATMENT OF GEOTHERMAL WELLS USING SANDSTONE ACID"
+}

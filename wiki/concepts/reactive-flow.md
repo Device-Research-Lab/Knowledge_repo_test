@@ -121,3 +121,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A positive calcite index leaves the deposition rate open
 
 [Stănăşel et al. (2002)](../papers/sgw-2002-53.md) (PDF pp. 2–4, Table 2 and Figs. 4–6) found calcite in Felix piping while Nufăr had more calcium in mg/L and no reported scaling problem. [McLin et al. (2008)](../papers/sgw-2008-5296.md) (PDF pp. 2–3, Figs. 2–3) found that the dominant carbonate on a dosing tube changed with depth in a flashing well. A dimensionless saturation index and a mineral percentage each leave the growth rate unknown. Could timed coupons at matched local temperatures and documented gas losses establish carbonate mass per area per day in each flow regime?
+
+## Similar power gains can accompany unequal injectivity changes
+
+[Malate et al. (1998)](../papers/sgw-1998-356.md) (pp. 377–378, Tables 1–2) report similarly sized gains in production capacity despite a more than fivefold difference in the absolute injectivity gains at two producers. [Malate et al. (1999)](../papers/sgw-1999-294.md) (PDF p. 3, Tables 3–4) instead calculate injection capacity gains of 40 and 67 kg/s after soaking and treating OP-1RD and OP-2RD. Converting an injectivity index in L/s/MPa to mass flow requires a pressure difference and fluid density. Predicting electric output also requires production enthalpy and plant conversion data. The two studies cannot rank acid treatments by percentage gain alone.
