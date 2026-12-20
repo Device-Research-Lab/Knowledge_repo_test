@@ -281,3 +281,7 @@ Added [Nielson et al. (2019)](papers/sgw-2019-29061.md) and revised the [compari
 ## 2026-12-20 · Different temperatures at Mountain Home answer different questions
 
 Added [Atkinson et al. (2017)](papers/sgw-2017-27850.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish measured homogenization temperatures from pressure-dependent trapping estimates.
+
+## 2026-12-20 · The longer Newberry catalogue contains fewer reported detections
+
+Added [Templeton et al. (2014)](papers/sgw-2014-19902.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish events detected by template matching from events relocated with arrival times.

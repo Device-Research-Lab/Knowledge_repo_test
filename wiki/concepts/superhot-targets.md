@@ -27,3 +27,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 ## Different temperatures at Mountain Home answer different questions
 
 [Atkinson et al. (2017)](../papers/sgw-2017-27850.md) (pp. 1–4, Figs. 2–4) report 140 °C artesian water at 1,745 m in MH-2B and a historical trapping estimate up to 368 °C. [Nielson et al. (2019)](../papers/sgw-2019-29061.md) (pp. 1–3, abstract, §2 and references) give a 150 °C maximum for MH-2 and cite a 2015 thesis for a 340 °C inclusion estimate. The common entry depth suggests related observations. The papers give different distances from MH-1, about 1.5 and 4 km respectively. Check well coordinates, borehole branches, sample identifiers and pressure corrections before pooling the records. The difference between the historical estimates cannot establish cooling over time.
+
+## The longer Newberry catalogue contains fewer reported detections
+
+[Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 1–2 and 5) report 235 original events plus 164 additions for September 2012–September 2013. [Matzel et al. (2014)](../papers/sgw-2014-19859.md) (p. 2) report 204 conventional detections plus 249 additions for October–December 2012 alone. The shorter interval lies inside the longer one, yet the implied total is 453 versus 399. The papers describe different analyses of overlapping observations. Without event times and selection rules for both catalogues, neither a combined count nor a change in seismicity rate is defensible. Match origin times, station coverage and magnitude thresholds before comparing the two swarms.
