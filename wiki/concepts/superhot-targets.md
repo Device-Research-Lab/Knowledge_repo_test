@@ -91,3 +91,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Do the Krafla fracture directions identify a flow path?
 
 [Tang et al. (2005)](../papers/sgw-2005-806.md) (pp. 2–4 and 7, Figs. 2–4 and Discussion) infer two major fracture directions around K-26 from waves crossing a volume of rock. [Bakht (2001)](../papers/sgw-2001-123.md) (pp. 1–2, drilling history) reports circulation loss above 40 L/s at KJ-28 and no cuttings below 808 m. Neither the loss rate at a separate well nor delay in ms/km establishes a connection between the wells. A pressure response at an isolated KJ-28 interval during a controlled K-26 rate change would test that connection.
+
+## Can Krafla seismic data verify a permeability ratio?
+
+[Bodvarsson et al. (1982)](../papers/sgw-1982-3431.md) (pp. 213, 215 and 217, Table 1 and Fig. 11) test a vertical-to-horizontal permeability ratio of five to match pressures. [Tang et al. (2005)](../papers/sgw-2005-806.md) (pp. 5–7, Table 1 and Fig. 6) infer steeply dipping fractures at P23 from shear-wave splitting. Steep cracks could carry vertical flow, but their dip gives no hydraulic aperture or connectivity. Testing the ratio would require pressure interference measurements across both vertical and lateral offsets.

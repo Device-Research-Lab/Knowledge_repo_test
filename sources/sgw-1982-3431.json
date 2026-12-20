@@ -1,0 +1,25 @@
+{
+  "identifier": "IGAstandard:3431",
+  "version": "Published proceedings PDF",
+  "title": "Modeling Studies of the Natural State of the Krafla Geothermal Field, Iceland",
+  "authors": [
+    "Gudmundur S. Bodvarsson",
+    "Karsten Pruess",
+    "Valgardur Stefansson",
+    "Einar T. Eliasson"
+  ],
+  "year": 1982,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1982/Gudmundur.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 8th Workshop, SGP-TR-60, pp. 211–217",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3431",
+  "sha256": "e438b1abc3c913646ff004f6080ea8120dd5c9e75edc59da7c69d69941666d06",
+  "archive_authors": "Gudmundur, Bodvarsson, Karsten Pruess, Valgardur Stefansson, Einar T. Eliasson",
+  "archive_title": "Modeling Studies of the Natural State of the Krafla Geothermal Field, Iceland",
+  "aliases": [
+    "OSTI:6465801",
+    "LBL-14978",
+    "CONF-821214-8"
+  ]
+}

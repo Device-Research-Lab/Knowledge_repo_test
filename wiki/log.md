@@ -381,3 +381,7 @@ Added [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) and revised the [compa
 ## 2026-12-20 · Do the Krafla fracture directions identify a flow path?
 
 Added [Tang et al. (2005)](papers/sgw-2005-806.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish fracture orientations inferred from seismic waves from evidence for hydraulic communication.
+
+## 2026-12-20 · Can Krafla seismic data verify a permeability ratio?
+
+Added [Bodvarsson et al. (1982)](papers/sgw-1982-3431.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish modeled directional permeability from seismic estimates of fracture orientation.
