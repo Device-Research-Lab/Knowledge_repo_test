@@ -245,3 +245,7 @@ Added [Pająk et al. (2025)](papers/sgw-2025-38090.md) and revised the [comparis
 ## 2026-12-20 · Cooling and flow reversal probe different causes of resistance
 
 Added [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish recovery on cooling from recovery on reversing flow.
+
+## 2026-12-20 · Clay release leaves the fate of mobile particles open
+
+Added [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish modeled release from quartz from subsequent capture in pore throats.

@@ -105,3 +105,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Cooling and flow reversal probe different causes of resistance
 
 [Rosenbrand et al. (2013)](../papers/sgw-2013-19124.md) (PDF pp. 1–4, 9) report a hot core whose apparent permeability responds to flow speed more than direction. [Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 5–9, Table 1 and Fig. 4) fit 72 hours of field injection pressure with accumulating sediment. The core response raises a testable alternative for a pressure rise. Does resistance persist at the original rate after cooling and correcting for fluid viscosity? Converting the model sediment concentration in kg/m³ to a viscosity correction would require the suspended fraction and its rheology. Clay transport in GT-2 remains unverified.
+
+## Clay release leaves the fate of mobile particles open
+
+[Rosenbrand et al. (2012)](../papers/sgw-2012-8343.md) (PDF pp. 5–7, Table 2 and Figs. 5–7) propose that cooling clears temporary bridges. [Rosenbrand et al. (2013)](../papers/sgw-2013-19124.md) (PDF pp. 4–9, Figs. 3–6) also allow suspended clay to increase flow resistance. These are related analyses. The earlier sphere model extrapolates mean potentials in mV to 150 °C. The later planar model varies face and edge charge density at 80 °C. Matching the two requires the same geometry and a potential–charge relation at the same temperature and ionic strength. Neither calculation establishes a safe salinity for injection.
