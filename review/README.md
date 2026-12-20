@@ -4,13 +4,13 @@
 
 ## Silica and superhot resources
 
-[Browse 414 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (344) and OSTI (70). The remaining PDFs span 4,422 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
+[Browse 413 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (343) and OSTI (70). The remaining PDFs span 4,416 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
 
-[Read the comparison of four studies of metals in silica](../wiki/concepts/metals-in-silica.md). The first 54 titles in the queue match the silica or superhot resource vocabulary.
+[Read the comparison of four studies of metals in silica](../wiki/concepts/metals-in-silica.md). The first 53 titles in the queue match the silica or superhot resource vocabulary.
 
 ## Review progress on 2026-12-20
 
-86 studies moved into the wiki. All 1,414 remaining local PDFs matched their queued SHA-256 hashes (14,945 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
+87 studies moved into the wiki. All 1,413 remaining local PDFs matched their queued SHA-256 hashes (14,939 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
 
 **Citation holds.** These seven preprints request author permission before citation. Locate a published version or confirm permission before using results.
 

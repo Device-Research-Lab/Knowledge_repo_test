@@ -337,3 +337,7 @@ Added [Yanagisawa et al. (2002)](papers/sgw-2002-64.md) and revised the [compari
 ## 2026-12-20 · How can a deep well test a predicted circulation boundary?
 
 Added [Lippmann et al. (1997)](papers/sgw-1997-430.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a predicted loss of fracture flow at Cerro Prieto from a measured conductive interval at Kakkonda.
+
+## 2026-12-20 · Following Kakkonda well 13 from production to pipeline scale
+
+Added [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish average vertical permeability from flow capacity at the granite contact.

@@ -47,3 +47,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## How can a deep well test a predicted circulation boundary?
 
 [Lippmann et al. (1997)](../papers/sgw-1997-430.md) (pp. 23–27, Figs. 9–10 and Summary) infer a possible circulation limit near 5 km at Cerro Prieto from declining seismicity. Both quartz sealing and plastic closure could restrict flow there. [Shigeno (2000)](../papers/sgw-2000-256.md) (p. 7, Summary) reports a conductive interval above 500 °C near the bottom of Kakkonda WD-1a at 3,729 m total depth. The Kakkonda log supports the possibility of intense heat below circulation. It cannot calibrate the Mexican transition depth or identify the sealing mechanism. Pair recovered temperature profiles with interval flow tests and examine fracture fills for quartz before attributing low permeability to precipitation.
+
+## Following Kakkonda well 13 from production to pipeline scale
+
+[Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 30, 32–33, Figs. 6 and 8) identify well 13 as K1-3 and report high steam output with little liquid despite evidence for pressure communication with the shallow reservoir. [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2–3, Fig. 3 and Table 1) infer shallow inflow from evolving fluid chemistry and temperature estimates at well 13. Pressure communication makes mixing plausible but supplies no mixing fraction. To relate the later drop in silica percentage to dilution, reconstruct liquid and steam flows at each sampling date and measure total deposit mass.

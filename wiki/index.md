@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) — How did Kakkonda wells produce so much steam from a low-permeability reservoir?
 - [Lippmann et al. (1997)](papers/sgw-1997-430.md) — Would a 6 km well at Cerro Prieto still encounter circulating brine?
 - [Yanagisawa et al. (2002)](papers/sgw-2002-64.md) — What changed in Kakkonda pipeline scale as production continued?
 - [Dean et al. (2013)](papers/sgw-2013-19018.md) — Can room-temperature lithium tests calibrate Newberry fracture area?
