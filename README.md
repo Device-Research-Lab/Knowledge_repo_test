@@ -1,6 +1,7 @@
 # Lab literature wiki
 
 [Start reading](wiki/index.md) · [Rate comparison](wiki/concepts/throughput.md) · [Editorial instructions](AGENTS.md)
+[Geothermal reading queue](review/README.md) · 500 candidates awaiting review
 
 The pilot compares two published software papers. The shared synthesis identifies a missing benchmark. Source records live separately from the public notes.
 
