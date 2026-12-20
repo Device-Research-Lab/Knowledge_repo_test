@@ -157,3 +157,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Slow decline can coexist with surface fouling
 
 [Ocampo et al. (1998)](../papers/sgw-1998-365.md) (pp. 29 and 31, Fig. 5 and conclusions) associate a 5% annual decline factor after workover at steam-rich well 615 with limited silica precipitation. [Ocampo et al. (1999)](../papers/sgw-1999-300.md) (pp. 2–3, Fig. 2 and Table 2) report 11 surface orifice cleanouts there in 1998 averaging 1.84 t/h gained per event. The observations concern different periods and locations. A gain in t/h cannot be subtracted from an annual percentage decline. Reconstruct the rate history with cleanout dates and choke settings, then examine the trend between interventions for evidence of a persistent subsurface restriction.
+
+## A slower decline can follow incomplete steam recovery
+
+For Cerro Prieto well 607, [Ocampo-Díaz and Vaca-Serrano (2005)](../papers/sgw-2005-782.md) (p. 6, Table 2) list 71.5% of initial steam flow after vertical deepening. [Ocampo et al. (1998)](../papers/sgw-1998-365.md) (pp. 28–29, Fig. 2) report a drop in the fitted annual harmonic decline factor from 45% to 12% after deepening. A well can sustain a lower output for longer. The recovery ratio gives a level, while the decline factor describes change over time. Confirm the intervention dates and compare cumulative steam over a common interval at matched operating pressure before ranking repairs. The later paper gives conflicting dates for Table 2 (pp. 2 and 6).

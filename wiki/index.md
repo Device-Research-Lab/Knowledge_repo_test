@@ -119,6 +119,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Ocampo-Díaz and Vaca-Serrano (2005)](papers/sgw-2005-782.md) — How often did Cerro Prieto workovers restore initial steam flow?
 - [Ocampo et al. (1998)](papers/sgw-1998-365.md) — Can steam decline reveal where silica forms at Cerro Prieto?
 - [Ocampo et al. (1999)](papers/sgw-1999-300.md) — How much steam returned after orifice plate cleanouts at Cerro Prieto?
 - [Goyal et al. (1980)](papers/sgw-1980-3481.md) — How does scale location bias inferred bottomhole pressure at Cerro Prieto?

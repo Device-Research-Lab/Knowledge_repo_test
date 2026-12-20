@@ -325,3 +325,7 @@ Added [Ocampo et al. (1999)](papers/sgw-1999-300.md) and revised the [comparison
 ## 2026-12-20 · Slow decline can coexist with surface fouling
 
 Added [Ocampo et al. (1998)](papers/sgw-1998-365.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted decline factor from direct evidence of silica accumulation.
+
+## 2026-12-20 · A slower decline can follow incomplete steam recovery
+
+Added [Ocampo-Díaz and Vaca-Serrano (2005)](papers/sgw-2005-782.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish steam recovered relative to startup from the subsequent rate of decline.

@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:782",
+  "version": "Published proceedings PDF",
+  "title": "Analysis of Workover Techniques in Geothermal Wells of Cerro Prieto Field, Mexico",
+  "authors": [
+    "Juan de Dios Ocampo-Díaz",
+    "Jaime E. Vaca-Serrano"
+  ],
+  "year": 2005,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2005/ocampo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 30th Workshop, SGP-TR-176",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=782",
+  "sha256": "a287008ec962ab89932c38e3217e5152abab295d646e08d333ec250a443e165d",
+  "archive_authors": "Juan De Dios Ocampo-DÌaz, Jaime E. Vaca Serrano",
+  "archive_title": "Analysis of Workover Techniques in Geothermal Wells of Cerro Prieto Field, Mexico"
+}
