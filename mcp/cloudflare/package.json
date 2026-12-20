@@ -5,7 +5,7 @@
   "scripts": {
     "build": "python3 snapshot.py",
     "test": "node --test worker.test.mjs oauth.test.mjs",
-    "deploy": "node deploy.mjs"
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "wrangler": "4.176.0"
