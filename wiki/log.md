@@ -44,12 +44,12 @@ Compared [Río Perlas](papers/sgw-2018-28149.md), [Klausturholar](papers/sgw-200
 
 ## 2026-12-20 · Check the boiling front before interpreting silica loss
 
-Added [Truesdell (1979)](papers/sgw-1979-3548.md) and revised the [comparison](concepts/reactive-flow.md) to address can wellhead chemistry conceal aquifer boiling.
+Added [Truesdell (1979)](papers/sgw-1979-3548.md) and revised the [comparison](concepts/reactive-flow.md) to explain how a stationary boiling front can escape detection.
 
 ## 2026-12-20 · Distinguish mixing from mineral removal
 
-Added [Giriarso (2017)](papers/sgw-2017-27905.md) and revised the [comparison](concepts/reactive-flow.md) to address can a spring constrain reservoir enthalpy at Ulubelu.
+Added [Giriarso (2017)](papers/sgw-2017-27905.md) and revised the [comparison](concepts/reactive-flow.md) to separate steam loss from dilution at Ulubelu.
 
 ## 2026-12-20 · Check the mass basis before comparing temperatures
 
-Added [Verma (2000)](papers/sgw-2000-266.md) and revised the [comparison](concepts/reactive-flow.md) to address how much does vapor change the silica temperature at Cerro Prieto.
+Added [Verma (2000)](papers/sgw-2000-266.md) and revised the [comparison](concepts/reactive-flow.md) to check the vapor fraction used at Cerro Prieto.
