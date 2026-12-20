@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:38090",
+  "version": "Published proceedings PDF",
+  "title": "Analyzing the Impact of Mineral Precipitation from Geothermal Water on the Injectivity of Wells",
+  "authors": [
+    "Leszek Pająk",
+    "Paweł Wojnarowski",
+    "Barbara Tomaszewska"
+  ],
+  "year": 2025,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Pajak1.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 50th Workshop, SGP-TR-229, pp. 1–10",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=38090",
+  "sha256": "ab9d2610e5e22e411690ca08a537dd5809417f980e6df19db56f5628931c4260",
+  "archive_authors": "Leszek PAJĄK, Paweł WOJNAROWSKI, Barbara TOMASZEWSKA",
+  "archive_title": "Analyzing the Impact of Mineral Precipitation from Geothermal Water on the Injectivity of Wells"
+}

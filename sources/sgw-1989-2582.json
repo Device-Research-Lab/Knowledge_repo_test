@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:2582",
+  "version": "Published proceedings PDF",
+  "title": "The Occurrence of Acid-Leached Graywacke at The Geysers, Sonoma County, California",
+  "authors": [
+    "Jeffrey Sternfeld",
+    "Mark Walters"
+  ],
+  "year": 1989,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1989/Sternfeld.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-122, pp. 181–187",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2582",
+  "sha256": "960f69f9f3ccd6a67a12878c84ad758981b8292feee7e8acb4876ae88b7ede0e",
+  "archive_authors": "J. Sternfeld, M. Walters",
+  "archive_title": "The Occurrence of Acid-Leached Graywacke at the Geysers, Sonoma County, California"
+}

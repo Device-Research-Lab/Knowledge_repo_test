@@ -1,0 +1,20 @@
+{
+  "archive_title": "Deposition Analysis and Testing of Chemical Inhibitors",
+  "identifier": "IGAstandard:107",
+  "version": "Published proceedings PDF",
+  "title": "Deposition Analysis and Testing of Chemical Inhibitors",
+  "authors": [
+    "Oana Stănăşel",
+    "Sverrir Thorhallsson",
+    "Hrefna Kristmannsdottir",
+    "Ludovic Gilău"
+  ],
+  "year": 2003,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2003/Stanasel.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-173",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=107",
+  "sha256": "8ca7e62c2ad473d9d788f1685bb6cfc55f5bde5f578deca0b7444c5fae28acb4",
+  "archive_authors": "Oana Stanasel, Sverrir Thorhallsson, Hrefna Kristmannsdottir, Ludovic Gilau"
+}

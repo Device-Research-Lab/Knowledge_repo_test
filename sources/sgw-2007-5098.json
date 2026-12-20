@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:5098",
+  "version": "Published proceedings PDF",
+  "title": "Thermodynamic Model for Predicting Interactions of Geothermal Brines with Hydrothermal Aluminum Silicate Minerals",
+  "authors": [
+    "Nancy Moller",
+    "Christomir Christov",
+    "John Weare"
+  ],
+  "year": 2007,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2007/moller.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-183",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=5098",
+  "sha256": "ab21b9c7e6d9ffa57320da364f2989576792773779b5ea6863728bdc8f651da2",
+  "archive_authors": "Nancy Moller, Christomir Christov and John Weare",
+  "archive_title": "Thermodynamic Model for Predicting Interactions of Geothermal Brines with Hydrothermal Aluminum Silicate Minerals"
+}

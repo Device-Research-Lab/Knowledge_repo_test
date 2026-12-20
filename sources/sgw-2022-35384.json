@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:35384",
+  "version": "Published proceedings PDF",
+  "title": "Hydrodynamic Characterisitics of Two-phase Fluid Flow Affecting Calcite Deposition Rate in a Geothermal Wellbore",
+  "authors": [
+    "Vijay Chauhan",
+    "Gudrun Saevarsdottir",
+    "Yonatan A. Tesfahunegn",
+    "Einar Asbjornsson",
+    "Maria Gudjonsdottir"
+  ],
+  "year": 2022,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2022/Chauhan.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 47th Workshop, SGP-TR-223, pp. 1–5",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=35384",
+  "sha256": "64efe1eeb27ffe78afe51a9a5b522c7f4e079fbf56ed12b7aee2cf2b3ed0efd4",
+  "archive_authors": "Vijay CHAUHAN, Gudrun SAEVARSDOTTIR, Maria GUDJONSDOTTIR",
+  "archive_title": "Hydrodynamics Characterisitics of Two-phase Fluid Flow Affecting Calcite Deposition Rate in a Geothermal Wellbore"
+}

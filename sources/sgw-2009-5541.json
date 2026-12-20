@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:5541",
+  "version": "Published proceedings PDF",
+  "title": "Heat Transfer in a Geothermal System of Mutnovsky Volcano: The Influence of the Form, Discharge of Magma Chamber Degassing and Rocks Permeability",
+  "authors": [
+    "Roman I. Pashkevich",
+    "Vitaly V. Taskin"
+  ],
+  "year": 2009,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2009/pashkevi.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 34th Workshop, SGP-TR-187, PDF pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=5541",
+  "sha256": "105892328ecbf7a10a465a4a22018d50395ff49cf5f6235fd55301c6bf81fe29",
+  "archive_authors": "R.I. Pashkevich, V.V. Taskin",
+  "archive_title": "Heat Transfer in Geothermal System of Mutnovsky Volcano: the Influence of the Form, Discharge of Magma Chamber Degassing and Rocks Permeability"
+}

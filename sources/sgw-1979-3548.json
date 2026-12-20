@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:3548",
+  "version": "Published proceedings PDF",
+  "title": "Aquifer Boiling May Be Normal in Exploited High-Temperature Geothermal Systems",
+  "authors": [
+    "A. H. Truesdell"
+  ],
+  "year": 1979,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1979/Truesdell.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, pp. 299–303",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3548",
+  "sha256": "39c710e31fe671fc8b4e93a77ef1c7fb2142fb72c47cb65224628d41a0a25c89",
+  "archive_authors": "A. H. Truesdell",
+  "archive_title": "Aquifer Boiling May Be Normal in Exploited High-Temperature Geothermal Systems"
+}

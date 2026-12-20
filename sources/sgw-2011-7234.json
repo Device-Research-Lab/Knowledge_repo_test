@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:7234",
+  "version": "Published proceedings PDF",
+  "title": "Geochemical Modeling of Water-Rock-Proppant Interactions",
+  "authors": [
+    "Kristie McLin",
+    "Daniel Brinton",
+    "Joseph Moore"
+  ],
+  "year": 2011,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/mclin.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-191",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7234",
+  "sha256": "94f9f83f681f01d318c41d6d712ad57ae4dcb5dc45b4f46786b9b1877f7c59ae",
+  "archive_authors": "Kristie McLin, Daniel Brinton, and Joseph Moore",
+  "archive_title": "Geochemical Modeling of Water-Rock-Proppant Interactions"
+}

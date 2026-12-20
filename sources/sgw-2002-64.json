@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:64",
+  "version": "Published proceedings PDF",
+  "title": "Scale Variation of the Production Wells from Deep Reservior in Kakkonda Field",
+  "authors": [
+    "Norio Yanagisawa",
+    "Koichiro Fujimoto",
+    "Yasuyuki Hishi"
+  ],
+  "year": 2002,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2002/Yanagisa.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 27th Workshop, SGP-TR-171",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=64",
+  "sha256": "3aff11db4a39408e14bc5c9db9e631d2a18402018a89ee226a8d885c0c1ea3ab",
+  "archive_authors": "Norio Yanagisawa, Koichiro Fujimoto and Yasuyuki Hishi",
+  "archive_title": "SCALE VARIATION OF THE PRODUCTION WELLS FROM DEEP RESERVIOR IN KAKKONDA FIELD"
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:20482",
+  "version": "Published proceedings PDF",
+  "title": "Modeling of Calcite Scaling and Estimation of Gas Breakout Depth in a Geothermal Well by Using PHREEQC",
+  "authors": [
+    "Taylan Akin",
+    "Aygün Güney",
+    "Hulusi Kargi"
+  ],
+  "year": 2015,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2015/Akin.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 40th Workshop, SGP-TR-204, pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=20482",
+  "sha256": "62cfa937c74f137742c37d3061f724c07edcbf88cc27032aff99ce2c7afe9a03",
+  "archive_authors": "Taylan AKIN, Aygün GÜNEY, Hulusi KARGI",
+  "archive_title": "Modeling of Calcite Scaling and Estimation of Gas Breakout Depth in A Geothermal Well by Using PHREEQC"
+}

@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:2443",
+  "version": "Published proceedings PDF",
+  "title": "Adsorption in Vapor-Dominated Systems",
+  "authors": [
+    "Henry J. Ramey, Jr."
+  ],
+  "year": 1990,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1990/Ramey.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-130, pp. 237–242",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2443",
+  "sha256": "8d2c9bb65c54ee6d62fd6ace95fae6ac3edf54eccfb3baf80be05e10911b35a6",
+  "archive_authors": "H.J. Ramey, Jr.",
+  "archive_title": "Adsorption in Vapor-Dominated System"
+}

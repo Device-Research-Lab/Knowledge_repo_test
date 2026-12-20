@@ -1,0 +1,23 @@
+{
+  "identifier": "IGAstandard:3505",
+  "version": "Published proceedings PDF",
+  "title": "Effect of Temperature and Solution Composition on the Permeability of St. Peters Sandstone: Role of Iron (III)",
+  "authors": [
+    "J. M. Potter",
+    "A. Nur",
+    "W. E. Dibble Jr."
+  ],
+  "year": 1980,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1980/Potter.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 6th Workshop, SGP-TR-50-43, pp. 316–321",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3505",
+  "sha256": "41c62e1f80859175ef026b686081190338e37578790a6163164dee122fe65223",
+  "archive_authors": "J.M. Potter, A. Nur, W.E. Dibble Jr.",
+  "archive_title": "Effect of Temperature and Solution Composition on the Permeability of St. Peters Sandstone: Role of Iron (III)",
+  "aliases": [
+    "OSTI:889219",
+    "SGP-TR-50-43"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:300",
+  "version": "Published proceedings PDF",
+  "title": "Improvement in Steam Production Through Orifice Plate Cleanout in the Cerro Prieto Geothermal Field",
+  "authors": [
+    "Juan Ocampo",
+    "Andrés Pelayo",
+    "Jesús De Leon Vivar",
+    "Keshav Goyal",
+    "Tom Box"
+  ],
+  "year": 1999,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1999/Ocampo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 24th Workshop, SGP-TR-162, PDF pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=300",
+  "sha256": "0861872060ef00c43a980276cab1a20f4f9893a01b09aeb4c13bbe32dcde5afa",
+  "archive_authors": "Ocampo Juan, Pelayo AndrÈs, De Leon Vivar Jes?s, Goyal Keshav, Box Tom",
+  "archive_title": "IMPROVEMENT IN STEAM PRODUCTION THROUGH ORIFICE PLATE CLEANOUT IN THE CERRO PRIETO GEOTHERMAL FIELD"
+}

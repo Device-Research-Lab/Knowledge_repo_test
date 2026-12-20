@@ -1,7 +1,8 @@
 # Lab literature wiki
 
 [Start reading](wiki/index.md) · [Rate comparison](wiki/concepts/throughput.md) · [Editorial instructions](AGENTS.md)
-[Geothermal reading queue](review/README.md) · 500 candidates awaiting review
+
+Awaiting review · [1,000 general geothermal papers](review/general-geothermal.md) · [400 silica and superhot resource candidates](review/README.md)
 
 The pilot compares two published software papers. The shared synthesis identifies a missing benchmark. Source records live separately from the public notes.
 

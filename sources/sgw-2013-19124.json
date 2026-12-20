@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:19124",
+  "version": "Published proceedings PDF",
+  "title": "Kaolinite Mobilisation in Sandstone: Pore Plugging vs. Suspended Particles",
+  "authors": [
+    "Esther Rosenbrand",
+    "Ida Lykke Fabricius",
+    "Frans Kets"
+  ],
+  "year": 2013,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2013/Rosenbrand.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 38th Workshop, SGP-TR-198, PDF pp. 1–12",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19124",
+  "sha256": "9714d82926301340a0c2a51244cf6ef64536610f2687f104adf11791846ff379",
+  "archive_authors": "Esther ROSENBRAND, Ida LYKKE FABRICIUS, Frans KETS",
+  "archive_title": "Kaolinite Mobilisation in Sandstone: Pore Plugging vs. Suspended Particles"
+}

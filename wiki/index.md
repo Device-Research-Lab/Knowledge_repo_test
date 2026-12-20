@@ -19,6 +19,73 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [What must survive drilling and completion?](concepts/superhot-wells.md)
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md)
 
+## Reservoir chemistry and mixing
+
+- [Verma (2000)](papers/sgw-2000-266.md) — How much does vapor change the silica temperature at Cerro Prieto?
+- [Giriarso (2017)](papers/sgw-2017-27905.md) — Can a spring constrain reservoir enthalpy at Ulubelu?
+- [Truesdell (1979)](papers/sgw-1979-3548.md) — Can wellhead chemistry conceal aquifer boiling?
+
+## Silica products from separated water
+
+- [Potapov et al. (2018)](papers/sgw-2018-28273.md) — What throughput did the Mutnovsky silica module demonstrate?
+- [Potapov et al. (2017)](papers/sgw-2017-27969.md) — How much silica went into the Kamchatka kerbstones?
+- [Potapov et al. (2011)](papers/sgw-2011-7231.md) — Does a coarser silica sol produce less powder surface area?
+
+## [Which temperature does an Ilan sample record?](concepts/ilan-temperature.md)
+
+- [Kuo et al. (2015)](papers/sgw-2015-20539.md) — How reproducible is the 1.9 km circulation depth at Chingshui?
+- [Chou et al. (2020)](papers/sgw-2020-29233.md) — How quickly does rainfall change thermal water in Ilan?
+- [Kuo et al. (2017)](papers/sgw-2017-27926.md) — How tightly do mineral equilibria constrain Chingshui temperatures?
+- [Liu et al. (2017)](papers/sgw-2017-27935.md) — Was the later calcite episode hotter?
+- [Chen et al. (2016)](papers/sgw-2016-26396.md) — Which inclusions give the highest temperatures at HongTsaiLing?
+- [Liu et al. (2015)](papers/sgw-2015-20546.md) — Where does the shallow temperature gradient reverse?
+
+## [Where does steam come from as reservoir pressure falls?](concepts/steam-storage.md)
+
+- [Truesdell et al. (1994)](papers/sgw-1994-2386.md) — How strong is the magmatic gas signal at Prati 37?
+- [Sternfeld and Walters (1989)](papers/sgw-1989-2582.md) — Does bleached graywacke mark the former steam reservoir roof?
+- [Moore (1992)](papers/sgw-1992-2288.md) — Did dilute water reach the hottest parts of The Geysers?
+- [Hulen et al. (1997)](papers/sgw-1997-424.md) — When did the SB-15-D vein cool through 290 °C?
+- [Moore et al. (1998)](papers/sgw-1998-359.md) — Why did quartz dissolve and then grow again at The Geysers?
+- [Allis and Shook (1999)](papers/sgw-1999-272.md) — Could dilation create a steam reservoir without venting at The Geysers?
+- [Truesdell (1991)](papers/sgw-1991-2313.md) — Why is the temperature jump so sharp in the northwest Geysers?
+- [Pruess and O’Sullivan (1992)](papers/sgw-1992-2293.md) — Why can suction speed liquid flow yet barely change steam recovery?
+- [Ramey (1990)](papers/sgw-1990-2443.md) — Can pressure decline identify desorption at Big Geysers?
+- [Bertani et al. (1996)](papers/sgw-1996-1972.md) — Can Monteverdi cuttings support a fifteenfold steam inventory?
+- [Bertani et al. (1995)](papers/sgw-1995-2405.md) — How much does assumed water storage change the Monteverdi forecast?
+
+## Field tests and mapping
+
+[Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.
+
+- [Arias Molina and Rojas-Hernández (2018)](papers/sgw-2018-28149.md) — Which Río Perlas spring presents less silica risk?
+- [Oana Stănăşel et al. (2003)](papers/sgw-2003-107.md) — Does polyacrylate keep calcium in the water at Klausturholar?
+- [Chia-Mei Liu et al. (2023)](papers/sgw-2023-35626.md) — Which Tuchang waters carry calcium?
+
+[Mapping fluid pathways](concepts/alteration-pathways.md) compares mineral maps and electrical surveys.
+
+- [Bakht (2001)](papers/sgw-2001-123.md) — What does well KJ-28 reveal about cooling and renewed heating at Krafla?
+- [Cook et al. (2001)](papers/sgw-2001-132.md) — Did the white mounds at Tikitere form around chloride springs?
+- [Lynne (2013)](papers/sgw-2013-19079.md) — Where was the vent when this sinter formed?
+- [Chia-Mei Liu et al. (2018)](papers/sgw-2018-28230.md) — How does andesite change near Tatun fumaroles?
+- [Ching-Huei Kuo et al. (2018)](papers/sgw-2018-28225.md) — Which Chingshui minerals trace thermal discharge?
+- [Yu. A. Manstein et al. (2008)](papers/sgw-2008-5294.md) — Do conductive zones reach the mud pots at Mutnovsky?
+
+## Metals in silica scale
+
+[How to interpret iron and aluminum measurements](concepts/metals-in-silica.md) compares deposit chemistry, filtered water and model predictions.
+
+- [Moller et al. (2007)](papers/sgw-2007-5098.md) — Can feldspar replacement leave little aluminum in solution?
+- [Auko et al. (2025)](papers/sgw-2025-37963.md) — Why is Menengai silencer scale rich in iron?
+- [Wanyonyi et al. (2024)](papers/sgw-2024-36472.md) — How fast does silica leave the filtrate at Olkaria?
+- [Juhri et al. (2024)](papers/sgw-2024-36364.md) — Can water chemistry predict silica loss in a batch test?
+
+## Silica experiments and product recovery
+
+- [Downs et al. (1976)](papers/osti-886849.md) — Where quartz deposits during cooling
+- [Bohlmann et al. (1977)](papers/osti-7096233.md) — How cooling changes the tenacity of silica scale
+- [Bourcier et al. (2006)](papers/osti-894007.md) — Concentrating dilute brine for two silica products
+
 ## Superhot geothermal systems and silica
 
 [From a superhot well to silica on a wall](concepts/superhot-silica.md) follows pressure, phase and particle transport.
@@ -52,6 +119,39 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Ocampo-Díaz and Vaca-Serrano (2005)](papers/sgw-2005-782.md) — How often did Cerro Prieto workovers restore initial steam flow?
+- [Ocampo et al. (1998)](papers/sgw-1998-365.md) — Can steam decline reveal where silica forms at Cerro Prieto?
+- [Ocampo et al. (1999)](papers/sgw-1999-300.md) — How much steam returned after orifice plate cleanouts at Cerro Prieto?
+- [Goyal et al. (1980)](papers/sgw-1980-3481.md) — How does scale location bias inferred bottomhole pressure at Cerro Prieto?
+- [Sanyal et al. (1985)](papers/sgw-1985-3163.md) — How could steady output conceal a restriction at Miravalles?
+- [Stănăşel et al. (2000)](papers/sgw-2000-259.md) — What grew on the Bors and Sacuieni test plates?
+- [Potter et al. (1980)](papers/sgw-1980-3505.md) — Could the plumbing explain permeability loss in hot sandstone?
+- [Tsypkin (2008)](papers/sgw-2008-5268.md) — Where can salt accumulate as injected brine boils?
+- [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) — When does slower injection vaporize more of each kilogram?
+- [Malate et al. (1998)](papers/sgw-1998-356.md) — Did the Bacman II well with the largest injectivity gain also gain the most power?
+- [Stănăşel et al. (2002)](papers/sgw-2002-53.md) — Why did Felix Spa report scale while the hotter Nufăr well did not?
+- [McLin et al. (2008)](papers/sgw-2008-5296.md) — Does the carbonate transition in Dixie Valley well 28-33 mark inhibitor failure?
+- [Petty (1983)](papers/sgw-1983-3121.md) — Can a production test locate a scale restriction?
+- [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) — When could heating release kaolinite from quartz?
+- [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) — Does heating plug Berea sandstone with stable clay aggregates?
+- [Pająk et al. (2025)](papers/sgw-2025-38090.md) — How much of the Skierniewice GT-2 injection pressure rise was measured?
+- [Satman and Toygar (2001)](papers/sgw-2001-173.md) — Does heating injected water plug the sandstone inlet first?
+- [Akin (2012)](papers/sgw-2012-8214.md) — Can changing wellbore storage mask the pressure response to calcite?
+- [Arkan et al. (2002)](papers/sgw-2002-4.md) — Can pressure tests locate calcite damage after reaming at Kizildere?
+- [Horton et al. (2012)](papers/sgw-2012-8279.md) — What does Ngatamariki vein calcite reveal about earlier fluids?
+- [Allan et al. (2019)](papers/sgw-2019-28978.md) — How much calcite can accumulate before NM12 flow visibly declines?
+- [Quinao et al. (2017)](papers/sgw-2017-27971.md) — Why did clearing calcite restore only part of NM5 output?
+- [Akin et al. (2015)](papers/sgw-2015-20482.md) — How far above gas breakout does calcite reach saturation at Kizildere?
+- [Wamalwa (2015)](papers/sgw-2015-20597.md) — How reliably can pressure surveys locate calcite risk at Olkaria Domes?
+- [Chauhan et al. (2022)](papers/sgw-2022-35384.md) — Can an existing calcite constriction concentrate flashing at Svartsengi?
+- [Kottsova et al. (2024)](papers/sgw-2024-36377.md) — Where did barite restrict flow during reinjection into sandstone?
+- [Moore et al. (1981)](papers/sgw-1981-3455.md) — Can cooling granite discharge conceal silica deposition upstream?
+- [Knox and Weaver (1989)](papers/sgw-1989-2569.md) — Why did Ottawa sand lose mass while the pack stayed permeable?
+- [Mutume et al. (2026)](papers/sgw-2026-38354.md) — How sensitive is the Utah FORGE proppant ranking to price?
+- [Mattson et al. (2016)](papers/sgw-2016-26477.md) — Which grains weakened after two months in geothermal brine?
+- [Jones et al. (2014)](papers/sgw-2014-19834.md) — When did Raft River water cement the proppant pack?
+- [McLin et al. (2011)](papers/sgw-2011-7234.md) — Where does a propped fracture lose pore space in the model?
+- [Brinton et al. (2011)](papers/sgw-2011-7168.md) — Why did some proppant grains cement together?
 - [The mixing front near injection](papers/sgw-1978-3597.md) — Li 1978
 - [When a sealing model fails](papers/sgw-1983-3124.md) — Keith 1983
 - [Inferring porosity from a silica decline](papers/sgw-1985-3197.md) — Lai 1985
@@ -68,6 +168,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [When does dissolved silica become a deposit?](concepts/silica-kinetics.md)
 
+- [Gorbach et al. (2006)](papers/sgw-2006-3027.md) — Does salt predict how quickly silicic acid polymerizes?
 - [Cooling and water purity](papers/sgw-1975-3718.md) — Barnes 1975
 - [Quenching Salton Sea brine](papers/sgw-1976-3663.md) — Downs 1976
 - [Colloids before scale](papers/sgw-1978-3600.md) — Weres 1978
@@ -95,6 +196,11 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Can deliberate removal intercept silica before reinjection?](concepts/silica-recovery.md)
 
+- [Bakane (2013)](papers/sgw-2013-18990.md) — What silica output would the projected sales require?
+- [Gorbach et al. (2005)](papers/sgw-2005-754.md) — How well does conductivity predict treatment power at Mutnovskoye?
+- [Belova et al. (2009)](papers/sgw-2009-5525.md) — Which resins took up more boric acid from geothermal water?
+- [Potapov et al. (2005)](papers/sgw-2005-753.md) — How much silica remains after lime treatment at Mutnovskoye?
+- [Potapov et al. (2009)](papers/sgw-2009-5546.md) — What did ultrafiltration retain in Mutnovsky water?
 - [Electrical demand of silica recovery](papers/sgw-2001-166.md) — Potapov 2001
 - [Aging before separation](papers/sgw-2002-39.md) — Potapov 2002
 - [Choosing an extraction process](papers/sgw-2006-3026.md) — Potapov 2006
@@ -123,6 +229,28 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Nakata et al. (2026)](papers/sgw-2026-38358.md) — How much of the 2025 Newberry stimulation could downhole fiber detect?
+- [Sherman and Morris (2017)](papers/sgw-2017-27981.md) — What does the Newberry microseismic calibration map measure?
+- [Bodvarsson et al. (1982)](papers/sgw-1982-3431.md) — Why did the upper Krafla reservoir stay cooler than its recharge?
+- [Tang et al. (2005)](papers/sgw-2005-806.md) — Did stopping injection at Krafla change the seismic signature of fractures?
+- [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) — Did a single simulated dyke reproduce the Mutnovsky earthquake clusters?
+- [Kiryukhin and Tsuchiya (2022)](papers/sgw-2022-35413.md) — Can earthquake magnitudes constrain magma input beneath Mutnovsky?
+- [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) — How far could supercritical water extend above Mutnovsky magma?
+- [Cladouhos et al. (2011)](papers/sgw-2011-7253.md) — Could surface faults predict which fractures would slip at Newberry?
+- [Mark-Moser et al. (2016)](papers/sgw-2016-26476.md) — Which Newberry rock properties did the 2016 model actually constrain?
+- [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) — When do similar waveforms link two Newberry earthquakes?
+- [Spielman and Finger (1998)](papers/sgw-1998-375.md) — Why did the hot Newberry exploration wells stop flowing?
+- [Sato et al. (2005)](papers/sgw-2005-757.md) — How fast did tracers return from deep reinjection at Kakkonda?
+- [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) — How precisely can earthquakes locate the Kakkonda granite roof?
+- [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) — How did Kakkonda wells produce so much steam from a low-permeability reservoir?
+- [Lippmann et al. (1997)](papers/sgw-1997-430.md) — Would a 6 km well at Cerro Prieto still encounter circulating brine?
+- [Yanagisawa et al. (2002)](papers/sgw-2002-64.md) — What changed in Kakkonda pipeline scale as production continued?
+- [Dean et al. (2013)](papers/sgw-2013-19018.md) — Can room-temperature lithium tests calibrate Newberry fracture area?
+- [Sonnenthal et al. (2015)](papers/sgw-2015-20584.md) — Could shear dilation explain the 2014 injection increase at Newberry?
+- [Templeton et al. (2014)](papers/sgw-2014-19902.md) — How well can the Newberry network separate two earthquake swarms?
+- [Atkinson et al. (2017)](papers/sgw-2017-27850.md) — What does the 368 °C estimate at Mountain Home represent?
+- [Nielson et al. (2019)](papers/sgw-2019-29061.md) — Did the Mountain Home wells intersect the proposed heat source?
+- [Matzel et al. (2014)](papers/sgw-2014-19859.md) — How much of the Newberry seismic signal did a 3D model reproduce?
 - [Kakkonda’s conductive root](papers/sgw-2000-256.md) — Shigeno 2000
 - [What quartz inclusions preserve](papers/sgw-2001-126.md) — Blamey 2001
 - [The GEMex target beneath Los Humeros](papers/sgw-2018-28214.md) — Jolie 2018

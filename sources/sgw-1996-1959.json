@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:1959",
+  "version": "Published proceedings PDF",
+  "title": "The Effects of Heat Conduction on the Vaporization of Liquid Invading Superheated Permeable Rock",
+  "authors": [
+    "Andrew W. Woods",
+    "Shaun D. Fitzgerald"
+  ],
+  "year": 1996,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1996/Woods.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 21st Workshop, SGP-TR-151, pp. 421–425",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=1959",
+  "sha256": "1624b42806ad6ac8c0fc296e3c96313515b68749d650aecdce849d7bb44a45e8",
+  "archive_authors": "A. W. Woods, S. D. Fitzgerald",
+  "archive_title": "The Effects of Heat Conduction on the Vaporization of Liquid Invading Superheated Permeable Rock"
+}

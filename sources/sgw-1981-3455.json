@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:3455",
+  "version": "Published proceedings PDF",
+  "title": "SiO₂ Precipitation Accompanying Fluid Flow Through Granite Held in a Temperature Gradient",
+  "authors": [
+    "D. E. Moore",
+    "C. A. Morrow",
+    "J. D. Byerlee"
+  ],
+  "year": 1981,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1981/Moore.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, Seventh Workshop, SGP-TR-55, pp. 127–132",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3455",
+  "sha256": "883c51aac8262df5c9b5f19edcd3c8869097bc30716989c773c9b2611a2119e1",
+  "archive_authors": "D. E. Moore, C. A. Morrow, J. D. Byerlee",
+  "archive_title": "S102 Precipitation Accompanying Fluid Flow Through Granite Held in a Temperature Gradient"
+}
