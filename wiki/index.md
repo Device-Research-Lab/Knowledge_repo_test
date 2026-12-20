@@ -33,6 +33,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## [Which temperature does an Ilan sample record?](concepts/ilan-temperature.md)
 
+- [Chen et al. (2016)](papers/sgw-2016-26396.md) — Which inclusions give the highest temperatures at HongTsaiLing?
 - [Liu et al. (2015)](papers/sgw-2015-20546.md) — Where does the shallow temperature gradient reverse?
 
 ## Field tests and mapping

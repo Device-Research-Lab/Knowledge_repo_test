@@ -69,3 +69,7 @@ Added [Potapov et al. (2018)](papers/sgw-2018-28273.md) and revised the [compari
 ## 2026-12-20 · Start with the depth of the probe
 
 Added [Liu et al. (2015)](papers/sgw-2015-20546.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish a measured gradient from a silica estimate.
+
+## 2026-12-20 · Separate the age of the fluid from the depth of the core
+
+Added [Chen et al. (2016)](papers/sgw-2016-26396.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish inclusion types at a single depth.
