@@ -153,3 +153,7 @@ Added [Lynne (2013)](papers/sgw-2013-19079.md) and revised the [comparison](conc
 ## 2026-12-20 · Checking for acid residue before mapping a spring
 
 Added [Cook et al. (2001)](papers/sgw-2001-132.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish acid-leached residue from spring sinter before reconstructing surface flow.
+
+## 2026-12-20 · Water loss and cementation in a proppant bed
+
+Added [Brinton et al. (2011)](papers/sgw-2011-7168.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish leak-driven cementation from sealed exposure.

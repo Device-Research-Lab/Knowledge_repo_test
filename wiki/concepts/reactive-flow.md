@@ -29,3 +29,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Check the mass basis before comparing temperatures
 
 [Verma](../papers/sgw-2000-266.md) (pp. 4–5, Fig. 5) reports a 34 °C shift in the quartz estimate for one well simply from changing the concentration basis. [Giriarso et al.](../papers/sgw-2017-27905.md) (pp. 3–4) reconstruct a spring end member under assumed steam loss. These are distinct corrections. Record the sampling point, mass fraction of steam and silica concentration in each phase before comparing estimates. Neither a quartz fit nor a mixing line independently establishes the vapor fraction.
+
+## Water loss and cementation in a proppant bed
+
+[Brinton et al. (2011)](../papers/sgw-2011-7168.md) (pp. 5–9, Tables 11–12 and Figs. 8–9) found cementation in leaking reactors and dissolution textures in sealed brine. [Xu et al. (2025)](../papers/sgw-2025-38154.md) (pp. 8–9, Fig. 10 and §5) predict permeability loss near a depressurizing producer. Concentration by water loss is a mechanism worth testing, but the static reactors provide no conversion from coating coverage to permeability. Measure water recovery and pressure drop at fixed flow and closure stress before attributing a hydraulic loss to cementation.
