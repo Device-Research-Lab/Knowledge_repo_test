@@ -23,3 +23,7 @@ A borehole probe samples present conditions at a known depth. Water chemistry ca
 ## Separate local dilution from deep recharge
 
 [Chou et al. 2020](../papers/sgw-2020-29233.md) (pp. 3–7) report rain sensitivity at natural outlets. That finding qualifies the [Chingshui equilibrium interpretation](../papers/sgw-2017-27926.md) (pp. 5–6). A field-wide cluster can coexist with short-lived dilution at individual sites. Compare natural and artesian outlets separately and match dates to rainfall. The [Tuchang survey](../papers/sgw-2023-35626.md) (pp. 1–2) overlaps part of the monitoring period. Match sample codes before treating the two surveys as independent evidence for [carbonate control](carbonate-control.md).
+
+## Checking a silica-derived depth against well temperatures
+
+[Kuo et al. (2015)](../papers/sgw-2015-20539.md) (pp. 4–5, Tables 2–4) report 201 °C after excluding one site. That value falls inside the 151–248 °C multicomponent range in [Kuo et al. (2017)](../papers/sgw-2017-27926.md) (pp. 3–6, §§4–5). Both report field temperatures spanning 63.2–96.4 °C and single out C in different analyses. Check dates and sample identifiers before counting independent observations. To test the depth estimate, pair each site with a logged feed interval and independently measured heat flow.

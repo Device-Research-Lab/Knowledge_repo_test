@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:20539",
+  "version": "Published proceedings PDF",
+  "title": "Application Silica Heat Flow on Geothermal Water Circulation Depth of the Chingshui Geothermal Field, Taiwan",
+  "authors": [
+    "Ching-Huei Kuo",
+    "Chia-Mei Liu",
+    "Sheng-Rong Song",
+    "Yu-Wei Tsai"
+  ],
+  "year": 2015,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2015/Kuo.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-204",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=20539",
+  "sha256": "a62da953e7226f33585ea86d32aa0222558540d1b12fc192240602b27e188756",
+  "archive_authors": "Ching-Huei KUO, Chia-Mei LIU, Sheng-Rong SONG, Yu-Wei TSAI",
+  "archive_title": "Application of Silica Heat Flow on Geothermal Water Circulation Depth Estimation in the Chingshui Geothermal Field, Taiwan"
+}

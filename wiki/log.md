@@ -133,3 +133,7 @@ Added [Truesdell et al. (1994)](papers/sgw-1994-2386.md) and revised the [compar
 ## 2026-12-20 · Repeated membrane data and a wider sol range
 
 Added [Potapov et al. (2009)](papers/sgw-2009-5546.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish repeated membrane results from a wider reported sol range.
+
+## 2026-12-20 · Checking a silica-derived depth against well temperatures
+
+Added [Kuo et al. (2015)](papers/sgw-2015-20539.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish tabulated heat flow from the estimate obtained with the printed equation.
