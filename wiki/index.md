@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Chauhan et al. (2022)](papers/sgw-2022-35384.md) — Can an existing calcite constriction concentrate flashing at Svartsengi?
 - [Kottsova et al. (2024)](papers/sgw-2024-36377.md) — Where did barite restrict flow during reinjection into sandstone?
 - [Moore et al. (1981)](papers/sgw-1981-3455.md) — Can cooling granite discharge conceal silica deposition upstream?
 - [Knox and Weaver (1989)](papers/sgw-1989-2569.md) — Why did Ottawa sand lose mass while the pack stayed permeable?

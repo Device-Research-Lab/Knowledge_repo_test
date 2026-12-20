@@ -201,3 +201,7 @@ Added [Moore et al. (1981)](papers/sgw-1981-3455.md) and revised the [comparison
 ## 2026-12-20 · An outlet can dominate a core permeability test
 
 Added [Kottsova et al. (2024)](papers/sgw-2024-36377.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish outlet blockage from permeability loss within sandstone.
+
+## 2026-12-20 · A constriction changes the flow used to explain it
+
+Added [Chauhan et al. (2022)](papers/sgw-2022-35384.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish simulated vapor transport from calcite accumulation on the wall.
