@@ -77,3 +77,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Removing calcite tests how much decline the blockage explains
 
 [Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 5–7, Figs. 6–8) identify calcite in NM5 and report partial recovery after broaching. The deep inflow deficit persisted despite renewed clearance. [Akin et al. (2015)](../papers/sgw-2015-20482.md) (pp. 4–6, Figs. 3–5) predict a saturation crossing above first gas formation at Kizildere. NM5 provides mineral identification near flashing, but the tool stop gives no precise distance between the first bubble and initial deposition. Pairing mineral recovery with repeat inflow logs helps separate a removable restriction from deeper changes.
+
+## A later obstruction changes the interpretation of NM12
+
+[Quinao et al. (2017)](../papers/sgw-2017-27971.md) (pp. 7–8, Fig. 8 and §5) reported no observed NM12 scale despite a high saturation index and described preventive treatment. [Allan et al. (2019)](../papers/sgw-2019-28978.md) (pp. 4–6, Figs. 6–8) trace decline from early 2017 and report full recovery after clearing NM12. The earlier observation is time limited. Treatment exposure through the decline would be needed to assess inhibitor performance. The 80 m between the tool stop and simulated flash point happens to resemble the [Kizildere estimate](../papers/sgw-2015-20482.md) (p. 4, Fig. 3). A tool stops where clearance fails, while the chemical calculation locates saturation. Their numerical agreement cannot validate either depth.

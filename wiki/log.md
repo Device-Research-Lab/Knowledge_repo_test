@@ -217,3 +217,7 @@ Added [Akin et al. (2015)](papers/sgw-2015-20482.md) and revised the [comparison
 ## 2026-12-20 · Removing calcite tests how much decline the blockage explains
 
 Added [Quinao et al. (2017)](papers/sgw-2017-27971.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish confirmed NM5 blockage from the unexplained reduction in deep inflow.
+
+## 2026-12-20 · A later obstruction changes the interpretation of NM12
+
+Added [Allan et al. (2019)](papers/sgw-2019-28978.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted restriction in NM12 from a prediction of its growth rate.

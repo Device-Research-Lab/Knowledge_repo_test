@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Allan et al. (2019)](papers/sgw-2019-28978.md) — How much calcite can accumulate before NM12 flow visibly declines?
 - [Quinao et al. (2017)](papers/sgw-2017-27971.md) — Why did clearing calcite restore only part of NM5 output?
 - [Akin et al. (2015)](papers/sgw-2015-20482.md) — How far above gas breakout does calcite reach saturation at Kizildere?
 - [Wamalwa (2015)](papers/sgw-2015-20597.md) — How reliably can pressure surveys locate calcite risk at Olkaria Domes?
