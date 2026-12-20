@@ -317,3 +317,7 @@ Added [Sanyal et al. (1985)](papers/sgw-1985-3163.md) and revised the [compariso
 ## 2026-12-20 · Pressure response depends on where the bore narrows
 
 Added [Goyal et al. (1980)](papers/sgw-1980-3481.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish gauge pressure readings from the apparent absolute reference for percentage changes.
+
+## 2026-12-20 · A plate cleanout and a discharge test can both restore flow
+
+Added [Ocampo et al. (1999)](papers/sgw-1999-300.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish steam gained after cleaning a surface plate from recovery after changing the choke.

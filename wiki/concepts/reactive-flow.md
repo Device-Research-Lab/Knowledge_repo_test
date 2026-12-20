@@ -149,3 +149,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Pressure response depends on where the bore narrows
 
 [Goyal et al. (1980)](../papers/sgw-1980-3481.md) (pp. 135 and 138, Fig. 4) move a 200 m restriction along M-51 while holding wellhead conditions fixed. [Sanyal et al. (1985)](../papers/sgw-1985-3163.md) (pp. 37, 40–41 and 44, Figs. 2 and 7–8) locate narrowing by caliper at Miravalles and compare deliverable flow at selected absolute wellhead pressures. A modeled change in bottomhole pressure cannot be converted to a daily decline in kg/s without a reservoir inflow relation and a history of bore geometry. Align gauge and absolute pressure references, then compare repeat flow tests with caliper and flowing pressure profiles from the same period.
+
+## A plate cleanout and a discharge test can both restore flow
+
+[Ocampo et al. (1999)](../papers/sgw-1999-300.md) (pp. 2–3, Fig. 2 and Table 2) report 14 plate cleanouts for well 629 averaging 0.80 t/h gain. [Ocampo Diaz et al. (2000)](../papers/sgw-2000-240.md) (p. 4, discharge testing) single out 629 for recovery after varying choke diameter to clear a soft plug. The same well appears in both accounts. Match intervention dates and record plate condition and pressure across the choke before counting independent recoveries or locating the blockage. Integrate incremental steam flow over time and subtract outage losses once to compare net tonnes.
