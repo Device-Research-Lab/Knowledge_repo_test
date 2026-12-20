@@ -341,3 +341,7 @@ Added [Lippmann et al. (1997)](papers/sgw-1997-430.md) and revised the [comparis
 ## 2026-12-20 · Following Kakkonda well 13 from production to pipeline scale
 
 Added [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish average vertical permeability from flow capacity at the granite contact.
+
+## 2026-12-20 · What mineral boundaries can resolve at Kakkonda
+
+Added [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the broad granite surface inferred from minerals from local relief sensitive to earthquake density.

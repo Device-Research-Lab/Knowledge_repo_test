@@ -51,3 +51,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Following Kakkonda well 13 from production to pipeline scale
 
 [Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 30, 32–33, Figs. 6 and 8) identify well 13 as K1-3 and report high steam output with little liquid despite evidence for pressure communication with the shallow reservoir. [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2–3, Fig. 3 and Table 1) infer shallow inflow from evolving fluid chemistry and temperature estimates at well 13. Pressure communication makes mixing plausible but supplies no mixing fraction. To relate the later drop in silica percentage to dilution, reconstruct liquid and steam flows at each sampling date and measure total deposit mass.
+
+## What mineral boundaries can resolve at Kakkonda
+
+[Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 32–33, Figs. 6–7) used first appearances of biotite and cordierite to target the granite roof. [Kobayashi et al. (1996)](../papers/sgw-1996-1911.md) (pp. 70–72, Figs. 7–11) explain why that approach may locate a broad target while missing a local ridge. Conductive heating smooths the thermal signature, and the inferred southern high depends on the earthquake count threshold. The earlier vertical offsets of roughly 1,000 m for biotite and 700 m for cordierite are field observations. Applying either as a fixed correction at the southern high would ignore this uncertainty. Check the contact with drilling and test fracture flow separately.
