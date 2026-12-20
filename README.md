@@ -13,6 +13,8 @@ After publication, visit https://device-research-lab.github.io/Knowledge_repo_te
 
 Try “Under what conditions can we compare the rates reported in these two papers?” A grounded answer should distinguish embedding from clustering and avoid claiming a measured speed ratio.
 
+The repo also contains a [read-only MCP Worker for Cloudflare Workers Free](mcp/cloudflare/README.md). A deployed Worker lets agents in other projects search the wiki and look up sources with a read token.
+
 ## Local preview
 
 From the checkout root use Git, Bash, GNU sed, Python 3.10+ and Node 24.22.3 with npm. GitHub and the npm registry must be reachable.
