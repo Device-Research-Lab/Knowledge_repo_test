@@ -33,3 +33,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Water loss and cementation in a proppant bed
 
 [Brinton et al. (2011)](../papers/sgw-2011-7168.md) (pp. 5–9, Tables 11–12 and Figs. 8–9) found cementation in leaking reactors and dissolution textures in sealed brine. [Xu et al. (2025)](../papers/sgw-2025-38154.md) (pp. 8–9, Fig. 10 and §5) predict permeability loss near a depressurizing producer. Concentration by water loss is a mechanism worth testing, but the static reactors provide no conversion from coating coverage to permeability. Measure water recovery and pressure drop at fixed flow and closure stress before attributing a hydraulic loss to cementation.
+
+## Porosity and mineral choice in propped fractures
+
+[McLin et al. (2011)](../papers/sgw-2011-7234.md) (pp. 2–5, Tables 1 and 4, Figs. 1–2) predict precipitation near the cool inlet using RRG-7 water. [Brinton et al. (2011)](../papers/sgw-2011-7168.md) (pp. 4 and 6–9, Tables 9 and 12) describe possible quartz dissolution in static RRG-1 water at 230 °C. These outcomes can coexist. Compare feeds on the same basis first. If Table 9's 129 mg/kg denotes elemental Si, dividing by 28,085 mg/mol gives about 0.00459 mol Si per kg of sample. Table 4 gives 0.008694 mol SiO₂/kg for injection. Each formula unit carries one Si, but the mass denominator and speciation need checking before calculating saturation. Repeat both materials at matched porosity and temperature under flow to isolate the effect of mineral choice.

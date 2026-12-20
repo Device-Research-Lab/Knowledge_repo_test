@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [McLin et al. (2011)](papers/sgw-2011-7234.md) — Where does a propped fracture lose pore space in the model?
 - [Brinton et al. (2011)](papers/sgw-2011-7168.md) — Why did some proppant grains cement together?
 - [The mixing front near injection](papers/sgw-1978-3597.md) — Li 1978
 - [When a sealing model fails](papers/sgw-1983-3124.md) — Keith 1983

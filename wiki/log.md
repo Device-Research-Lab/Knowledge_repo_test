@@ -157,3 +157,7 @@ Added [Cook et al. (2001)](papers/sgw-2001-132.md) and revised the [comparison](
 ## 2026-12-20 · Water loss and cementation in a proppant bed
 
 Added [Brinton et al. (2011)](papers/sgw-2011-7168.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish leak-driven cementation from sealed exposure.
+
+## 2026-12-20 · Porosity and mineral choice in propped fractures
+
+Added [McLin et al. (2011)](papers/sgw-2011-7234.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish modeled pore loss from observed grain damage.
