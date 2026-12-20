@@ -369,3 +369,7 @@ Added [Cladouhos et al. (2011)](papers/sgw-2011-7253.md) and revised the [compar
 ## 2026-12-20 · How deep does the evidence for a Mutnovsky flow path reach?
 
 Added [Pashkevich and Taskin (2009)](papers/sgw-2009-5541.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the modeled response to degassing from the combined effects of permeability and initial conditions.
+
+## 2026-12-20 · Which mass flow does a Mutnovsky model prescribe?
+
+Added [Kiryukhin and Tsuchiya (2022)](papers/sgw-2022-35413.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a fit to earthquake magnitudes from a match to observed event counts.

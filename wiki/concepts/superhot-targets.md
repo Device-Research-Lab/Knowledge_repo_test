@@ -79,3 +79,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## How deep does the evidence for a Mutnovsky flow path reach?
 
 [Manstein et al. (2008)](../papers/sgw-2008-5294.md) (pp. 1–2, Figs. 1–3) trace low electrical resistivity to mud pots at Donnoe in the upper six metres. [Pashkevich and Taskin (2009)](../papers/sgw-2009-5541.md) (pp. 2–4, Fig. 1, Table 1 and Fig. 2) assume a deep hydraulic connection at a different site, Active crater. Electrical resistivity in Ω·m cannot supply the fracture permeability in mD without a model for fluid composition and pore connectivity. The shallow anomaly leaves both the deep connection and the magmatic supply rate open.
+
+## Which mass flow does a Mutnovsky model prescribe?
+
+[Kiryukhin and Tsuchiya (2022)](../papers/sgw-2022-35413.md) (pp. 4–6, Table 2, case 10) inject magma at 2,000 kg/s into a fault for one day. [Pashkevich and Taskin (2009)](../papers/sgw-2009-5541.md) (pp. 3–4, Table 1 and Fig. 2) supply 3 or 600 kg/s of fluid released by degassing to a fractured zone. Converting between those inputs requires a volatile mass fraction, the fraction released and delivered to the zone, and a release history. The earthquake fit alone cannot choose between the two thermal scenarios.
