@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Sato et al. (2005)](papers/sgw-2005-757.md) — How fast did tracers return from deep reinjection at Kakkonda?
 - [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) — How precisely can earthquakes locate the Kakkonda granite roof?
 - [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) — How did Kakkonda wells produce so much steam from a low-permeability reservoir?
 - [Lippmann et al. (1997)](papers/sgw-1997-430.md) — Would a 6 km well at Cerro Prieto still encounter circulating brine?

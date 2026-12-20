@@ -345,3 +345,7 @@ Added [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) and revised the [
 ## 2026-12-20 · What mineral boundaries can resolve at Kakkonda
 
 Added [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish the broad granite surface inferred from minerals from local relief sensitive to earthquake density.
+
+## 2026-12-20 · What rapid tracer returns establish at Kakkonda
+
+Added [Sato et al. (2005)](papers/sgw-2005-757.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish first tracer detection at the test rate from predicted steam output under higher reinjection rates.

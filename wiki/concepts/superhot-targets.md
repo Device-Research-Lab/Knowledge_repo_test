@@ -55,3 +55,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## What mineral boundaries can resolve at Kakkonda
 
 [Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 32–33, Figs. 6–7) used first appearances of biotite and cordierite to target the granite roof. [Kobayashi et al. (1996)](../papers/sgw-1996-1911.md) (pp. 70–72, Figs. 7–11) explain why that approach may locate a broad target while missing a local ridge. Conductive heating smooths the thermal signature, and the inferred southern high depends on the earthquake count threshold. The earlier vertical offsets of roughly 1,000 m for biotite and 700 m for cordierite are field observations. Applying either as a fixed correction at the southern high would ignore this uncertainty. Check the contact with drilling and test fracture flow separately.
+
+## What rapid tracer returns establish at Kakkonda
+
+[Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 32–34, Fig. 8) infer pressure communication across reservoir levels and anticipate less reinjection cooling with steam-rich production. [Sato et al. (2005)](../papers/sgw-2005-757.md) (pp. 1–3, Tables 1–2 and Fig. 2) demonstrate transport from a deep injector to P-1 within hours. A fast path can persist even if operators have less water to reinject. The tracer test does not isolate the shallow contribution, which the model represents with additional inflow. Compare phase-specific returns with produced enthalpy through time before assigning a cooling date to first tracer arrival (pp. 4–6, Figs. 5–9).

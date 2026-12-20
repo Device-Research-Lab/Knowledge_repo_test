@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:757",
+  "version": "Published proceedings PDF",
+  "title": "Numerical Simulation of Liquid and Two-Phase Tracers in a Part of the Kakkonda Geothermal Field, Japan",
+  "authors": [
+    "Kei Sato",
+    "Yukihiro Sakagawa",
+    "Takemi Omiya"
+  ],
+  "year": 2005,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2005/sato.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 30th Workshop, SGP-TR-176",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=757",
+  "sha256": "87e09ad4b9c0a53c85ee70cb933fa2533735f23879cb308f2c6e83a7dffe8d84",
+  "archive_authors": "Kei Sato, Yukihiro Sakagawa and Takemi Omiya",
+  "archive_title": "Numerical Simulation of Liquid and Two-Phase Tracers in a Part of the Kakkonda Geothermal Field, Japan"
+}
