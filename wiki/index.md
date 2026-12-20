@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Wamalwa (2015)](papers/sgw-2015-20597.md) — How reliably can pressure surveys locate calcite risk at Olkaria Domes?
 - [Chauhan et al. (2022)](papers/sgw-2022-35384.md) — Can an existing calcite constriction concentrate flashing at Svartsengi?
 - [Kottsova et al. (2024)](papers/sgw-2024-36377.md) — Where did barite restrict flow during reinjection into sandstone?
 - [Moore et al. (1981)](papers/sgw-1981-3455.md) — Can cooling granite discharge conceal silica deposition upstream?

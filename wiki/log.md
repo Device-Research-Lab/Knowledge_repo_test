@@ -205,3 +205,7 @@ Added [Kottsova et al. (2024)](papers/sgw-2024-36377.md) and revised the [compar
 ## 2026-12-20 · A constriction changes the flow used to explain it
 
 Added [Chauhan et al. (2022)](papers/sgw-2022-35384.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish simulated vapor transport from calcite accumulation on the wall.
+
+## 2026-12-20 · Gas breakout and wall growth need separate depth checks
+
+Added [Wamalwa (2015)](papers/sgw-2015-20597.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish an estimated gas breakout depth from the location of attached calcite.

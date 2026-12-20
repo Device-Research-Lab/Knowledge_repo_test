@@ -65,3 +65,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A constriction changes the flow used to explain it
 
 [Chauhan et al. (2022)](../papers/sgw-2022-35384.md) (pp. 2–4, Figs. 2–6) start with a scaled well and find enhanced vapor transport where the bore narrows. [Kottsova et al. (2024)](../papers/sgw-2024-36377.md) (pp. 4–5, Figs. 3–4) follow pressure changes during barite deposition and image the blocked outlet afterward. Geometry influences both signals. The simulated vapor flux cannot be converted to the sandstone experiment’s fractional permeability loss without separate models of solid retention and hydraulic resistance. Can surveys before and after a flow change separate the effect of existing scale from subsequent wall growth?
+
+## Gas breakout and wall growth need separate depth checks
+
+[Wamalwa (2015)](../papers/sgw-2015-20597.md) (pp. 2–4, §3 and Figs. 1–2) compares flowing pressure with a gas-plus-water threshold at Olkaria. The conflicting pressure inputs and well labels limit depth assignments. [Chauhan et al. (2022)](../papers/sgw-2022-35384.md) (pp. 2–4, Figs. 2–6) instead locate vapor transport in a measured Svartsengi constriction. A pressure crossing in metres and a radial vapor flux in kg per square metre per second answer different questions. To test whether breakout predicts new scale, align repeated diameter logs and pressure surveys to the same depth datum in one well at matched discharge.
