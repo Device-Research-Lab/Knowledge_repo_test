@@ -31,3 +31,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 ## The longer Newberry catalogue contains fewer reported detections
 
 [Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 1–2 and 5) report 235 original events plus 164 additions for September 2012–September 2013. [Matzel et al. (2014)](../papers/sgw-2014-19859.md) (p. 2) report 204 conventional detections plus 249 additions for October–December 2012 alone. The shorter interval lies inside the longer one, yet the implied total is 453 versus 399. The papers describe different analyses of overlapping observations. Without event times and selection rules for both catalogues, neither a combined count nor a change in seismicity rate is defensible. Match origin times, station coverage and magnitude thresholds before comparing the two swarms.
+
+## The Newberry pressure contour is a comparison tool
+
+[Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 3–4) compare an assumed 0.1 MPa overpressure contour at day 8.5 with preliminary event locations from the 2014 test. [Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 3–5, Figs. 4–5) show larger vertical than horizontal location uncertainty for 199 events from the earlier campaign. The earlier location errors cannot be assigned directly to the later events. Test several pressure contours against the 2014 location uncertainties and vary liner leakage before treating spatial overlap as evidence for a triggering pressure.
