@@ -165,3 +165,7 @@ Added [McLin et al. (2011)](papers/sgw-2011-7234.md) and revised the [comparison
 ## 2026-12-20 · Cementation at two temperatures in Raft River water
 
 Added [Jones et al. (2014)](papers/sgw-2014-19834.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish secondary coatings from dissolution of the underlying grains.
+
+## 2026-12-20 · Strength after two months of brine exposure
+
+Added [Mattson et al. (2016)](papers/sgw-2016-26477.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish crush resistance after exposure from fracture conductivity under load.

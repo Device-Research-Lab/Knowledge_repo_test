@@ -41,3 +41,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Cementation at two temperatures in Raft River water
 
 [Jones et al. (2014)](../papers/sgw-2014-19834.md) (pp. 1–3 and 6) summarize earlier work as showing little reaction, but [Brinton et al. (2011)](../papers/sgw-2011-7168.md) (pp. 7–9, Fig. 9) explicitly describe bauxite dissolution at 230 °C. The studies agree more closely on the scarcity of new deposits around 225–230 °C in sealed brine. A clean surface can still lose material. Jones found cement at 275 °C, so leakage in the earlier steel reactors is only one possible route to cementation. Check dissolved silicon on a common basis before pooling results. Brinton's Table 9 labels Si and Jones's Table 2 labels SiO₂, both in mg/kg.
+
+## Strength after two months of brine exposure
+
+[Mattson et al. (2016)](../papers/sgw-2016-26477.md) (pp. 2–5, Table 1 and Figs. 4–5) found only a small change in bauxite crushing at 250 °C after two months. [Jones et al. (2014)](../papers/sgw-2014-19834.md) (pp. 2–4, Table 1 and Fig. 2) observed cement at 275 °C after ten weeks. These tests cannot locate a common failure temperature. The former separates grains from rock before loading, removing the contact network whose cementation matters in the latter. Compare intact packs under flow before translating a sieve percentage into a change in conductivity.
