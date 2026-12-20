@@ -45,3 +45,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Strength after two months of brine exposure
 
 [Mattson et al. (2016)](../papers/sgw-2016-26477.md) (pp. 2–5, Table 1 and Figs. 4–5) found only a small change in bauxite crushing at 250 °C after two months. [Jones et al. (2014)](../papers/sgw-2014-19834.md) (pp. 2–4, Table 1 and Fig. 2) observed cement at 275 °C after ten weeks. These tests cannot locate a common failure temperature. The former separates grains from rock before loading, removing the contact network whose cementation matters in the latter. Compare intact packs under flow before translating a sieve percentage into a change in conductivity.
+
+## Sieve thresholds and the price of avoiding fines
+
+[Mutume et al. (2026)](../papers/sgw-2026-38354.md) (pp. 2–3 and 7, Table 3) report no ceramic fines in their <140-mesh category after hot flow under load. [Mattson et al. (2016)](../papers/sgw-2016-26477.md) (pp. 2–5, Figs. 4–5) found more material passing 30 mesh when they crushed kryptospheres after brine exposure. Coarser fragments can pass one sieve and remain on the other. The grade, fluid and stress histories also need matching. Compare full retained mass distributions and measure pressure drop at a common flow rate before converting either result to conductivity loss. Mutume's decision score includes price (p. 8, Table 4), so it cannot supply that conversion.
