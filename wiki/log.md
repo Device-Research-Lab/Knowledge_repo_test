@@ -233,3 +233,7 @@ Added [Arkan et al. (2002)](papers/sgw-2002-4.md) and revised the [comparison](c
 ## 2026-12-20 · Changing storage shifts the inferred permeability
 
 Added [Akin (2012)](papers/sgw-2012-8214.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a fitted pressure-test permeability from the simulated fracture permeability map.
+
+## 2026-12-20 · Heating and mixing can restrict opposite ends of a core
+
+Added [Satman and Toygar (2001)](papers/sgw-2001-173.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish observed calcite at a sandstone inlet from the predicted time to complete plugging.

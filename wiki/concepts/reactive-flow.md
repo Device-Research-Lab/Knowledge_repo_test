@@ -93,3 +93,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Changing storage shifts the inferred permeability
 
 [Akin (2012)](../papers/sgw-2012-8214.md) (PDF pp. 4–5, Fig. 1) increased the late permeability estimate by about 24% by changing the storage treatment for one simulated buildup. [Arkan et al. (2002)](../papers/sgw-2002-4.md) (PDF p. 4, Tables 2–3) obtained 38.9–264 mD for one KD-6 field test by changing several assumptions together. Both comparisons show sensitivity to the fit. The simulation supplies no correction factor for KD-6 because the field fits also change fracture and boundary descriptions. Would the spread persist with measured storage and the same boundary model across fits?
+
+## Heating and mixing can restrict opposite ends of a core
+
+[Satman and Toygar (2001)](../papers/sgw-2001-173.md) (PDF pp. 4–7, Figs. 4–8) predict the greatest loss near the heated sandstone inlet and image calcite there. [Kottsova et al. (2024)](../papers/sgw-2024-36377.md) (pp. 3–5, Figs. 3–4) locate a large late pressure rise at the outlet where incompatible feeds could mix and precipitate barite. The contrast depends on where warming or mixing occurs. The first study normalizes liquid relative permeability while gas may occupy pores. The second estimates section permeability from pressure drops. Comparing fractional rock damage requires a gas saturation correction and separate pressure measurements across the end fittings.
