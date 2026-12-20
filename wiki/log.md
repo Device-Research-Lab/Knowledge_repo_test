@@ -177,3 +177,7 @@ Added [Mutume et al. (2026)](papers/sgw-2026-38354.md) and revised the [comparis
 ## 2026-12-20 · Mass loss and permeability in alkaline gravel packs
 
 Added [Knox and Weaver (1989)](papers/sgw-1989-2569.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish mass exported from a pack from permeability retained during alkaline flow.
+
+## 2026-12-20 · Calcium dose and residual silica in the Kamchatka lime tests
+
+Added [Potapov et al. (2005)](papers/sgw-2005-753.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish calcium added with lime from calcium remaining after treatment.

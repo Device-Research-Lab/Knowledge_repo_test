@@ -37,3 +37,7 @@ The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 
 ## Repeated membrane data and a wider sol range
 
 [Potapov et al. (2008)](../papers/sgw-2008-5263.md) (pp. 3–4, Tables 1 and 3–5) and [the 2009 report](../papers/sgw-2009-5546.md) (pp. 2–4, Tables 1b and 3–5) give the same two ultrafiltration energy pairs, best precipitate purity and lithium concentration sequence. Count those results once unless run records establish replication. The reported upper sol concentration moves from 152.5 to 200 g/L. Without matched feed and operating histories, the wider range cannot establish an efficiency gain. The 2009 tables lack the UF17–UF20 identifiers used in [the later powder series](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b), leaving sample continuity unresolved.
+
+## Calcium dose and residual silica in the Kamchatka lime tests
+
+[Potapov et al. (2005)](../papers/sgw-2005-753.md) (p. 4, Table 2) repeat values from [the 2002 report](../papers/sgw-2002-39.md) (pp. 3 and 5, Tables 3 and 6). At 20 °C with 100 mg/kg as CaO, both give 158.1 mg/kg residual total silica. The 2005 calcium column gives 71.4 mg/kg **added**, while 2002 gives 43.0 mg/kg **remaining**. Treat matching observations as one series. The untreated 718.8 mg/kg total silica entry appears under 96 °C in 2005 but at 20 °C in 2002. Confirm sampling temperature before using that baseline to calculate hot removal efficiency. The treated 96 °C results can still be compared directly across reports at 100 mg/kg as CaO.
