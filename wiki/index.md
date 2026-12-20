@@ -31,6 +31,10 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [Potapov et al. (2017)](papers/sgw-2017-27969.md) — How much silica went into the Kamchatka kerbstones?
 - [Potapov et al. (2011)](papers/sgw-2011-7231.md) — Does a coarser silica sol produce less powder surface area?
 
+## [Which temperature does an Ilan sample record?](concepts/ilan-temperature.md)
+
+- [Liu et al. (2015)](papers/sgw-2015-20546.md) — Where does the shallow temperature gradient reverse?
+
 ## Field tests and mapping
 
 [Carbonate control](concepts/carbonate-control.md) compares predictions, sampling and inhibitor testing.

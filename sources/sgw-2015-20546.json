@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:20546",
+  "version": "Published proceedings PDF",
+  "title": "Integrating Geothermometer and High Resolution Thermometer to Characterize the Geothermal Characteristics of Ilan Plain, Taiwan",
+  "authors": [
+    "Chia-Mei Liu",
+    "Hsieh-Tang Chiang",
+    "Ching-Huei Kuo",
+    "Sheng-Rong Song",
+    "Yu-Wei Tsai"
+  ],
+  "year": 2015,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2015/Liu1.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-204",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=20546",
+  "sha256": "f4eda60a1e89711483b467971c4c665ab7cc256eaf3d1c130c51865e83239594",
+  "archive_authors": "Chia-Mei LIU, Hsieh-Tang CHIANG, Ching-Huei KUO, Sheng-Rong SONG, Yu-Wei TSAI",
+  "archive_title": "Integrating Geothermometer and High Resolution Thermometer to Characterize the Geothermal Characteristics of Ilan Plain, Taiwan"
+}

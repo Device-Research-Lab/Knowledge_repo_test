@@ -65,3 +65,7 @@ Added [Potapov et al. (2017)](papers/sgw-2017-27969.md) and revised the [compari
 ## 2026-12-20 · Separate production capacity from reuse evidence
 
 Added [Potapov et al. (2018)](papers/sgw-2018-28273.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish module capacity from annual resource potential.
+
+## 2026-12-20 · Start with the depth of the probe
+
+Added [Liu et al. (2015)](papers/sgw-2015-20546.md) and revised the [comparison](concepts/ilan-temperature.md) to distinguish a measured gradient from a silica estimate.
