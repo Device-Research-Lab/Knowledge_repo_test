@@ -95,3 +95,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Can Krafla seismic data verify a permeability ratio?
 
 [Bodvarsson et al. (1982)](../papers/sgw-1982-3431.md) (pp. 213, 215 and 217, Table 1 and Fig. 11) test a vertical-to-horizontal permeability ratio of five to match pressures. [Tang et al. (2005)](../papers/sgw-2005-806.md) (pp. 5–7, Table 1 and Fig. 6) infer steeply dipping fractures at P23 from shear-wave splitting. Steep cracks could carry vertical flow, but their dip gives no hydraulic aperture or connectivity. Testing the ratio would require pressure interference measurements across both vertical and lateral offsets.
+
+## Which Newberry observations test the simulation?
+
+[Sherman and Morris (2017)](../papers/sgw-2017-27981.md) (pp. 4–6, Figs. 4–5) prescribe flow and report equivalent wellhead pressure after 17 hours. Their longer seismic record supplies a calibration target. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 2–3, §2.1 and pressure plots) prescribe measured wellhead pressure and reproduce roughly fourfold injection rate growth over two weeks. Compare the predicted variable in each test against independent observations over the same pumping interval before judging which fracture model explains the response.

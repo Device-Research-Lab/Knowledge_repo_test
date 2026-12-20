@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Sherman and Morris (2017)](papers/sgw-2017-27981.md) — What does the Newberry microseismic calibration map measure?
 - [Bodvarsson et al. (1982)](papers/sgw-1982-3431.md) — Why did the upper Krafla reservoir stay cooler than its recharge?
 - [Tang et al. (2005)](papers/sgw-2005-806.md) — Did stopping injection at Krafla change the seismic signature of fractures?
 - [Kiryukhin et al. (2018)](papers/sgw-2018-28222.md) — Did a single simulated dyke reproduce the Mutnovsky earthquake clusters?

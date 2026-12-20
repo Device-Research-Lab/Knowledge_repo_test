@@ -385,3 +385,7 @@ Added [Tang et al. (2005)](papers/sgw-2005-806.md) and revised the [comparison](
 ## 2026-12-20 · Can Krafla seismic data verify a permeability ratio?
 
 Added [Bodvarsson et al. (1982)](papers/sgw-1982-3431.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish modeled directional permeability from seismic estimates of fracture orientation.
+
+## 2026-12-20 · Which Newberry observations test the simulation?
+
+Added [Sherman and Morris (2017)](papers/sgw-2017-27981.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a magnitude-weighted field map from an absolute seismic moment rate.
