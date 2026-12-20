@@ -197,3 +197,7 @@ Added [Bakane (2013)](papers/sgw-2013-18990.md) and revised the [comparison](con
 ## 2026-12-20 · A low outlet silica concentration can accompany flow loss
 
 Added [Moore et al. (1981)](papers/sgw-1981-3455.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish whole-core permeability decline from evidence for quartz at individual flow restrictions.
+
+## 2026-12-20 · An outlet can dominate a core permeability test
+
+Added [Kottsova et al. (2024)](papers/sgw-2024-36377.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish outlet blockage from permeability loss within sandstone.

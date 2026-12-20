@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:36377",
+  "version": "Published proceedings PDF",
+  "title": "Experimental Study of the Mineral Precipitation Dynamics During Geothermal Reinjection",
+  "authors": [
+    "Anna Kottsova",
+    "Xiang-Zhao Kong",
+    "Pacelli L.J. Zitha",
+    "David F. Bruhn",
+    "Martin O. Saar",
+    "Maren Brehme"
+  ],
+  "year": 2024,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2024/Kottsova.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 49th Workshop, SGP-TR-227, pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=36377",
+  "sha256": "5e4e305dd592cf91ba791b6e8612f17d46de40270b9649fb7accffa99d471769",
+  "archive_authors": "Anna KOTTSOVA, Xiang-Zhao KONG, Pacelli L.J. ZITHA, David F. BRUHN, Martin O. SAAR, Maren BREHME",
+  "archive_title": "Experimental Study of the Mineral Precipitation Dynamics During Geothermal Reinjection"
+}
