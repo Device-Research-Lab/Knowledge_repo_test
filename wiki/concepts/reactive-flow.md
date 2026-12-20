@@ -113,3 +113,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Pressure recovery can conceal a narrowing production well
 
 [Petty (1983)](../papers/sgw-1983-3121.md) (pp. 218–220, cases 2–3 and Figs. 3–4) shows why a downhole pressure rebound during falling production can accompany worsening restriction. For single-phase injection, [Pająk et al. (2025)](../papers/sgw-2025-38090.md) (pp. 2–4, 7) separate thermal and partial penetration contributions from damage in a fit to wellhead pressure. A pressure change in psi or MPa cannot by itself determine dimensionless skin. Pair the rate history with pressures above and below the suspected restriction and establish whether flashing occurs before applying either interpretation.
+
+## A carbonate transition does not locate the hydraulic bottleneck
+
+[McLin et al. (2008)](../papers/sgw-2008-5296.md) (PDF pp. 2–4, Figs. 2–5) bracket a carbonate change on inhibitor tubing between 1,112 and 1,125 m. [Petty (1983)](../papers/sgw-1983-3121.md) (pp. 217–219, cases 1–2 and conclusions) describes a moving flash zone and estimates the remaining flow area when a restriction chokes. Mineral percentages on the tube cannot supply that area. A depth survey of the open annulus paired with pressure and rate histories could test whether the carbonate transition coincides with the narrowest passage.

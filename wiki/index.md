@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [McLin et al. (2008)](papers/sgw-2008-5296.md) — Does the carbonate transition in Dixie Valley well 28-33 mark inhibitor failure?
 - [Petty (1983)](papers/sgw-1983-3121.md) — Can a production test locate a scale restriction?
 - [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) — When could heating release kaolinite from quartz?
 - [Rosenbrand et al. (2013)](papers/sgw-2013-19124.md) — Does heating plug Berea sandstone with stable clay aggregates?

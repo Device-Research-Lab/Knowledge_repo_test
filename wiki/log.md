@@ -253,3 +253,7 @@ Added [Rosenbrand et al. (2012)](papers/sgw-2012-8343.md) and revised the [compa
 ## 2026-12-20 · Pressure recovery can conceal a narrowing production well
 
 Added [Petty (1983)](papers/sgw-1983-3121.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish wellbore choking from near-well resistance in pressure tests.
+
+## 2026-12-20 · A carbonate transition does not locate the hydraulic bottleneck
+
+Added [McLin et al. (2008)](papers/sgw-2008-5296.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a change in carbonate mineralogy from a hydraulic restriction.
