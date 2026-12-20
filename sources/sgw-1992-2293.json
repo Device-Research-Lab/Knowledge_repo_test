@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:2293",
+  "version": "Published proceedings PDF",
+  "title": "Effects of Capillarity and Vapor Adsorption in the Depletion of Vapor-Dominated Geothermal Reservoirs",
+  "authors": [
+    "Karsten Pruess",
+    "Michael O’Sullivan"
+  ],
+  "year": 1992,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1992/Pruess.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, pp. 165–174",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2293",
+  "sha256": "315ac253349bc75932cc8e45d679ea43d1c4222fd22acec198da199329bc373e",
+  "archive_authors": "K. Pruess and M. O'Sullivan",
+  "archive_title": "Effects of Capillarity and Vapor Adsorption in the Depletion of Vapor-Dominated Geothermal Reservoirs"
+}

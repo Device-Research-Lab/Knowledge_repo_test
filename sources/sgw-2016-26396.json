@@ -1,0 +1,23 @@
+{
+  "identifier": "IGAstandard:26396",
+  "version": "Published proceedings PDF",
+  "title": "A Study of Fluid Inclusions from Core of Ilan Plain Geothermal System, Taiwan",
+  "authors": [
+    "Yu-Huai Chen",
+    "Chia-Mei Liu",
+    "Huei-Fen Chen",
+    "Ching-Huei Kuo",
+    "Yu-Wei Tsai",
+    "Jyun-You Wu",
+    "Sheng-Rong Song"
+  ],
+  "year": 2016,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2016/Chen3.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-209",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=26396",
+  "sha256": "30b42686c5317cc6426c49c25688ff34ccbd15df69e87808452f0e94346ac993",
+  "archive_authors": "Yu-Huai CHEN, Chia-Mei LIU, Ching-Huei KUO, Yu-Wei TSAI, Jyun-You WU, Sheng-Rong SONG",
+  "archive_title": "The Fluid Inclusion Study of Core in the Ilan Plain Geothermal System, Taiwan"
+}

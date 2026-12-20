@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:2386",
+  "version": "Published proceedings PDF",
+  "title": "New Evidence for a Magmatic Origin of Some Gases in The Geysers Geothermal Reservoir",
+  "authors": [
+    "A. H. Truesdell",
+    "B. M. Kennedy",
+    "M. A. Walters",
+    "F. D'Amore"
+  ],
+  "year": 1994,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1994/Truesdell.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-147, pp. 297–301",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2386",
+  "sha256": "ffe993f82153a9721e74b7a412c736e25b327c2cde4828fc1e619921dd72b06d",
+  "archive_authors": "A.H. Truesdell, B.M. Kennedy. M.A. Walters, F . D'Amore",
+  "archive_title": "New Evidence for a Magmatic Origin of Some Gases in The Geysers Geothermal Reservoir"
+}

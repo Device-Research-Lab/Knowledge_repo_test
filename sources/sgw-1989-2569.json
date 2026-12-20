@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:2569",
+  "version": "Published proceedings PDF",
+  "title": "A Solution to Proppant Dissolution in Hydrothermal Environments",
+  "authors": [
+    "J. A. Knox",
+    "J. D. Weaver"
+  ],
+  "year": 1989,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1989/Knox.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-122, pp. 297–302",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2569",
+  "sha256": "6d0d16fecc3fd84ba9190a1f891b1a6a84f00fe76495378913a0d4941202f66f",
+  "archive_authors": "J.A. Knox, J.D. Weaver",
+  "archive_title": "A Solution to Proppant Dissolution in Hydrothermal Environments"
+}

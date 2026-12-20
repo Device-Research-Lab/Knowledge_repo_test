@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:7168",
+  "version": "Published proceedings PDF",
+  "title": "The Chemical Stability of Bauxite and Quartz Sand Proppants Under Geothermal Conditions",
+  "authors": [
+    "Daniel Brinton",
+    "Kristie McLin",
+    "Joseph Moore"
+  ],
+  "year": 2011,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/brinton.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-191",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7168",
+  "sha256": "b36dc8b6d57f8648f3bc896cfc3e47508658a4ab52cb4e6953f0ac84f8be40e2",
+  "archive_authors": "Daniel Brinton, Kristie McLin, Joseph Moore",
+  "archive_title": "The Chemical Stability of Bauxite and Quartz Sand Proppants Under Geothermal Conditions"
+}

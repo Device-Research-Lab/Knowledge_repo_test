@@ -1,0 +1,26 @@
+{
+  "identifier": "IGAstandard:38358",
+  "version": "Published proceedings PDF",
+  "title": "Integrated Seismic Monitoring During 2025 Reservoir Stimulations at the Newberry EGS Field, Oregon",
+  "authors": [
+    "Nori Nakata",
+    "Chet Hopp",
+    "Parker Sprinkle",
+    "Michael E. Mann",
+    "Zhengfa Bi",
+    "Jinxiao Liu",
+    "Alain Bonneville",
+    "Gabrijel Grubac",
+    "Natalia Mychaluk",
+    "Laura N. Torres"
+  ],
+  "year": 2026,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2026/Nakata4.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 51st Workshop, SGP-TR-230, pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=38358",
+  "sha256": "2de9b22c65d341603e66f769e5b51f5e03116de31624d9bc795f56ffc76c2f02",
+  "archive_authors": "Nori NAKATA, Chet HOPP, Alain BONNEVILLE, Gabrijel GRUBAC, Natalia MYCHALUK, Laura N. TORRES",
+  "archive_title": "Integrated Seismic Monitoring During 2025 Reservoir Stimulations at the Newberry EGS Field, Oregon"
+}

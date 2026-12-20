@@ -1,0 +1,24 @@
+{
+  "identifier": "IGAstandard:3163",
+  "version": "Published proceedings PDF",
+  "title": "An Investigation of Wellbore Scaling at the Miravalles Geothermal Field, Costa Rica",
+  "authors": [
+    "S. K. Sanyal",
+    "J. R. McNitt",
+    "C. W. Klein",
+    "E. E. Granados"
+  ],
+  "year": 1985,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1985/Sanyal.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 10th Workshop, SGP-TR-84, pp. 37–44",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3163",
+  "sha256": "1ce98c2b11feed8246d1c0e443874dcfc3a5422b7bdede2aebbf153119f6e2a3",
+  "archive_authors": "S.K. Sanyal, J.R. McNitt, C.W. Klein, E.E. Granados",
+  "archive_title": "An Investigation of Wellbore Scaling at the Miravalles Geothermal Field, Costa Rica",
+  "aliases": [
+    "OSTI:892134",
+    "CONF-850107-14"
+  ]
+}

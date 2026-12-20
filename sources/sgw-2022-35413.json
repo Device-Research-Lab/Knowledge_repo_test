@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:35413",
+  "version": "Published proceedings PDF",
+  "title": "Hydro-Mechanical Modeling of Magma Injections in NE Sector of Mutnovsky Volcano (Kamchatka)",
+  "authors": [
+    "Alexey Kiryukhin",
+    "Noriyoshi Tsuchiya"
+  ],
+  "year": 2022,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2022/Kiryukhin.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 47th Workshop, SGP-TR-223, pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=35413",
+  "sha256": "5fae410e9001034231fa9241becef1c4fad5ea3d0e135039ad64c4aeb52e19cb",
+  "archive_authors": "Alexey KIRYUKHIN, Noriyoshi TSUCHIYA",
+  "archive_title": "Hydro-Mechanical Modeling of Magma Injections in NE Sector of Mutnovsky Volcano (Kamchatka)"
+}

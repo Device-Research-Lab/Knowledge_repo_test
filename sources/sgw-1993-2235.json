@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:2235",
+  "version": "Published proceedings PDF",
+  "title": "Review of Recent Development of the Kakkonda Deep Reservoir, Japan",
+  "authors": [
+    "Mineyuki Hanano",
+    "Morihiko Takanohashi"
+  ],
+  "year": 1993,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1993/Hanano.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 18th Workshop, SGP-TR-145, pp. 29–34",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2235",
+  "sha256": "24c9f455bd73e8e9be349ac07d6d58a250d3c64b5bedd6f205063dabf39680fb",
+  "archive_authors": "M. Hanano and M. Takanohashi",
+  "archive_title": "Review of Recent Development of the Kakkonda Deep Reservoir, Japan",
+  "aliases": [
+    "OSTI:888885",
+    "SGP-TR-145-5"
+  ]
+}

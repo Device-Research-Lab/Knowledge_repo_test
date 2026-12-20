@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:26370",
+  "version": "Published proceedings PDF",
+  "title": "Characterizing Microseismicity at the Newberry Volcano Geothermal Site Using PageRank",
+  "authors": [
+    "Ana C. Aguiar",
+    "Stephen C. Myers"
+  ],
+  "year": 2016,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2016/Aguiar.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 41st Workshop, SGP-TR-209, pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=26370",
+  "sha256": "5005dde00d8e1a3b2e4be721c257c38b598452e59bc7a0e401266d1cd76ed5b3",
+  "archive_authors": "Ana C. AGUIAR, Stephen C. MYERS",
+  "archive_title": "Characterizing Microseismicity at the Newberry Volcano Geothermal Site Using PageRank",
+  "aliases": [
+    "OSTI:1240988",
+    "LLNL-CONF-681917"
+  ]
+}

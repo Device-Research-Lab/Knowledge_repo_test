@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:359",
+  "version": "Published proceedings PDF",
+  "title": "The Fluid Inclusion And Mineralogic Record Of The Transition From Liquid- To Vapor-Dominated Conditions In The Geysers Geothermal System, California",
+  "authors": [
+    "Joseph N. Moore",
+    "Alan J. Anderson",
+    "Michael C. Adams",
+    "Roger D. Aines",
+    "David I. Norman",
+    "Mark A. Walters"
+  ],
+  "year": 1998,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1998/Moore.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-158, pp. 211–218",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=359",
+  "sha256": "5d1229b4792527540cba9fabd8c8db2cf401c275c5958489c4a0a8b9140fa6bb",
+  "archive_authors": "Joseph N. Moore, Alan J. Anderson, Michael C. Adams, Roger D. Aines, David I. Norman, Mark A. Walters",
+  "archive_title": "The Fluid Inclusion And Mineralogic Record Of The Transition From Liquid- To Vapor-Dominated Conditions In The Geysers Geothermal System, California"
+}

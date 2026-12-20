@@ -1,0 +1,26 @@
+{
+  "identifier": "IGAstandard:3481",
+  "version": "Published proceedings PDF",
+  "title": "Effect of Measured Wellhead Parameters and Well Scaling on the Computed Downhole Conditions in Cerro Prieto Wells",
+  "authors": [
+    "K. P. Goyal",
+    "C. W. Miller",
+    "M. J. Lippmann"
+  ],
+  "year": 1980,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1980/Goyal.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 6th Workshop, SGP-TR-50-19, pp. 130–138",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3481",
+  "sha256": "bde6a975a4fd7a5089692dc4fbc9c2ba3d3e870bce13845bfd1abbafb9ebb1df",
+  "archive_authors": "K. P. Goyal, C. W. Miller, M. J. Lippmann",
+  "archive_title": "Effect of Measured Wellhead Parameters and Well Scaling on the Computed Downhole Conditions in Cerro Prieto Wells",
+  "aliases": [
+    "OSTI:889108",
+    "SGP-TR-50-19",
+    "OSTI:6623387",
+    "LBL-11835",
+    "CONF-801233-4"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:753",
+  "version": "Published proceedings PDF",
+  "title": "Experiments on Silica Precipitation from Hydrothermal Solution and Utilization of Precipitated Material (Kamchatka, Russia)",
+  "authors": [
+    "V.V. Potapov",
+    "V.A. Gorbach",
+    "V.V. Taskin",
+    "S.A. Smyvalov",
+    "V.V. Kravchenko"
+  ],
+  "year": 2005,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2005/potapov.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-176",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=753",
+  "sha256": "0267137d8a31da6fe1499f03173880e99541ab25f2fbcc92c243a941031c4a8a",
+  "archive_authors": "Potapov V.V., Kornilova T.I., Ratchina T.I.",
+  "archive_title": "Experiments on Silica Precipitation from Hydrothermal Solution and Utilization of Precipitated Material (Kamchatka, Russia)"
+}

@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:28978",
+  "version": "Published proceedings PDF",
+  "title": "Wellbore Simulation to Model Calcite Deposition on the Ngatamariki Geothermal Field, NZ",
+  "authors": [
+    "George Allan",
+    "Justin Pogacnik",
+    "Farrell Siega",
+    "Simon Addison"
+  ],
+  "year": 2019,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2019/Allan.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 44th Workshop, SGP-TR-214, pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=28978",
+  "sha256": "d6e95c4fb270ee7ecc896b167ef6c9ca043ac9c50109a150a3668b2800b1d362",
+  "archive_authors": "George ALLAN, Justin POGACNIK, Farrell SIEGA, Simon ADDISON",
+  "archive_title": "Wellbore Simulation to Model Calcite Deposition on the Ngatamariki Geothermal Field, NZ"
+}

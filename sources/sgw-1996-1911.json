@@ -1,0 +1,24 @@
+{
+  "identifier": "IGAstandard:1911",
+  "version": "Published proceedings PDF",
+  "title": "Structural Interpretation of the Kakkonda Deep Geothermal Reservoir",
+  "authors": [
+    "Osamu Kobayashi",
+    "Norio Arihara",
+    "Mineyuki Hanano"
+  ],
+  "year": 1996,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1996/Kobayashi.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 21st Workshop, SGP-TR-151, pp. 67–72",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=1911",
+  "sha256": "e4204d3baf6f174cf99d2a67673a64d34f54a36d5f6aefbeaed74a389f1bebba",
+  "archive_authors": "0. Kobayashi, N. Arihara, M. Hanano",
+  "archive_title": "Structural Interpretation of the Kakkonda Deep Geothermal Reservoir",
+  "aliases": [
+    "OSTI:889713",
+    "OSTI:472059",
+    "SGP-TR-151-10"
+  ]
+}

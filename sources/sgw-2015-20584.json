@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:20584",
+  "version": "Published proceedings PDF",
+  "title": "Thermal-Hydrological-Mechanical-Chemical Modeling of the 2014 EGS Stimulation Experiment at Newberry Volcano, Oregon",
+  "authors": [
+    "Eric L. Sonnenthal",
+    "J. Torquil Smith",
+    "Trenton Cladouhos",
+    "Jihoon Kim",
+    "Li Yang"
+  ],
+  "year": 2015,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2015/Sonnenthal.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 40th Workshop, SGP-TR-204, pp. 1–5",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=20584",
+  "sha256": "00d709b749ee74da859205638873493771f40e8f9a69003eb4bb849c820a861b",
+  "archive_authors": "Eric SONNENTHAL, Torquil SMITH, Trenton CLADOUHOS",
+  "archive_title": "Thermal-Hydrological-Mechanical-Chemical Modeling of the 2014 EGS Stimulation Experiment at Newberry Volcano, Oregon"
+}

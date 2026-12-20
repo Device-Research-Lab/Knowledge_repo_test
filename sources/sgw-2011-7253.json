@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:7253",
+  "version": "Published proceedings PDF",
+  "title": "The Role of a Stress Model in Stimulation Planning at the Newberry Volcano EGS Demonstration Project",
+  "authors": [
+    "Trenton T. Cladouhos",
+    "Susan Petty",
+    "Owen Callahan",
+    "Will Osborn",
+    "Stephen Hickman",
+    "Nicholas Davatzes"
+  ],
+  "year": 2011,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2011/cladouhos.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 36th Workshop, SGP-TR-191, PDF pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7253",
+  "sha256": "8cf93e730fac6eb709e0206132c7fe39ab45b59b8f481e40725a10142eea33a7",
+  "archive_authors": "Trenton T. Cladouhos, Susan Petty, Owen Callahan, Will Osborn, Stephen Hickman and Nicholas Davatzes",
+  "archive_title": "The Role of a Stress Model in Stimulation Planning at the Newberry Volcano EGS Demonstration Project"
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:8343",
+  "version": "Published proceedings PDF",
+  "title": "Thermally Induced Permeability Reduction due to Particle Migration in Sandstones: The Effect of Temperature on Kaolinite Mobilisation and Aggregation",
+  "authors": [
+    "Esther Rosenbrand",
+    "Ida Lykke Fabricius",
+    "Hao Yuan"
+  ],
+  "year": 2012,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Rosenbrand.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 37th Workshop, SGP-TR-194, PDF pp. 1–9",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=8343",
+  "sha256": "6d8a00890c1a46531b99a11869653389387a7da03219bfaac60e5bfbe0274d2c",
+  "archive_authors": "Esther ROSENBRAND, Ida Lykke FABRICIUS, Hao YUAN",
+  "archive_title": "Thermally Induced Permeability Reduction due to Particle Migration in Sandstones: The Effect of Temperature on Kaolinite Mobilisation and Aggregation"
+}

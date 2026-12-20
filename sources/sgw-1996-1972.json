@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:1972",
+  "version": "Published proceedings PDF",
+  "title": "High Temperature Adsorption Measurements",
+  "authors": [
+    "R. Bertani",
+    "L. Parisi",
+    "R. Perini",
+    "B. Tarquini"
+  ],
+  "year": 1996,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1996/Bertani.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, pp. 523–529",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=1972",
+  "sha256": "d7f30b1196f660e844b8b17c7b06f582bd1fc2fbd354c66ac4146676b008d015",
+  "archive_authors": "R. Bertani, L. Parisi, R. Perini, B. Tarquini",
+  "archive_title": "High Temperature Adsorption Measurements"
+}

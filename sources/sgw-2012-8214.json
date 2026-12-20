@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:8214",
+  "version": "Published proceedings PDF",
+  "title": "Temperature Induced Dissolution or Precipitation in Geothermal Reservoirs and Their Effects on Pressure Transient Analysis",
+  "authors": [
+    "Serhat Akin"
+  ],
+  "year": 2012,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Akin.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 37th Workshop, SGP-TR-194, PDF pp. 1–7",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=8214",
+  "sha256": "cbe5ea9f11cf3b6c1ef77f92f811cf01b9692f16462298d3ee6686bfbb74fc78",
+  "archive_authors": "Serhat AKIN",
+  "archive_title": "Temperature Induced Dissolution or Precipitation In Geothermal Reservoirs and their Effects on Pressure Transient Analysis"
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:8279",
+  "version": "Published proceedings PDF",
+  "title": "Hydrothermal Carbonate Geochemistry of the Ngatamariki Subsurface Reservoir, New Zealand",
+  "authors": [
+    "Travis W. Horton",
+    "Lee Atkinson",
+    "Christopher Oze"
+  ],
+  "year": 2012,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Horton.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 37th Workshop, SGP-TR-194, PDF pp. 1–8",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=8279",
+  "sha256": "37e99ecbcb6c8a32abc3abdaaa492791554910b5cdd304ba6ca6d79b98029566",
+  "archive_authors": "Travis W. HORTON, Lee ATKINSON and Christopher OZE",
+  "archive_title": "Hydrothermal Carbonate Geochemistry of the Ngatamariki Subsurface Reservoir, New Zealand"
+}

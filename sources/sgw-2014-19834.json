@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:19834",
+  "version": "Published proceedings PDF",
+  "title": "Proppant Behavior Under Simulated Geothermal Reservoir Conditions",
+  "authors": [
+    "Clay G. Jones",
+    "Stuart F. Simmons",
+    "Joseph N. Moore"
+  ],
+  "year": 2014,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Jones1.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-202",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19834",
+  "sha256": "1798f6a005d5bec9f875e93369825580e07809cef7124a0b06bed461b49b15b9",
+  "archive_authors": "Clay JONES, Stuart SIMMONS and Joesph MOORE",
+  "archive_title": "Proppant Behavior Under Simulated Geothermal Reservoir Conditions"
+}

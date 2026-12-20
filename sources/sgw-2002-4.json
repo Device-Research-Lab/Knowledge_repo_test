@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:4",
+  "version": "Published proceedings PDF",
+  "title": "Effect of Calcite Scaling on Pressure Transient Analysis of Geothermal Wells",
+  "authors": [
+    "Serkan Arkan",
+    "Serhat Akin",
+    "Mahmut Parlaktuna"
+  ],
+  "year": 2002,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2002/Arkan.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 27th Workshop, SGP-TR-171, PDF pp. 1–6",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=4",
+  "sha256": "34e6eedfa91bb284a7a1d4062d2c5c1de4f048050116bdc4edffe34ce0f0870b",
+  "archive_authors": "Serkan Arkan, Serhat Akin, Mahmut Parlaktuna",
+  "archive_title": "EFFECT OF CALCITE SCALING ON PRESSURE TRANSIENT ANALYSIS OF GEOTHERMAL WELLS"
+}

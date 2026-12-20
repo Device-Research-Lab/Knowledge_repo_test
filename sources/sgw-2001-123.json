@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:123",
+  "version": "Published proceedings PDF",
+  "title": "Drillhole Geology and Hydrothermal Alteration of Well KJ-28 Krafla High-Temperature Area, NE-Iceland",
+  "authors": [
+    "Malik Sikander Bakht"
+  ],
+  "year": 2001,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2001/Bakht.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 26th Workshop, SGP-TR-168, PDF pp. 1–4",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=123",
+  "sha256": "6b4a438c96cea5f495f44b6518d27f3de1257a37dcd14e234e26a493dc01e119",
+  "archive_authors": "Malik Sikander Bakht",
+  "archive_title": "DRILLHOLE GEOLOGY AND HYDROTHERMAL ALTERATION OF WELL KJ- 28 KRAFLA HIGH-TEMPERATURE AREA, NE-ICELAND"
+}

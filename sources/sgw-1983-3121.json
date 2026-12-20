@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:3121",
+  "version": "Published proceedings PDF",
+  "title": "Effect of Scaling on Downhole Pressure Transient Data",
+  "authors": [
+    "Susan Petty"
+  ],
+  "year": 1983,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1983/Petty.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 9th Workshop, SGP-TR-74, pp. 217–220",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3121",
+  "sha256": "15242042682fae28599d631682d7d6039a330f7e61476a9a76a8ad4a4f5520af",
+  "archive_authors": "S. Petty",
+  "archive_title": "Effect of Scaling on Downhole Pressure Transient Data"
+}

@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:38354",
+  "version": "Published proceedings PDF",
+  "title": "Coupled THMC Flow-Through Experiments and Decision Analysis of Proppant Performance Under Utah FORGE EGS Conditions",
+  "authors": [
+    "Bruce Mutume",
+    "Ali Ettehadi",
+    "Terry Palisch",
+    "Wenming Dong"
+  ],
+  "year": 2026,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2026/Mutume2.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-230",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=38354",
+  "sha256": "9410065b5bcd8da59be709440aaede180a10b1b4d225bb6088890eff4b5e4191",
+  "archive_authors": "Bruce MUTUME, Ali ETTEHADI, Terry PALISCH, Wenming DONG",
+  "archive_title": "Coupled THMC Flow-Through Experiments and Decision Analysis of Proppant Performance Under Utah FORGE EGS Conditions"
+}

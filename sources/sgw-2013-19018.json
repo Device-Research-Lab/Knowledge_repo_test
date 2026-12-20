@@ -1,0 +1,22 @@
+{
+  "identifier": "IGAstandard:19018",
+  "version": "Published proceedings PDF",
+  "title": "Laboratory Experiments to Characterize Cation-Exchanging Tracer Behavior at Newberry Crater, OR",
+  "authors": [
+    "Cynthia Dean",
+    "Paul Reimus",
+    "Kevin Leecaster",
+    "Jeffrey Oates",
+    "Dennis Newell",
+    "Susan Petty"
+  ],
+  "year": 2013,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2013/Dean.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 38th Workshop, SGP-TR-198, pp. 1–5",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19018",
+  "sha256": "ac25d5262423fa3c1f7171acae65baefbf0aa120058276108cb812fcd3209f1e",
+  "archive_authors": "Cynthia DEAN, Paul REIMUS, Kevin LEECASTER, Dennis NEWELL, Peter ROSE, and Susan PETTY",
+  "archive_title": "Laboratory Experiments to Characterize Cation-Exchanging Tracer Behavior at Newberry Crater, OR"
+}

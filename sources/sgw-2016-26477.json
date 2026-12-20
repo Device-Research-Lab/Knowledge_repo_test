@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:26477",
+  "version": "Published proceedings PDF",
+  "title": "Long-term Sustainability of Fracture Conductivity in Geothermal Systems Using Proppants",
+  "authors": [
+    "Earl D. Mattson",
+    "Ghanashyam Neupane",
+    "Mitchell Plummer",
+    "Clay Jones",
+    "Joe Moore"
+  ],
+  "year": 2016,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2016/Mattson.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-209",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=26477",
+  "sha256": "f63a0fd2a8e5b5683b9c4c48c5dc1c0ef6041f219c32afe324732f45ecc8b6dc",
+  "archive_authors": "Earl D. MATTSON, Ghanashyam NEUPANE, Mitchell PLUMMER, Clay JONES and Joe MOORE",
+  "archive_title": "Long-term Sustainability of Fracture Conductivity in Geothermal Systems Using Proppants"
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:36472",
+  "version": "Published proceedings PDF",
+  "title": "Experiments on the Precipitation Behavior of Silicic Acid and Aluminum in Geothermal Water at the Olkaria Geothermal Field, Naivasha, Kenya",
+  "authors": [
+    "Edwin Wanyonyi",
+    "Kotaro Yonezu",
+    "Takushi Yokoyama",
+    "Mutinda Juma"
+  ],
+  "year": 2024,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2024/Wanyonyi.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-227",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=36472",
+  "sha256": "e6c72bdca8ea06cfe576f0e26a882105220877ad6dc6e6c661247bbe4b42725c",
+  "archive_authors": "Edwin WANYONYI, Kotaro YONEZU, Yokoyama TAKUSHI, and Mutinda JUMA"
+}
