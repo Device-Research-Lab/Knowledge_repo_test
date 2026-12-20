@@ -27,3 +27,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## Two routes to deep superheat
 
 [Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 3–4, Figs. 3–4) invokes deep drying by intrusion heating followed by cooling from above. [Allis and Shook (1999)](../papers/sgw-1999-272.md) (pp. 3–5, Figs. 4–6) produce a similar vertical arrangement by increasing pore volume at constant basal heat flux. Both allow incoming water to restrict the hot zone. A temperature profile alone therefore leaves the sequence ambiguous. Dated fracture openings relative to boiling and sealing would help test whether enough space opened before the transition. The 1999 authors compare their simulations with a separate 1993 paper by Truesdell and colleagues (pp. 4 and 6). The comparison with 1991 here is ours.
+
+## What a corroded quartz surface records
+
+[Moore et al. (1998)](../papers/sgw-1998-359.md) (pp. 2–3 and 6–8, Figs. 2–3) place dissolution and renewed growth near the top of a developing heat pipe. That supports a return path for condensate as in [Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 3–4). The textures alone cannot identify the trigger. [Allis and Shook (1999)](../papers/sgw-1999-272.md) (pp. 3–4, Fig. 4) generate counterflow without venting. Distinguishing that case from the venting proposed by Moore requires independent evidence of discharge or pore volume change during the same growth interval.

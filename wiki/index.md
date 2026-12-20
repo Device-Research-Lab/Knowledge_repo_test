@@ -41,6 +41,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## [Where does steam come from as reservoir pressure falls?](concepts/steam-storage.md)
 
+- [Moore et al. (1998)](papers/sgw-1998-359.md) — Why did quartz dissolve and then grow again at The Geysers?
 - [Allis and Shook (1999)](papers/sgw-1999-272.md) — Could dilation create a steam reservoir without venting at The Geysers?
 - [Truesdell (1991)](papers/sgw-1991-2313.md) — Why is the temperature jump so sharp in the northwest Geysers?
 - [Pruess and O’Sullivan (1992)](papers/sgw-1992-2293.md) — Why can suction speed liquid flow yet barely change steam recovery?

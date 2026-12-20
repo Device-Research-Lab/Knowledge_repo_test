@@ -109,3 +109,7 @@ Added [Truesdell (1991)](papers/sgw-1991-2313.md) and revised the [comparison](c
 ## 2026-12-20 · Two routes to deep superheat
 
 Added [Allis and Shook (1999)](papers/sgw-1999-272.md) and revised the [comparison](concepts/steam-storage.md) to distinguish observed extension from imposed pore volume growth.
+
+## 2026-12-20 · What a corroded quartz surface records
+
+Added [Moore et al. (1998)](papers/sgw-1998-359.md) and revised the [comparison](concepts/steam-storage.md) to distinguish quartz dissolution from renewed growth during boiling.
