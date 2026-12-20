@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:2631",
+  "version": "Published proceedings PDF",
+  "title": "Magma Energy Extraction",
+  "authors": [
+    "J. C. Dunn",
+    "A. Ortega",
+    "C. E. Hickox",
+    "T. Y. Chu",
+    "R. P. Wemple",
+    "R. F. Boehm"
+  ],
+  "year": 1987,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1987/Dunn.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2631"
+}

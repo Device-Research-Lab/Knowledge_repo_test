@@ -1,0 +1,17 @@
+---
+title: "Which observations justify drilling a superhot target?"
+---
+
+Lab synthesis · Locators count PDF pages from the first sheet.
+
+**A target needs evidence for both heat and transmissive pathways.** Kakkonda shows why a very hot conductive interval deserves separate treatment [Shigeno 2000](../papers/sgw-2000-256.md) (p. 7, conclusions). Quartz inclusions record past conditions [Blamey 2001](../papers/sgw-2001-126.md) (p. 5, conclusions). Neither measurement establishes a current flow rate.
+
+## Three ways to narrow the search
+
+1. **Resolve spatial scale.** Regional magnetic windows can average away a local anomaly [Okubo 2025](../papers/sgw-2025-38084.md) (p. 6, conclusions). At Newberry, new surveys [Pauling 2023](../papers/sgw-2023-35651.md) (pp. 5 and 7, conclusions) and later joint interpretation [Schultz 2024](../papers/sgw-2024-36440.md) (p. 17, joint interpretation) still leave competing explanations involving clays or brines. More measurements do not automatically make a fluid interpretation unique.
+2. **Follow the chemistry.** The Los Humeros deep target proposed in [Jolie 2018](../papers/sgw-2018-28214.md) (p. 8, superhot well concept) can now be compared with evidence for a northern prospect [Schill 2026](../papers/sgw-2026-38393.md) (p. 7, conclusions). Boron can reflect vapor partitioning [Stefánsson 2025](../papers/sgw-2025-38120.md) (pp. 5 and 8, field comparison and conclusions). Use sampling phase and charge balance when comparing with the multi-field dataset [Schill 2026](../papers/sgw-2026-38392.md) (p. 7, database conclusions).
+3. **Test the inference.** The inversion proposal [Kasahara 2019](../papers/sgw-2019-29025.md) (p. 5, concluding discussion) and a 264 °C fiber deployment [Kasahara 2019](../papers/sgw-2019-29024.md) (p. 5, conclusions) answer different questions about imaging and hardware. The characterization review [Chhun 2025](../papers/sgw-2025-37990.md) (p. 8, survey conclusions) identifies a shortage of validation data.
+
+**Decision for a drilling program.** For the Indonesian prospects [Mustika 2024](../papers/sgw-2024-36405.md) (p. 8, recommendations), ask which new observation could change a well location or capacity decision. The Newberry uncertainty analysis [Trainor-Guitton 2024](../papers/sgw-2024-36465.md) (p. 10, decision analysis) illustrates that decision logic. Compare the resulting prediction with [downhole constraints](deep-models.md).
+
+[Research index](../index.md)

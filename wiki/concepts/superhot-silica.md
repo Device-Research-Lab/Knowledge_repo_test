@@ -23,4 +23,8 @@ title: From a superhot well to silica on a wall
 
 **Proposed field test.** During one stable production interval, record pressure, temperature, flow and steam fraction at successive ports. Pair dissolved Si measurements with size-resolved particle collection and weigh deposits on coupons of known area and exposure. Analyze the solids so iron-bearing phases and pure silica are accounted for on a common elemental Si basis. Report sampling losses and uncertainty. How much material leaves as dust when the wall temperature changes at fixed inlet loading?
 
+## What the reservoir model adds
+
+The [quartz experiment and model](../papers/sgw-2025-38154.md) (PDF pp. 8–9, Figs. 9–10) predict a permeability loss near production while a region above injection becomes more permeable. This locates a possible subsurface sink upstream of the wall balance. The [IDDP-2 feed-zone compilation](../papers/sgw-2019-29107.md) (PDF p. 8) shows why separate intervals should be monitored. It concerns the same well as the earlier drilling report. See [deep models](deep-models.md) and [where flow is restricted](reactive-flow.md).
+
 [Compare mitigation evidence and rate definitions](silica-scaling.md) · [Home](../index.md)

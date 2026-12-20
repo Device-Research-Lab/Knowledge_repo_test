@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:3597",
+  "version": "Published proceedings PDF",
+  "title": "Simulation of Geothermal Reservoirs Including Changes in Porosity and Permeability Due to Silica-Water Reactions",
+  "authors": [
+    "Todd M.C. Li",
+    "J.W. Mercer",
+    "C.R. Faust",
+    "R.J. Greenfield"
+  ],
+  "year": 1978,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1978/Li.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=3597"
+}

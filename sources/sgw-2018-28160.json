@@ -1,0 +1,24 @@
+{
+  "identifier": "IGAstandard:28160",
+  "version": "Published proceedings PDF",
+  "title": "The First Results of the DESCRAMBLE Project",
+  "authors": [
+    "Ruggero BERTANI",
+    "Henrik Büsing",
+    "Stefan BUSKE",
+    "Andrea DINI",
+    "Magnus HJELSTUEN",
+    "Massimo LUCHINI",
+    "Adele MANZELLA",
+    "Roar NYBO",
+    "Wolfgang RABBEL",
+    "Luca SERNIOTTI",
+    "The DESCRAMBLE Science and Technology Team"
+  ],
+  "year": 2018,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2018/Bertani.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=28160"
+}

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:8275",
+  "version": "Published proceedings PDF",
+  "title": "Utilization of Chloride Bearing, Superheated Steam",
+  "authors": [
+    "Steindór Hjartarson",
+    "Guðrún Sævarsdóttir",
+    "Halldór Pálsson",
+    "Kristinn Ingason",
+    "Bjarni Pálsson",
+    "William Harvey"
+  ],
+  "year": 2012,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2012/Hjartarson.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=8275"
+}

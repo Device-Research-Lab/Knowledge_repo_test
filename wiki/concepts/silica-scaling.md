@@ -31,4 +31,8 @@ Use the same surface preparation and cleaning procedure, correct for corrosion a
 
 **Open question.** Does operating at higher separator pressure reduce total retained silica or move deposition downstream? [Olkaria inspections](../papers/chumari-2023.md) (§3) motivate a paired upstream and downstream test. They cannot establish the outcome for [superhot production](superhot-silica.md).
 
+## What the field cases add
+
+[Hellisheiði experiments](../papers/sgw-2011-7242.md) (PDF p. 5) highlight the difficulty of separating dilution from deposition. [Steel coupons](../papers/sgw-2016-26549.md) (PDF p. 9) suggest that lower silica coverage may coincide with more corrosion. Extend the proposed comparison to include a dilution tracer and substrate loss. See [scale diagnosis](scale-diagnosis.md) and [steam chemistry](steam-corrosion.md).
+
 [Home](../index.md)
