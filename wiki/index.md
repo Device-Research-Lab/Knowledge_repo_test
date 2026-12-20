@@ -119,6 +119,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Goyal et al. (1980)](papers/sgw-1980-3481.md) — How does scale location bias inferred bottomhole pressure at Cerro Prieto?
 - [Sanyal et al. (1985)](papers/sgw-1985-3163.md) — How could steady output conceal a restriction at Miravalles?
 - [Stănăşel et al. (2000)](papers/sgw-2000-259.md) — What grew on the Bors and Sacuieni test plates?
 - [Potter et al. (1980)](papers/sgw-1980-3505.md) — Could the plumbing explain permeability loss in hot sandstone?

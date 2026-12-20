@@ -145,3 +145,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A caliper locates narrowing while diffraction identifies the mineral
 
 [Sanyal et al. (1985)](../papers/sgw-1985-3163.md) (pp. 37–39 and 41, Fig. 2) located narrowing near a casing transition but recovered carbonate only at surface. [Stănăşel et al. (2000)](../papers/sgw-2000-259.md) (pp. 3–5, Figs. 4–5) identified carbonate phases on pipeline plates after about six months. Neither establishes mineral composition and hydraulic loss at the same downhole location. A decline in deliverable kg/s per day cannot be converted into deposit thickness per day without local geometry and a pressure–flow relation. Sample the restriction during cleaning and compare pre- and post-cleaning calipers at the same depths.
+
+## Pressure response depends on where the bore narrows
+
+[Goyal et al. (1980)](../papers/sgw-1980-3481.md) (pp. 135 and 138, Fig. 4) move a 200 m restriction along M-51 while holding wellhead conditions fixed. [Sanyal et al. (1985)](../papers/sgw-1985-3163.md) (pp. 37, 40–41 and 44, Figs. 2 and 7–8) locate narrowing by caliper at Miravalles and compare deliverable flow at selected absolute wellhead pressures. A modeled change in bottomhole pressure cannot be converted to a daily decline in kg/s without a reservoir inflow relation and a history of bore geometry. Align gauge and absolute pressure references, then compare repeat flow tests with caliper and flowing pressure profiles from the same period.
