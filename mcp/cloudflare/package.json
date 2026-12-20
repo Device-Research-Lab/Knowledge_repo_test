@@ -4,10 +4,13 @@
   "type": "module",
   "scripts": {
     "build": "python3 snapshot.py",
-    "test": "node --test worker.test.mjs",
+    "test": "node --test worker.test.mjs oauth.test.mjs",
     "deploy": "node deploy.mjs"
   },
   "devDependencies": {
     "wrangler": "4.176.0"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.5.0"
   }
 }

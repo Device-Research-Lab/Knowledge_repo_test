@@ -2,6 +2,21 @@
 
 The Worker serves `search_wiki`, `get_page`, and `get_source` over Streamable HTTP at `/mcp`. It serves only Git-tracked wiki Markdown and source JSON from the deployed revision. Results link to that revision. The package uses a single Worker and no paid bindings.
 
+## GitHub sign-in
+
+Deploy the lab authorization Worker `drl-mcp-auth-1504794036` first in the same account. The Worker entrypoint in this directory is `oauth.mjs`. It publishes discovery metadata and validates wiki tokens through the AUTH_SERVER service binding. The wiki receives no GitHub credentials. Its original shared reader token remains valid during migration and bypasses membership checks. Retire this fallback after all clients migrate.
+
+For a pilot, keep the old connection in place and add a separate OAuth alias without an Authorization header. Sign in using an active Device-Research-Lab GitHub membership.
+
+```sh
+codex mcp add lab-wiki-oauth --url https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp
+codex mcp login lab-wiki-oauth
+```
+
+In a fresh session check the tools for that specific alias and search for throughput. Confirm the returned revision matches the deployed SHA. For Claude Code, add the same URL with `claude mcp add --transport http lab-wiki-oauth https://lab-literature-wiki-mcp.drlab-mit.workers.dev/mcp` and authenticate via `/mcp`.
+
+If the rollout fails, restore the earlier wiki Worker version before detaching the service binding.
+
 ## Deploy from GitHub
 
 1. Keep the existing Cloudflare account, workers.dev subdomain, Worker name and /mcp path.
@@ -18,7 +33,7 @@ npm test
 npm run deploy
 ```
 
-## Connect from another project
+## Shared-token fallback for existing clients
 
 After deployment, set `DRL_MCP_TOKEN` in the Codex process environment using your approved secret manager. Register the actual Worker URL once.
 
