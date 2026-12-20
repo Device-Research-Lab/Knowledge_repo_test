@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:19859",
+  "version": "Published proceedings PDF",
+  "title": "Imaging the Newberry EGS Site Using Seismic Interferometry",
+  "authors": [
+    "Eric Matzel",
+    "Dennise Templeton",
+    "Anders Petersson",
+    "Meredith Goebel"
+  ],
+  "year": 2014,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2014/Matzel.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 39th Workshop, SGP-TR-202, pp. 1–4",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=19859",
+  "sha256": "0f517635ce1e59a1b00448aa48bfe6753392ec216489bd1427adc3af8d38c0ad",
+  "archive_authors": "Eric MATZEL, Dennise TEMPLETON, Anders PETERSSON, Meredith GOEBEL",
+  "archive_title": "Imaging the Newberry EGS Site Using Seismic Interferometry"
+}

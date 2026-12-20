@@ -269,3 +269,7 @@ Added [Malate et al. (1998)](papers/sgw-1998-356.md) and revised the [comparison
 ## 2026-12-20 · A warmer well can retain evidence of earlier cooling
 
 Added [Bakht (2001)](papers/sgw-2001-123.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish temperatures inferred from past alteration from temperatures estimated during well recovery.
+
+## 2026-12-20 · Comparing Newberry seismic surveys requires a common station list
+
+Added [Matzel et al. (2014)](papers/sgw-2014-19859.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish expanded seismic path coverage from improved earthquake detection.

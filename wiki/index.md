@@ -220,6 +220,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Matzel et al. (2014)](papers/sgw-2014-19859.md) — How much of the Newberry seismic signal did a 3D model reproduce?
 - [Kakkonda’s conductive root](papers/sgw-2000-256.md) — Shigeno 2000
 - [What quartz inclusions preserve](papers/sgw-2001-126.md) — Blamey 2001
 - [The GEMex target beneath Los Humeros](papers/sgw-2018-28214.md) — Jolie 2018

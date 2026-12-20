@@ -15,3 +15,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 **Decision for a drilling program.** For the Indonesian prospects [Mustika 2024](../papers/sgw-2024-36405.md) (p. 8, recommendations), ask which new observation could change a well location or capacity decision. The Newberry uncertainty analysis [Trainor-Guitton 2024](../papers/sgw-2024-36465.md) (p. 10, decision analysis) illustrates that decision logic. Compare the resulting prediction with [downhole constraints](deep-models.md).
 
 [Research index](../index.md)
+
+## Comparing Newberry seismic surveys requires a common station list
+
+[Matzel et al. (2014)](../papers/sgw-2014-19859.md) (pp. 1–3, Figs. 1–2) count 22 local stations for noise correlations, plus 12 regional stations. [Pauling et al. (2023)](../papers/sgw-2023-35651.md) (p. 5, seismic network history) describe a 15-station stimulation array with seven surface and eight borehole sensors. The restoration effort prioritized borehole sensors because surface records were noisy. The two counts may cover different networks. Match station identifiers, depths, operating dates and passbands before comparing event rates. Can a velocity anomaly still be recovered when both surveys use only shared paths? Even a repeatable anomaly needs independent temperature and flow measurements before drilling.
