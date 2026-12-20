@@ -59,3 +59,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## What rapid tracer returns establish at Kakkonda
 
 [Hanano and Takanohashi (1993)](../papers/sgw-1993-2235.md) (pp. 32–34, Fig. 8) infer pressure communication across reservoir levels and anticipate less reinjection cooling with steam-rich production. [Sato et al. (2005)](../papers/sgw-2005-757.md) (pp. 1–3, Tables 1–2 and Fig. 2) demonstrate transport from a deep injector to P-1 within hours. A fast path can persist even if operators have less water to reinject. The tracer test does not isolate the shallow contribution, which the model represents with additional inflow. Compare phase-specific returns with produced enthalpy through time before assigning a cooling date to first tracer arrival (pp. 4–6, Figs. 5–9).
+
+## Which Newberry measurements can be compared across wells?
+
+[Spielman and Finger (1998)](../papers/sgw-1998-375.md) (pp. 25–26, Table 1 and Fig. 7) inferred 0.26 mD for 23-22 by distributing pressure-derived flow capacity over the slotted interval. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 1–3, §2.1 and pressure plots) report about fourfold growth in injection rate during two weeks of stimulation at 55-29 under changing pressure. Multiplying the earlier permeability by four would conflate two wells, different completions and different observables. Estimate flow capacity at 55-29 before and after stimulation with comparable pressure tests and identify the active intervals separately.

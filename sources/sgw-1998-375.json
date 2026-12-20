@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:375",
+  "version": "Published proceedings PDF",
+  "title": "Well Test Results of Exploration Drilling at Newberry Crater, Oregon in 1995",
+  "authors": [
+    "Paul B. Spielman",
+    "John T. Finger"
+  ],
+  "year": 1998,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1998/Spielman.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 23rd Workshop, SGP-TR-158, pp. 21–26",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=375",
+  "sha256": "d749b270dcd036aa876e2ddcbee8e2529ee2e1dd8f6409173d6acfd8c8a9d8db",
+  "archive_authors": "Paul B. Spielman, John T. Finger",
+  "archive_title": "WELL TEST RESULTS OF EXPLORATION DRlLLlNC AT NEWBERRY CRATER, OREGON IN 1995"
+}

@@ -349,3 +349,7 @@ Added [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) and revised the [compar
 ## 2026-12-20 · What rapid tracer returns establish at Kakkonda
 
 Added [Sato et al. (2005)](papers/sgw-2005-757.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish first tracer detection at the test rate from predicted steam output under higher reinjection rates.
+
+## 2026-12-20 · Which Newberry measurements can be compared across wells?
+
+Added [Spielman and Finger (1998)](papers/sgw-1998-375.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish permeability estimated from pressure falloff from a later change in injection rate at another well.

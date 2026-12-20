@@ -229,6 +229,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Spielman and Finger (1998)](papers/sgw-1998-375.md) — Why did the hot Newberry exploration wells stop flowing?
 - [Sato et al. (2005)](papers/sgw-2005-757.md) — How fast did tracers return from deep reinjection at Kakkonda?
 - [Kobayashi et al. (1996)](papers/sgw-1996-1911.md) — How precisely can earthquakes locate the Kakkonda granite roof?
 - [Hanano and Takanohashi (1993)](papers/sgw-1993-2235.md) — How did Kakkonda wells produce so much steam from a low-permeability reservoir?
