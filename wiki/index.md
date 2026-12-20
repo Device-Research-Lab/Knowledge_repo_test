@@ -41,6 +41,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## [Where does steam come from as reservoir pressure falls?](concepts/steam-storage.md)
 
+- [Bertani et al. (1996)](papers/sgw-1996-1972.md) — Can Monteverdi cuttings support a fifteenfold steam inventory?
 - [Bertani et al. (1995)](papers/sgw-1995-2405.md) — How much does assumed water storage change the Monteverdi forecast?
 
 ## Field tests and mapping

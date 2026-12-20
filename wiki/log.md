@@ -89,3 +89,7 @@ Added [Chou et al. (2020)](papers/sgw-2020-29233.md) and revised the [comparison
 ## 2026-12-20 · Monteverdi power depends on assumed storage
 
 Added [Bertani et al. (1995)](papers/sgw-1995-2405.md) and revised the [comparison](concepts/steam-storage.md) to distinguish assumed storage from measurable release.
+
+## 2026-12-20 · What the Monteverdi measurements constrain
+
+Added [Bertani et al. (1996)](papers/sgw-1996-1972.md) and revised the [comparison](concepts/steam-storage.md) to distinguish measured uptake from extrapolated steam inventory.
