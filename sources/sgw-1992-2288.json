@@ -1,0 +1,17 @@
+{
+  "identifier": "IGAstandard:2288",
+  "version": "Published proceedings PDF",
+  "title": "Thermal and Chemical Evolution of The Geysers Geothermal System, California",
+  "authors": [
+    "J. N. Moore"
+  ],
+  "year": 1992,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1992/Moore.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-141, pp. 121–126",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=2288",
+  "sha256": "1529baba0a69e038bbc2cea3c29a3dfad93bd7f17283447d042d920078625fb7",
+  "archive_authors": "J. N. Moore",
+  "archive_title": "Thermal and Chemical Evolution of the Geysers Geothermal System, California"
+}

@@ -117,3 +117,7 @@ Added [Moore et al. (1998)](papers/sgw-1998-359.md) and revised the [comparison]
 ## 2026-12-20 · One age model behind two accounts
 
 Added [Hulen et al. (1997)](papers/sgw-1997-424.md) and revised the [comparison](concepts/steam-storage.md) to distinguish adularia precipitation from the inferred onset of steam domination.
+
+## 2026-12-20 · A sampling limit on evidence for dilution
+
+Added [Moore (1992)](papers/sgw-1992-2288.md) and revised the [comparison](concepts/steam-storage.md) to distinguish measured salinity from assigned lower bounds.

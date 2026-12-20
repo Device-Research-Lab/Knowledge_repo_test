@@ -35,3 +35,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## One age model behind two accounts
 
 [Hulen et al. (1997)](../papers/sgw-1997-424.md) (pp. 5–7, Fig. 5) give 260 °C as the endpoint of rapid cooling in model 2. [Moore et al. (1998)](../papers/sgw-1998-359.md) (p. 6, Boiling and the Timing of Mineralization) cite this work for cooling to 245 °C. Use 260 °C when reconstructing the original model and keep the 15 °C discrepancy visible. Both accounts rely on the same adularia history. The quartz textures add evidence for boiling, but the two papers do not provide independent dates for its onset.
+
+## A sampling limit on evidence for dilution
+
+[Moore (1992)](../papers/sgw-1992-2288.md) (pp. 3–5, Figs. 3–4) finds 0–0.4 wt% NaCl equivalent commonly in the caprock and only sporadically in the normal steam reservoir. [Moore et al. (1998)](../papers/sgw-1998-359.md) (pp. 2–3 and 7, Fig. 3) add a growth sequence at SB-15-D, where dilute inclusions follow quartz corrosion. That sequence strengthens the condensate interpretation locally. Testing how far condensate penetrated requires comparable sensitivity to salt-poor inclusions in the deeper samples and a way to correlate vein generations across wells.
