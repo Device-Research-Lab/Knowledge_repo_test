@@ -309,3 +309,7 @@ Added [Potter et al. (1980)](papers/sgw-1980-3505.md) and revised the [compariso
 ## 2026-12-20 · Calcite supersaturation can accompany aragonite deposition
 
 Added [Stănăşel et al. (2000)](papers/sgw-2000-259.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a calcite saturation prediction from the aragonite identified at Bors.
+
+## 2026-12-20 · A caliper locates narrowing while diffraction identifies the mineral
+
+Added [Sanyal et al. (1985)](papers/sgw-1985-3163.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish caliper evidence of narrowing from the inferred composition of the obstruction.

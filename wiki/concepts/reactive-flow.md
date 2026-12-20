@@ -141,3 +141,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Calcite supersaturation can accompany aragonite deposition
 
 [Stănăşel et al. (2000)](../papers/sgw-2000-259.md) (pp. 2–4, Figs. 2 and 4) found aragonite at Bors despite a wellhead calcite index above one. [Stănăşel et al. (2002)](../papers/sgw-2002-53.md) (pp. 3–4, Figs. 4 and 6 and conclusions) report an index above one at Felix and identify calcite in the pipes. The shared threshold indicates a driving force for calcite precipitation. It cannot select the carbonate crystal structure that will accumulate. Compare local plate temperatures, gas loss and saturation with respect to both phases before attributing the difference to water composition.
+
+## A caliper locates narrowing while diffraction identifies the mineral
+
+[Sanyal et al. (1985)](../papers/sgw-1985-3163.md) (pp. 37–39 and 41, Fig. 2) located narrowing near a casing transition but recovered carbonate only at surface. [Stănăşel et al. (2000)](../papers/sgw-2000-259.md) (pp. 3–5, Figs. 4–5) identified carbonate phases on pipeline plates after about six months. Neither establishes mineral composition and hydraulic loss at the same downhole location. A decline in deliverable kg/s per day cannot be converted into deposit thickness per day without local geometry and a pressure–flow relation. Sample the restriction during cleaning and compare pre- and post-cleaning calipers at the same depths.
