@@ -2,11 +2,12 @@ name: Literature wiki
 on:
   pull_request:
   push:
-    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   build:
+    if: github.event_name == 'pull_request' || github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,12 +19,13 @@ jobs:
       - run: python3 scripts/test_check.py
       - run: bash scripts/build.sh
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name == 'push' && vars.PUBLISH_WIKI == 'true'
+        if: github.event_name != 'pull_request' && vars.PUBLISH_WIKI == 'true'
         with:
           path: preview/Knowledge_repo_test
   deploy:
     needs: build
-    if: github.event_name == 'push' && github.ref_name == github.event.repository.default_branch && vars.PUBLISH_WIKI == 'true'
+    concurrency: github-pages
+    if: github.event_name != 'pull_request' && vars.PUBLISH_WIKI == 'true'
     permissions:
       pages: write
       id-token: write

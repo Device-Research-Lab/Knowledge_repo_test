@@ -37,7 +37,9 @@ The version lookup is an editorial stop condition. For example, `python3 scripts
 
 ## Owner release checklist
 
-1. Establish main as the default branch and submit the reviewed project through a pull request. For an empty remote, create the initial baseline first. Require review and the build check on main, prohibit direct pushes and bypass, and review workflow changes carefully.
-2. Confirm publication rights and visibility. Enable GitHub Actions and select GitHub Actions as the Pages source in Settings → Pages. Restrict the github-pages environment to main and add required reviewers where available.
-3. Set the Actions repository variable PUBLISH_WIKI to true only when ready. The next approved merge to main builds and deploys. Pull requests run read-only validation and a preview build. Only the deploy job receives Pages and OIDC write access. Branch protection enforces the merge requirement.
-4. Check the deployment URL, nested links, search and math on the live site. A rename or default branch change requires updating the workflow, build paths, smoke test and URLs.
+1. Require review and the build check on the default branch (currently `work`). Block direct pushes and bypass. Review publication rights and workflow changes before merging.
+2. Open [Pages settings](https://github.com/Device-Research-Lab/Knowledge_repo_test/settings/pages) and choose **GitHub Actions** as the build source. Restrict the github-pages environment to the default branch and add required reviewers where available.
+3. When ready for public release, create the [Actions repository variable](https://github.com/Device-Research-Lab/Knowledge_repo_test/settings/variables/actions) `PUBLISH_WIKI` with value `true`. After review and merge, use [Literature wiki → Run workflow](https://github.com/Device-Research-Lab/Knowledge_repo_test/actions/workflows/wiki.yml) on the default branch if the merge happened before enablement.
+4. Check the deployment URL, nested links, search and math. Subsequent default branch pushes rebuild and deploy while enabled. Set the variable to false to pause future releases. This leaves previously published content online.
+
+Pull requests only validate and build. The workflow follows the repository default branch automatically. Only the deployment job receives Pages and OIDC write access.
