@@ -265,3 +265,7 @@ Added [Stănăşel et al. (2002)](papers/sgw-2002-53.md) and revised the [compar
 ## 2026-12-20 · Similar power gains can accompany unequal injectivity changes
 
 Added [Malate et al. (1998)](papers/sgw-1998-356.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish production gains from changes in injectivity after treatment.
+
+## 2026-12-20 · A warmer well can retain evidence of earlier cooling
+
+Added [Bakht (2001)](papers/sgw-2001-123.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish temperatures inferred from past alteration from temperatures estimated during well recovery.

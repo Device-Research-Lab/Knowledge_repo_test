@@ -19,3 +19,7 @@ At [Chingshui](../papers/sgw-2018-28225.md) (pp. 2–3, Fig. 2), quartz veins co
 ## Checking for acid residue before mapping a spring
 
 [Cook et al. (2001)](../papers/sgw-2001-132.md) (pp. 2–3, Fig. 2c–d and p. 6) document truncated layers and diatoms in acid-altered material at Tikitere. Both can occur without a former chloride spring. [Lynne (2013)](../papers/sgw-2013-19079.md) (pp. 2–3, Figs. 1–3) identifies a more specific feature in established sinter, repeated convex layers inside individual columns. First check the host rock for corrosion and trace layers across clast boundaries. Apply the vent interpretation only where the deposit and its internal structure support it. Quartz can preserve those structures in some samples while obscuring them in others (Cook et al., p. 6).
+
+## A warmer well can retain evidence of earlier cooling
+
+[Bakht (2001)](../papers/sgw-2001-123.md) (PDF pp. 1–4, alteration zones and conclusions) uses mineral appearances to infer past temperatures in KJ-28. Quartz occurs across all four zones. [Lynne (2013)](../papers/sgw-2013-19079.md) (PDF pp. 1–3, Figs. 1–3) distinguishes former splash and pool settings by the internal texture preserved in quartzose sinter. Those surface temperature ranges describe water at deposition, while the borehole estimates are minimum mineral formation temperatures. Neither gives a current flow rate. At Krafla, compare repeat temperature and flow logs across the loss zone before interpreting the lost drilling fluid as evidence of sustained upflow.
