@@ -168,6 +168,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Can deliberate removal intercept silica before reinjection?](concepts/silica-recovery.md)
 
+- [Bakane (2013)](papers/sgw-2013-18990.md) — What silica output would the projected sales require?
 - [Gorbach et al. (2005)](papers/sgw-2005-754.md) — How well does conductivity predict treatment power at Mutnovskoye?
 - [Belova et al. (2009)](papers/sgw-2009-5525.md) — Which resins took up more boric acid from geothermal water?
 - [Potapov et al. (2005)](papers/sgw-2005-753.md) — How much silica remains after lime treatment at Mutnovskoye?

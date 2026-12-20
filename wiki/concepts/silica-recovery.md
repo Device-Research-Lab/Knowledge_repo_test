@@ -49,3 +49,7 @@ The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 
 ## Hot conductivity and electrocoagulation energy
 
 [Gorbach et al. (2005)](../papers/sgw-2005-754.md) (p. 6, Table 5b) and [Potapov et al. (2005)](../papers/sgw-2005-753.md) (p. 4, electrocoagulation discussion) give the same 1 A conductivities at 20, 99 and 130 °C. Treat these as one series. Potapov reports 0.0009–0.0033 kWh per kg of treated solution and 1.8–6.0 kWh per kg of precipitated silica. To compare runs, divide the energy per kg of feed by the kg of silica recovered per kg of that feed. The ranges alone do not pair yields with temperatures, and conductivity alone cannot establish the least expensive operating point.
+
+## Silica sales and product specifications
+
+[Bakane (2013)](../papers/sgw-2013-18990.md) (pp. 2–4, Table 1 and Fig. 5) uses a single silica price for Salton Sea and Coso. [Bourcier et al.](../papers/osti-894007.md) (pp. 4–6, Table 1) show why product specification matters at Mammoth Lakes. A dilute acid rinse raised silica from 98.09 to 99.63 wt% while arsenic fell from 450 to 162 ppm. Neither composition gives the fraction of feed silica that survived washing. For a site comparison, convert mg/L to mg/kg using brine density in kg/L, balance silica across washing and apply a price only to material meeting the intended specification.

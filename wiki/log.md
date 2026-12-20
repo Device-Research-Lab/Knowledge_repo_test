@@ -189,3 +189,7 @@ Added [Belova et al. (2009)](papers/sgw-2009-5525.md) and revised the [compariso
 ## 2026-12-20 · Hot conductivity and electrocoagulation energy
 
 Added [Gorbach et al. (2005)](papers/sgw-2005-754.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish measured conductivity from a viscosity-based estimate and separate liquid from vapor fractions.
+
+## 2026-12-20 · Silica sales and product specifications
+
+Added [Bakane (2013)](papers/sgw-2013-18990.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish projected gross silica sales from measured product quality.
