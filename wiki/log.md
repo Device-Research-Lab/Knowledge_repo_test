@@ -293,3 +293,7 @@ Added [Sonnenthal et al. (2015)](papers/sgw-2015-20584.md) and revised the [comp
 ## 2026-12-20 · Lithium delay depends on the water and temperature
 
 Added [Dean et al. (2013)](papers/sgw-2013-19018.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish temperature-dependent lithium retention from a change in fracture area.
+
+## 2026-12-20 · Heat supply changes what boiling tells us
+
+Added [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a high fraction vaporized from a high steam production rate.

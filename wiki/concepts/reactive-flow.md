@@ -125,3 +125,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Similar power gains can accompany unequal injectivity changes
 
 [Malate et al. (1998)](../papers/sgw-1998-356.md) (pp. 377–378, Tables 1–2) report similarly sized gains in production capacity despite a more than fivefold difference in the absolute injectivity gains at two producers. [Malate et al. (1999)](../papers/sgw-1999-294.md) (PDF p. 3, Tables 3–4) instead calculate injection capacity gains of 40 and 67 kg/s after soaking and treating OP-1RD and OP-2RD. Converting an injectivity index in L/s/MPa to mass flow requires a pressure difference and fluid density. Predicting electric output also requires production enthalpy and plant conversion data. The two studies cannot rank acid treatments by percentage gain alone.
+
+## Heat supply changes what boiling tells us
+
+[Truesdell (1979)](../papers/sgw-1979-3548.md) (p. 301) considers a stationary production front with no added heat. Bulk enthalpy can stay constant while silica concentrates in residual liquid. In the moving injection front of [Woods and Fitzgerald (1996)](../papers/sgw-1996-1959.md) (pp. 423–424, Eqs. 19 and 23), heat from ahead can instead vaporize almost the entire supply at low rates. The fraction of injected mass vaporized cannot be substituted for the steam fraction collected at a separator. Establish flow direction, heat input and the fraction of each phase recovered before using a discharge sample to estimate residual silica concentration.
