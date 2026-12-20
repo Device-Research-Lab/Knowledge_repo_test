@@ -329,3 +329,7 @@ Added [Ocampo et al. (1998)](papers/sgw-1998-365.md) and revised the [comparison
 ## 2026-12-20 · A slower decline can follow incomplete steam recovery
 
 Added [Ocampo-Díaz and Vaca-Serrano (2005)](papers/sgw-2005-782.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish steam recovered relative to startup from the subsequent rate of decline.
+
+## 2026-12-20 · Can surface scale trace a connection to deep granite?
+
+Added [Yanagisawa et al. (2002)](papers/sgw-2002-64.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish metal proportions in pipeline deposits from evidence of flow through deep granite.
