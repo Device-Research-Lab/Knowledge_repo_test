@@ -133,3 +133,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## A moving salt band can trail the boiling front
 
 [Woods and Fitzgerald (1996)](../papers/sgw-1996-1959.md) (pp. 422–424, Eqs. 8, 19 and 23) impose a radial supply and calculate the fraction of incoming liquid vaporized from heat transfer. [Tsypkin (2008)](../papers/sgw-2008-5268.md) (pp. 1–4, Figs. 1–4) imposes pressure at fixed temperature and tracks the fraction of pore volume filled by solid salt. The two fractions have different denominators. Even when boiling concentrates the liquid, later undersaturated feed can remove salt behind the leading front. To predict a restriction, pair the heat balance with a salt inventory and a measured permeability response. Converting well pressure to radial supply also requires flow geometry and mobility as the deposit evolves.
+
+## Check the iron source before fitting permeability loss
+
+[Potter et al. (1980)](../papers/sgw-1980-3505.md) (pp. 317–320, Fig. 1) measured partial recovery after interrupting flow in a steel system. Their $K/K_0$ uses a room-temperature baseline. [Tsypkin (2008)](../papers/sgw-2008-5268.md) (p. 2, Fig. 1 and permeability relation) assigns $k_2/k_0$ to a brine zone according to the fraction of pore space filled by salt. The sandstone curves give no solid volume fraction, and the suspected iron source lies upstream. Measure retained solid volume and its location under matched fluid and temperature conditions before fitting a salt model to a permeability decline.

@@ -301,3 +301,7 @@ Added [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) and revised the [co
 ## 2026-12-20 · A moving salt band can trail the boiling front
 
 Added [Tsypkin (2008)](papers/sgw-2008-5268.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish the disappearance of a model solution from measured loss of injectivity.
+
+## 2026-12-20 · Check the iron source before fitting permeability loss
+
+Added [Potter et al. (1980)](papers/sgw-1980-3505.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish flow-dependent iron fouling from a direct temperature effect on quartz sandstone.
