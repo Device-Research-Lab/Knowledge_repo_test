@@ -1,0 +1,23 @@
+{
+  "identifier": "IGAstandard:5525",
+  "version": "Published proceedings PDF",
+  "title": "Study of Sorption Extraction of Boron from the Geothermal Heat Carriers",
+  "authors": [
+    "T.P. Belova",
+    "B.E. Parshin",
+    "A.S. Latkin",
+    "O.A. Yakovishina",
+    "L.D. Zernova",
+    "T.I. Kornilova",
+    "T.I. Ratchina"
+  ],
+  "year": 2009,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2009/belova.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-187",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=5525",
+  "sha256": "b2356a558cea1e5cf6f1750981a9a6de2ca9e25c494eab4efefb8e9e521b66d8",
+  "archive_authors": "T.P. Belova, B.E Parshin, A.S.Latkin, O.A. Yakovishina, T.I. Kornilova, L.D. Zernova, T.I Ratchina,",
+  "archive_title": "Study of Sorption Extraction of Boron from the Geothermal Heat Carriers"
+}

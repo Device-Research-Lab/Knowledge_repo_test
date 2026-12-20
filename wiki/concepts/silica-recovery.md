@@ -41,3 +41,7 @@ The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 
 ## Calcium dose and residual silica in the Kamchatka lime tests
 
 [Potapov et al. (2005)](../papers/sgw-2005-753.md) (p. 4, Table 2) repeat values from [the 2002 report](../papers/sgw-2002-39.md) (pp. 3 and 5, Tables 3 and 6). At 20 °C with 100 mg/kg as CaO, both give 158.1 mg/kg residual total silica. The 2005 calcium column gives 71.4 mg/kg **added**, while 2002 gives 43.0 mg/kg **remaining**. Treat matching observations as one series. The untreated 718.8 mg/kg total silica entry appears under 96 °C in 2005 but at 20 °C in 2002. Confirm sampling temperature before using that baseline to calculate hot removal efficiency. The treated 96 °C results can still be compared directly across reports at 100 mg/kg as CaO.
+
+## Boron uptake alongside silica separation
+
+[Belova et al. (2009)](../papers/sgw-2009-5525.md) (pp. 2–3, Tables 1–2) report 1,180 and 96 mg/L as silicic acid in Mutnovsky and Pauzhetsky waters, respectively. The higher boric acid capacity of ASD-4-1p in the second water cannot be attributed to lower silica alone. [Belova (2011)](../papers/sgw-2011-7235.md) (p. 2, conclusions) describes silica precipitation in the anodic compartment at 0.005–0.02 m/min. To test this as pretreatment, track boron across both compartments before feeding the resin. Cell velocity requires channel area to yield volume per time, and batch mg/g requires a breakthrough curve to predict continuous recovery.

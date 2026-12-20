@@ -181,3 +181,7 @@ Added [Knox and Weaver (1989)](papers/sgw-1989-2569.md) and revised the [compari
 ## 2026-12-20 · Calcium dose and residual silica in the Kamchatka lime tests
 
 Added [Potapov et al. (2005)](papers/sgw-2005-753.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish calcium added with lime from calcium remaining after treatment.
+
+## 2026-12-20 · Boron uptake alongside silica separation
+
+Added [Belova et al. (2009)](papers/sgw-2009-5525.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish batch boric acid uptake from silica separation in a flowing cell.
