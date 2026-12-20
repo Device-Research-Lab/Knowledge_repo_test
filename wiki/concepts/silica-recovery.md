@@ -24,7 +24,7 @@ For the solid product, a rinse raised the reported silica fraction while leaving
 
 ## Compare accessible area with particle size
 
-[Potapov et al. 2011](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b) connect each liquid sample to a powder measurement. The coarsest sol yielded the largest specific area in this series. The [2010 drying study](../papers/sgw-2010-5689.md) (p. 6) asks whether particles enlarge during drying. That is a separate question. Doubling a light-scattering radius gives a hydrodynamic diameter, but it cannot predict internal pore area per gram. Keep the sample ID, size method and adsorption measurement together.
+[Potapov et al. 2011](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b) connect each liquid sample to a powder measurement. The coarsest sol yielded the largest specific area in this series. The [2010 drying study](../papers/sgw-2010-5689.md) (p. 6) asks whether particles enlarge during drying. That is a separate question. The 2010 Tables 2 and 4 (pp. 5–6) and 2011 Tables 3a–b reuse the UF17–UF20 measurements, so the two articles contribute one series here. Doubling a light-scattering radius gives a hydrodynamic diameter, but it cannot predict internal pore area per gram. Keep the sample ID, size method and adsorption measurement together.
 
 ## Convert sol volume to dry additive dose
 

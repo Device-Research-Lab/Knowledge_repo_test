@@ -56,12 +56,12 @@ Added [Verma (2000)](papers/sgw-2000-266.md) and revised the [comparison](concep
 
 ## 2026-12-20 · Compare accessible area with particle size
 
-Added [Potapov et al. (2011)](papers/sgw-2011-7231.md) and revised the [comparison](concepts/silica-recovery.md) to examine [Does a coarser silica sol produce less powder surface area?](papers/sgw-2011-7231.md)
+Added [Potapov et al. (2011)](papers/sgw-2011-7231.md) and revised the [comparison](concepts/silica-recovery.md) to compare the same four samples across two proceedings papers.
 
 ## 2026-12-20 · Convert sol volume to dry additive dose
 
-Added [Potapov et al. (2017)](papers/sgw-2017-27969.md) and revised the [comparison](concepts/silica-recovery.md) to examine [How much silica went into the Kamchatka kerbstones?](papers/sgw-2017-27969.md)
+Added [Potapov et al. (2017)](papers/sgw-2017-27969.md) and revised the [comparison](concepts/silica-recovery.md) to convert sol volume into a dry silica dose.
 
 ## 2026-12-20 · Separate production capacity from reuse evidence
 
-Added [Potapov et al. (2018)](papers/sgw-2018-28273.md) and revised the [comparison](concepts/silica-recovery.md) to examine [What throughput did the Mutnovsky silica module demonstrate?](papers/sgw-2018-28273.md)
+Added [Potapov et al. (2018)](papers/sgw-2018-28273.md) and revised the [comparison](concepts/silica-recovery.md) to distinguish module capacity from annual resource potential.
