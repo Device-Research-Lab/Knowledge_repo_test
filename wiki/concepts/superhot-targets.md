@@ -35,3 +35,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 ## The Newberry pressure contour is a comparison tool
 
 [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 3–4) compare an assumed 0.1 MPa overpressure contour at day 8.5 with preliminary event locations from the 2014 test. [Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 3–5, Figs. 4–5) show larger vertical than horizontal location uncertainty for 199 events from the earlier campaign. The earlier location errors cannot be assigned directly to the later events. Test several pressure contours against the 2014 location uncertainties and vary liner leakage before treating spatial overlap as evidence for a triggering pressure.
+
+## Lithium delay depends on the water and temperature
+
+[Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 4–5, Fig. 5) interpret low sodium and potassium in early Newberry flowback as water from the casing and higher values later as evidence of rock contact. [Dean et al. (2013)](../papers/sgw-2013-19018.md) (pp. 2–5, Tables 1 and 4, Figs. 3–4) deliberately changed the potassium content to limit scaling and observed increased lithium retention at higher temperature even with similar conservative breakthrough. A delay in pore volumes cannot by itself give square metres of fracture area. Separate casing water, constrain mixing with a conservative tracer and test exchange in the resulting fluid at reservoir temperature before attributing a change in delay to stimulation.

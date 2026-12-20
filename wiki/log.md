@@ -289,3 +289,7 @@ Added [Templeton et al. (2014)](papers/sgw-2014-19902.md) and revised the [compa
 ## 2026-12-20 · The Newberry pressure contour is a comparison tool
 
 Added [Sonnenthal et al. (2015)](papers/sgw-2015-20584.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a modeled flow response from a proposed pressure threshold for seismicity.
+
+## 2026-12-20 · Lithium delay depends on the water and temperature
+
+Added [Dean et al. (2013)](papers/sgw-2013-19018.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish temperature-dependent lithium retention from a change in fracture area.

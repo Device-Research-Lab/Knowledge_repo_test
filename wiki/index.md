@@ -220,6 +220,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Which observations justify drilling a superhot target?](concepts/superhot-targets.md)
 
+- [Dean et al. (2013)](papers/sgw-2013-19018.md) — Can room-temperature lithium tests calibrate Newberry fracture area?
 - [Sonnenthal et al. (2015)](papers/sgw-2015-20584.md) — Could shear dilation explain the 2014 injection increase at Newberry?
 - [Templeton et al. (2014)](papers/sgw-2014-19902.md) — How well can the Newberry network separate two earthquake swarms?
 - [Atkinson et al. (2017)](papers/sgw-2017-27850.md) — What does the 368 °C estimate at Mountain Home represent?
