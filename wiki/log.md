@@ -353,3 +353,7 @@ Added [Sato et al. (2005)](papers/sgw-2005-757.md) and revised the [comparison](
 ## 2026-12-20 · Which Newberry measurements can be compared across wells?
 
 Added [Spielman and Finger (1998)](papers/sgw-1998-375.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish permeability estimated from pressure falloff from a later change in injection rate at another well.
+
+## 2026-12-20 · Counting Newberry earthquakes and grouping their waveforms
+
+Added [Aguiar and Myers (2016)](papers/sgw-2016-26370.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish grouping existing events by waveform similarity from searching continuous records for additional earthquakes.

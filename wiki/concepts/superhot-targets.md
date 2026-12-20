@@ -63,3 +63,7 @@ At Kakkonda, [Yanagisawa et al. (2002)](../papers/sgw-2002-64.md) (pp. 2, 4–5,
 ## Which Newberry measurements can be compared across wells?
 
 [Spielman and Finger (1998)](../papers/sgw-1998-375.md) (pp. 25–26, Table 1 and Fig. 7) inferred 0.26 mD for 23-22 by distributing pressure-derived flow capacity over the slotted interval. [Sonnenthal et al. (2015)](../papers/sgw-2015-20584.md) (pp. 1–3, §2.1 and pressure plots) report about fourfold growth in injection rate during two weeks of stimulation at 55-29 under changing pressure. Multiplying the earlier permeability by four would conflate two wells, different completions and different observables. Estimate flow capacity at 55-29 before and after stimulation with comparable pressure tests and identify the active intervals separately.
+
+## Counting Newberry earthquakes and grouping their waveforms
+
+[Aguiar and Myers (2016)](../papers/sgw-2016-26370.md) (pp. 2–4, Figs. 2–5) search for links among 226 AltaRock events. [Templeton et al. (2014)](../papers/sgw-2014-19902.md) (pp. 1–2, §§2.1–2.2) start with 228 AltaRock and seven other local events, then identify 164 more in continuous records. An indirect waveform link adds a relationship between catalog entries. It does not add an earthquake to the count. Resolve the two-event difference in the AltaRock totals using origin times and catalog versions before measuring what fraction of the expanded catalog belongs to either family.
