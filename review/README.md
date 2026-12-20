@@ -4,13 +4,13 @@
 
 ## Silica and superhot resources
 
-[Browse 472 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (402) and OSTI (70). The remaining PDFs span 4,808 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
+[Browse 471 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (401) and OSTI (70). The remaining PDFs span 4,796 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
 
 [Read the comparison of three studies of metals in silica](../wiki/concepts/metals-in-silica.md). The first 69 titles in the queue match the silica or superhot resource vocabulary.
 
 ## Review progress on 2026-12-20
 
-28 studies moved into the wiki. All 1,472 remaining local PDFs matched their queued SHA-256 hashes (15,331 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
+29 studies moved into the wiki. All 1,471 remaining local PDFs matched their queued SHA-256 hashes (15,319 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
 
 **Citation holds.** These seven preprints request author permission before citation. Locate a published version or confirm permission before using results.
 
@@ -26,7 +26,7 @@
 
 ## Using the CSV
 
-Filter by `core_title_match` for title hits. The remaining 403 are broader leads from text screening, including reservoir studies. Superhot search terms include site names such as Krafla and Newberry and related terms such as magma. A match alone establishes neither temperature nor relevance to precipitation. Quartz may refer to host rock.
+Filter by `core_title_match` for title hits. The remaining 402 are broader leads from text screening, including reservoir studies. Superhot search terms include site names such as Krafla and Newberry and related terms such as magma. A match alone establishes neither temperature nor relevance to precipitation. Quartz may refer to host rock.
 
 `topic` gives the first matching group in this order — silica and quartz, superhot resources, scale and corrosion, geochemistry, reservoir processes. `open_page` targets the first PDF page with the most hits in that group, including cover sheets in the count. `term` gives a search phrase on that page. Use `other_matches` for other groups and their page numbers. Some viewers ignore page fragments. References, OCR errors and passing mentions can affect ranking.
 

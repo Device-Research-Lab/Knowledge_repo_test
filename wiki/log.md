@@ -105,3 +105,7 @@ Added [Pruess and O’Sullivan (1992)](papers/sgw-1992-2293.md) and revised the 
 ## 2026-12-20 · A steep thermal boundary beneath the steam zone
 
 Added [Truesdell (1991)](papers/sgw-1991-2313.md) and revised the [comparison](concepts/steam-storage.md) to distinguish reported thermal transitions from a proposed cooling history.
+
+## 2026-12-20 · Two routes to deep superheat
+
+Added [Allis and Shook (1999)](papers/sgw-1999-272.md) and revised the [comparison](concepts/steam-storage.md) to distinguish observed extension from imposed pore volume growth.

@@ -1,0 +1,18 @@
+{
+  "identifier": "IGAstandard:272",
+  "version": "Published proceedings PDF",
+  "title": "An Alternative Mechanism for the Formation of The Geysers Vapor-Dominated Reservoir",
+  "authors": [
+    "Rick Allis",
+    "G. Michael Shook"
+  ],
+  "year": 1999,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1999/Allis.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-162",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=272",
+  "sha256": "91fa32d4bdd86f035e75e60c3df554359768dbf9cdfc91551bf745fcbdb15744",
+  "archive_authors": "Rick Allis, G. Michael Shook",
+  "archive_title": "AN ALTERNATIVE MECHANISM FOR THE FORMATION OF THE GEYSERS VAPOR-DOMINATED RESERVOIR"
+}

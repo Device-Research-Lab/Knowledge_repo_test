@@ -23,3 +23,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## A steep thermal boundary beneath the steam zone
 
 [Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 1–4, Fig. 2 on p. 6) asks where returning condensate evaporates. A hot rock surface can supply heat without a continuous boiling layer underneath. [Pruess and O’Sullivan (1992)](../papers/sgw-1992-2293.md) (pp. 6–8, Figs. 4–8) ask how much liquid can remain within pores during drawdown. These mechanisms can coexist at different depths. Nearly equal pressures across the northwest Geysers transition leave the local pore inventory uncertain. A test would pair temperature and gas profiles with saturation measurements across that same interval.
+
+## Two routes to deep superheat
+
+[Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 3–4, Figs. 3–4) invokes deep drying by intrusion heating followed by cooling from above. [Allis and Shook (1999)](../papers/sgw-1999-272.md) (pp. 3–5, Figs. 4–6) produce a similar vertical arrangement by increasing pore volume at constant basal heat flux. Both allow incoming water to restrict the hot zone. A temperature profile alone therefore leaves the sequence ambiguous. Dated fracture openings relative to boiling and sealing would help test whether enough space opened before the transition. The 1999 authors compare their simulations with a separate 1993 paper by Truesdell and colleagues (pp. 4 and 6). The comparison with 1991 here is ours.
