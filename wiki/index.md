@@ -119,6 +119,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Tsypkin (2008)](papers/sgw-2008-5268.md) — Where can salt accumulate as injected brine boils?
 - [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) — When does slower injection vaporize more of each kilogram?
 - [Malate et al. (1998)](papers/sgw-1998-356.md) — Did the Bacman II well with the largest injectivity gain also gain the most power?
 - [Stănăşel et al. (2002)](papers/sgw-2002-53.md) — Why did Felix Spa report scale while the hotter Nufăr well did not?

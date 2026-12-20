@@ -297,3 +297,7 @@ Added [Dean et al. (2013)](papers/sgw-2013-19018.md) and revised the [comparison
 ## 2026-12-20 · Heat supply changes what boiling tells us
 
 Added [Woods and Fitzgerald (1996)](papers/sgw-1996-1959.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish a high fraction vaporized from a high steam production rate.
+
+## 2026-12-20 · A moving salt band can trail the boiling front
+
+Added [Tsypkin (2008)](papers/sgw-2008-5268.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish the disappearance of a model solution from measured loss of injectivity.

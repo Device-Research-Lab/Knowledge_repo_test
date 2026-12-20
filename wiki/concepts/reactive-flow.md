@@ -129,3 +129,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Heat supply changes what boiling tells us
 
 [Truesdell (1979)](../papers/sgw-1979-3548.md) (p. 301) considers a stationary production front with no added heat. Bulk enthalpy can stay constant while silica concentrates in residual liquid. In the moving injection front of [Woods and Fitzgerald (1996)](../papers/sgw-1996-1959.md) (pp. 423–424, Eqs. 19 and 23), heat from ahead can instead vaporize almost the entire supply at low rates. The fraction of injected mass vaporized cannot be substituted for the steam fraction collected at a separator. Establish flow direction, heat input and the fraction of each phase recovered before using a discharge sample to estimate residual silica concentration.
+
+## A moving salt band can trail the boiling front
+
+[Woods and Fitzgerald (1996)](../papers/sgw-1996-1959.md) (pp. 422–424, Eqs. 8, 19 and 23) impose a radial supply and calculate the fraction of incoming liquid vaporized from heat transfer. [Tsypkin (2008)](../papers/sgw-2008-5268.md) (pp. 1–4, Figs. 1–4) imposes pressure at fixed temperature and tracks the fraction of pore volume filled by solid salt. The two fractions have different denominators. Even when boiling concentrates the liquid, later undersaturated feed can remove salt behind the leading front. To predict a restriction, pair the heat balance with a salt inventory and a measured permeability response. Converting well pressure to radial supply also requires flow geometry and mobility as the deposit evolves.
