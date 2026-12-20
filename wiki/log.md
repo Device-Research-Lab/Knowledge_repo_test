@@ -333,3 +333,7 @@ Added [Ocampo-Díaz and Vaca-Serrano (2005)](papers/sgw-2005-782.md) and revised
 ## 2026-12-20 · Can surface scale trace a connection to deep granite?
 
 Added [Yanagisawa et al. (2002)](papers/sgw-2002-64.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish metal proportions in pipeline deposits from evidence of flow through deep granite.
+
+## 2026-12-20 · How can a deep well test a predicted circulation boundary?
+
+Added [Lippmann et al. (1997)](papers/sgw-1997-430.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish a predicted loss of fracture flow at Cerro Prieto from a measured conductive interval at Kakkonda.

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:430",
+  "version": "Published proceedings PDF",
+  "title": "What Will a 6 km Deep Well at Cerro Prieto Find?",
+  "authors": [
+    "M. J. Lippmann",
+    "A. H. Truesdell",
+    "H. Gutiérrez Puente"
+  ],
+  "year": 1997,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/1997/Lippmann.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-155, pp. 19–28",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=430",
+  "sha256": "be03f25609fbb703f1d51f20a991d3d06eab8489e3ce530a6d4e98aec45a86eb",
+  "archive_authors": "M.J. Lippmann, A.H. Truesdell, H. GutiCrrez Puente",
+  "archive_title": "WHAT WILL A 6 KM DEEP WELL AT CERRO PRIETO FIND?"
+}
