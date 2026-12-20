@@ -27,6 +27,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## Silica products from separated water
 
+- [Potapov et al. (2017)](papers/sgw-2017-27969.md) — How much silica went into the Kamchatka kerbstones?
 - [Potapov et al. (2011)](papers/sgw-2011-7231.md) — Does a coarser silica sol produce less powder surface area?
 
 ## Field tests and mapping

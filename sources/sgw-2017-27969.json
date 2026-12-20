@@ -1,0 +1,20 @@
+{
+  "identifier": "IGAstandard:27969",
+  "version": "Published proceedings PDF",
+  "title": "Research and Utilization of Silica from Hydrothermal Solution",
+  "authors": [
+    "Vadim V. Potapov",
+    "Denis S. Gorev",
+    "Elena V. Shunina",
+    "Svetlana V. Zubaha"
+  ],
+  "year": 2017,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2017/Potapov.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-212",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=27969",
+  "sha256": "dfaa78e0fa25c669158c6ccd90210bd2c75523589be91698d8fb75ef375d1703",
+  "archive_authors": "POTAPOV V.V., GOREV D.S., SHUNINA E.V., ZUBAHA S.V",
+  "archive_title": "Research and Utilization of Silica from Hydrothermal Solution"
+}

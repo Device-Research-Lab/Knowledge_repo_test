@@ -25,3 +25,7 @@ For the solid product, a rinse raised the reported silica fraction while leaving
 ## Compare accessible area with particle size
 
 [Potapov et al. 2011](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b) connect each liquid sample to a powder measurement. The coarsest sol yielded the largest specific area in this series. The [2010 drying study](../papers/sgw-2010-5689.md) (p. 6) asks whether particles enlarge during drying. That is a separate question. Doubling a light-scattering radius gives a hydrodynamic diameter, but it cannot predict internal pore area per gram. Keep the sample ID, size method and adsorption measurement together.
+
+## Convert sol volume to dry additive dose
+
+The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 115 g SiO₂ per litre of sol and 0.05% silica relative to cement mass. At that concentration, one tonne of cement requires 0.5 kg silica, or about 4.35 L of sol before losses. Include its water in the mix balance. Compare the [2016 sol study](../papers/sgw-2016-26505.md) (p. 5) only after matching dose and plasticizer. A single compressive strength does not measure durability under freeze–thaw cycles.
