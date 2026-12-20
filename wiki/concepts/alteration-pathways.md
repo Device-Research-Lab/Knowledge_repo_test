@@ -11,3 +11,7 @@ At [Tatun](../papers/sgw-2018-28230.md) (pp. 2–4, Figs. 2–6), the contrast r
 ## Test present flow
 
 A clay distribution in percent, an elemental map and apparent resistivity in Ω·m cannot be converted directly to discharge. Map lithology first, then repeat electrical profiles across wet and dry periods with simultaneous spring discharge, temperature and conductivity measurements. Stable mineral zoning alongside shifting conductivity would help separate past alteration from seasonal water movement. Compare the need to distinguish shallow and deep waters at [Tuchang](carbonate-control.md).
+
+## Reading a former vent in quartzose sinter
+
+At [Chingshui](../papers/sgw-2018-28225.md) (pp. 2–3, Fig. 2), quartz veins confined to metasandstone suggest formation during burial. [Lynne (2013)](../papers/sgw-2013-19079.md) (pp. 2–3, Figs. 1–3) shows why quartz can still preserve evidence of spring activity elsewhere. In a surface sinter sheet, repeated convex layers within columns can survive conversion to quartz and identify a former splash zone. Map the host and internal structure before assigning a vent. Date individual layers where possible, then test for current flow separately. A plant age in years and a surface temperature class in °C constrain different parts of that history (pp. 4–5, Figs. 5–7 and dating section).

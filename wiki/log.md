@@ -145,3 +145,7 @@ Added [Moller et al. (2007)](papers/sgw-2007-5098.md) and revised the [compariso
 ## 2026-12-20 · Shared observations in the Kamchatka polymerization studies
 
 Added [Gorbach et al. (2006)](papers/sgw-2006-3027.md) and revised the [comparison](concepts/silica-kinetics.md) to distinguish a salt addition experiment from a comparison between two fields.
+
+## 2026-12-20 · Reading a former vent in quartzose sinter
+
+Added [Lynne (2013)](papers/sgw-2013-19079.md) and revised the [comparison](concepts/alteration-pathways.md) to distinguish evidence of a former vent from evidence of present flow.

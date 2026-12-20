@@ -64,6 +64,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 [Mapping fluid pathways](concepts/alteration-pathways.md) compares mineral maps and electrical surveys.
 
+- [Lynne (2013)](papers/sgw-2013-19079.md) — Where was the vent when this sinter formed?
 - [Chia-Mei Liu et al. (2018)](papers/sgw-2018-28230.md) — How does andesite change near Tatun fumaroles?
 - [Ching-Huei Kuo et al. (2018)](papers/sgw-2018-28225.md) — Which Chingshui minerals trace thermal discharge?
 - [Yu. A. Manstein et al. (2008)](papers/sgw-2008-5294.md) — Do conductive zones reach the mud pots at Mutnovsky?
