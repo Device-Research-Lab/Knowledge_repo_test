@@ -33,3 +33,7 @@ Added 100 papers from 1975–2026. Separated laboratory reaction data from reser
 ## 2026-12-20 · Silica deposition and recovery
 
 Added [Downs](papers/osti-886849.md), [Bohlmann](papers/osti-7096233.md) and [Bourcier](papers/osti-894007.md). The [kinetics comparison](concepts/silica-kinetics.md) distinguishes growth from settling and cleaning time. The [recovery comparison](concepts/silica-recovery.md) separates concentration, yield and product purity.
+
+## 2026-12-20 · Metals in silica scale
+
+Compared [Menengai solids](papers/sgw-2025-37963.md), [Olkaria batch tests](papers/sgw-2024-36472.md) and [silica predictions](papers/sgw-2024-36364.md). The [comparison](concepts/metals-in-silica.md) distinguishes solid enrichment from dissolved concentration and predictive importance. The Olkaria reaction order remains unresolved.

@@ -19,6 +19,14 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 - [What must survive drilling and completion?](concepts/superhot-wells.md)
 - [What separates a heat resource from sustained production?](concepts/superhot-development.md)
 
+## Metals in silica scale
+
+[How to interpret iron and aluminum measurements](concepts/metals-in-silica.md) compares deposit chemistry, filtered water and model predictions.
+
+- [Auko et al. (2025)](papers/sgw-2025-37963.md) — Why is Menengai silencer scale rich in iron?
+- [Wanyonyi et al. (2024)](papers/sgw-2024-36472.md) — How fast does silica leave the filtrate at Olkaria?
+- [Juhri et al. (2024)](papers/sgw-2024-36364.md) — Can water chemistry predict silica loss in a batch test?
+
 ## Silica experiments and product recovery
 
 - [Downs et al. (1976)](papers/osti-886849.md) — Where quartz deposits during cooling

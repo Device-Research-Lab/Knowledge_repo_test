@@ -4,18 +4,13 @@
 
 ## Silica and superhot resources
 
-[Browse 497 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (427) and OSTI (70). The remaining PDFs span 4,961 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
+[Browse 494 candidate papers](geothermal-500.csv) collected on 2026-12-20 from Stanford's geothermal workshop archive (424) and OSTI (70). The remaining PDFs span 4,931 pages. All entries await editorial review. Quartz only builds the reviewed wiki.
 
-## Where to start
-
-The first 79 titles match the silica or superhot resource vocabulary. Start with these questions and use the linked PDF pages to check the authors' conclusions.
-
-- [Menengai silencer deposits, p. 8](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2025/Auko.pdf#page=8) — Which measurements distinguish the two deposits? Can solid composition establish a rate of deposition?
-- [Silicic acid polymerization, p. 7](https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2024/Juhri.pdf#page=7) — How do the authors distinguish polymerization from adsorption? What could confound the relationship with iron?
+[Read the comparison of the three newly reviewed papers](../wiki/concepts/metals-in-silica.md). The first 76 titles in the queue match the silica or superhot resource vocabulary.
 
 ## Review progress on 2026-12-20
 
-Three studies moved into the wiki. All 1,497 remaining local PDFs matched their queued SHA-256 hashes (15,484 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
+Six studies moved into the wiki. All 1,494 remaining local PDFs matched their queued SHA-256 hashes (15,454 pages across both lists). A text search of the first 4,500 characters of each extraction flagged the following notices. Scans and later pages may contain others. This screen does not establish publication status.
 
 **Citation holds.** These seven preprints request author permission before citation. Locate a published version or confirm permission before using results.
 
