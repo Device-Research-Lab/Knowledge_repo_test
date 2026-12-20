@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:27850",
+  "version": "Published proceedings PDF",
+  "title": "Petrographic and Thermal Evidence of High-Temperature Geothermal Activity from the MH-2B Slimhole, Western Snake River Plain, Idaho",
+  "authors": [
+    "Trevor A. Atkinson",
+    "Dennis L. Newell",
+    "John W. Shervais"
+  ],
+  "year": 2017,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2017/Atkinson.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, 42nd Workshop, SGP-TR-212, pp. 1–5",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=27850",
+  "sha256": "56c3ef2a4124a145f19dda5ccde518a8ddb64ac536c06d42e0c2a63759fd6a9b",
+  "archive_authors": "Trevor A. ATKINSON, Dennis L. NEWELL, John W. SHERVAIS",
+  "archive_title": "Petrographic and Thermal Evidence of High-Temperature Geothermal Activity from the MH-2B Slimhole, Western Snake River Plain, Idaho"
+}

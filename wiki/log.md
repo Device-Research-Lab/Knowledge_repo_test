@@ -277,3 +277,7 @@ Added [Matzel et al. (2014)](papers/sgw-2014-19859.md) and revised the [comparis
 ## 2026-12-20 · A thermal fluid entry can be better located than its heat source
 
 Added [Nielson et al. (2019)](papers/sgw-2019-29061.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish logged borehole temperatures from evidence for earlier boiling and modeled sill heating.
+
+## 2026-12-20 · Different temperatures at Mountain Home answer different questions
+
+Added [Atkinson et al. (2017)](papers/sgw-2017-27850.md) and revised the [comparison](concepts/superhot-targets.md) to distinguish measured homogenization temperatures from pressure-dependent trapping estimates.

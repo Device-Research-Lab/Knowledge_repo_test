@@ -23,3 +23,7 @@ Lab synthesis · Locators count PDF pages from the first sheet.
 ## A thermal fluid entry can be better located than its heat source
 
 [Nielson et al. (2019)](../papers/sgw-2019-29061.md) (pp. 1–3, §§2–3) locate thermal fluid at 1,745 m in MH-2 but infer the shallow sill from indirect evidence. At Krafla, [Bakht (2001)](../papers/sgw-2001-123.md) (PDF pp. 1, 3–4) interprets upflow near the depth where circulation loss ended cutting recovery. Mountain Home’s inclusion maximum and Krafla’s minimum mineral formation temperatures constrain different parts of the thermal history. Neither can substitute for a present temperature log. Would isolated flow tests at the inferred faults show sustained production at the measured temperatures?
+
+## Different temperatures at Mountain Home answer different questions
+
+[Atkinson et al. (2017)](../papers/sgw-2017-27850.md) (pp. 1–4, Figs. 2–4) report 140 °C artesian water at 1,745 m in MH-2B and a historical trapping estimate up to 368 °C. [Nielson et al. (2019)](../papers/sgw-2019-29061.md) (pp. 1–3, abstract, §2 and references) give a 150 °C maximum for MH-2 and cite a 2015 thesis for a 340 °C inclusion estimate. The common entry depth suggests related observations. The papers give different distances from MH-1, about 1.5 and 4 km respectively. Check well coordinates, borehole branches, sample identifiers and pressure corrections before pooling the records. The difference between the historical estimates cannot establish cooling over time.
