@@ -45,3 +45,7 @@ The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 
 ## Boron uptake alongside silica separation
 
 [Belova et al. (2009)](../papers/sgw-2009-5525.md) (pp. 2–3, Tables 1–2) report 1,180 and 96 mg/L as silicic acid in Mutnovsky and Pauzhetsky waters, respectively. The higher boric acid capacity of ASD-4-1p in the second water cannot be attributed to lower silica alone. [Belova (2011)](../papers/sgw-2011-7235.md) (p. 2, conclusions) describes silica precipitation in the anodic compartment at 0.005–0.02 m/min. To test this as pretreatment, track boron across both compartments before feeding the resin. Cell velocity requires channel area to yield volume per time, and batch mg/g requires a breakthrough curve to predict continuous recovery.
+
+## Hot conductivity and electrocoagulation energy
+
+[Gorbach et al. (2005)](../papers/sgw-2005-754.md) (p. 6, Table 5b) and [Potapov et al. (2005)](../papers/sgw-2005-753.md) (p. 4, electrocoagulation discussion) give the same 1 A conductivities at 20, 99 and 130 °C. Treat these as one series. Potapov reports 0.0009–0.0033 kWh per kg of treated solution and 1.8–6.0 kWh per kg of precipitated silica. To compare runs, divide the energy per kg of feed by the kg of silica recovered per kg of that feed. The ranges alone do not pair yields with temperatures, and conductivity alone cannot establish the least expensive operating point.

@@ -1,0 +1,19 @@
+{
+  "identifier": "IGAstandard:754",
+  "version": "Published proceedings PDF",
+  "title": "Physical and Chemical Characteristics of Hydrothermal Heat Carrier of Mutnovskoye Field",
+  "authors": [
+    "V.A. Gorbach",
+    "V.V. Potapov",
+    "V.V. Taskin"
+  ],
+  "year": 2005,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2005/gorbach.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-176",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=754",
+  "sha256": "ee2b8a85445c8844ff253531aee7c059f96f20504a7e273b44e31a39ec00628b",
+  "archive_authors": "Gorbach V.A., Potapov V.V.",
+  "archive_title": "Physical and Chemical Characteristics of Hydrothermal Heat Carrier of Mutnovskoye Field"
+}
