@@ -118,6 +118,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Where does precipitation actually restrict flow?](concepts/reactive-flow.md)
 
+- [Knox and Weaver (1989)](papers/sgw-1989-2569.md) — Why did Ottawa sand lose mass while the pack stayed permeable?
 - [Mutume et al. (2026)](papers/sgw-2026-38354.md) — How sensitive is the Utah FORGE proppant ranking to price?
 - [Mattson et al. (2016)](papers/sgw-2016-26477.md) — Which grains weakened after two months in geothermal brine?
 - [Jones et al. (2014)](papers/sgw-2014-19834.md) — When did Raft River water cement the proppant pack?

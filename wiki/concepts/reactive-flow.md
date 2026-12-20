@@ -49,3 +49,7 @@ Compare paired inlet and outlet mass balances with interval pressure tests and f
 ## Sieve thresholds and the price of avoiding fines
 
 [Mutume et al. (2026)](../papers/sgw-2026-38354.md) (pp. 2–3 and 7, Table 3) report no ceramic fines in their <140-mesh category after hot flow under load. [Mattson et al. (2016)](../papers/sgw-2016-26477.md) (pp. 2–5, Figs. 4–5) found more material passing 30 mesh when they crushed kryptospheres after brine exposure. Coarser fragments can pass one sieve and remain on the other. The grade, fluid and stress histories also need matching. Compare full retained mass distributions and measure pressure drop at a common flow rate before converting either result to conductivity loss. Mutume's decision score includes price (p. 8, Table 4), so it cannot supply that conversion.
+
+## Mass loss and permeability in alkaline gravel packs
+
+[Knox and Weaver (1989)](../papers/sgw-1989-2569.md) (pp. 2–5, Table II and Fig. 2) found little evidence of fines in dissolving Ottawa sand and retained permeability under hot alkaline flow. [Mutume et al. (2026)](../papers/sgw-2026-38354.md) (pp. 2–3 and 7, Table 3) report about 22% fines for FORGE sand under 2,000–6,000 psi closure stress at 200 °C. The older 60 psi pressure difference drove flow and cannot stand in for that mechanical load. Nor can net mass missing from a cell be compared directly with the fraction recovered below a sieve cutoff. A matched test needs the same sand and feed, separate dissolved and particulate balances, and concurrent aperture and pressure measurements.

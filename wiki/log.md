@@ -173,3 +173,7 @@ Added [Mattson et al. (2016)](papers/sgw-2016-26477.md) and revised the [compari
 ## 2026-12-20 · Sieve thresholds and the price of avoiding fines
 
 Added [Mutume et al. (2026)](papers/sgw-2026-38354.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish sieved fines and a weighted purchasing decision from hydraulic conductivity loss.
+
+## 2026-12-20 · Mass loss and permeability in alkaline gravel packs
+
+Added [Knox and Weaver (1989)](papers/sgw-1989-2569.md) and revised the [comparison](concepts/reactive-flow.md) to distinguish mass exported from a pack from permeability retained during alkaline flow.
