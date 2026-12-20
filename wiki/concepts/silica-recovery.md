@@ -33,3 +33,7 @@ The [kerbstone trial](../papers/sgw-2017-27969.md) (pp. 2–3, Table 2) reports 
 ## Separate production capacity from reuse evidence
 
 [The 2018 module report](../papers/sgw-2018-28273.md) (pp. 2–3) gives daily silica mass for ultrafiltration and hourly liquid volume for drying. Matching the units requires a simultaneous inlet concentration, operating hours and solids yield. The annual resource estimate cannot stand in for measured powder production. The concrete strength ranges on pp. 5–6 match [the 2016 report](../papers/sgw-2016-26505.md) (p. 5). Count them once unless distinct runs can be identified. The [2017 kerbstones](../papers/sgw-2017-27969.md) (p. 3) used one fortieth of the silica dose per cement mass, so they offer no matched replication either.
+
+## Repeated membrane data and a wider sol range
+
+[Potapov et al. (2008)](../papers/sgw-2008-5263.md) (pp. 3–4, Tables 1 and 3–5) and [the 2009 report](../papers/sgw-2009-5546.md) (pp. 2–4, Tables 1b and 3–5) give the same two ultrafiltration energy pairs, best precipitate purity and lithium concentration sequence. Count those results once unless run records establish replication. The reported upper sol concentration moves from 152.5 to 200 g/L. Without matched feed and operating histories, the wider range cannot establish an efficiency gain. The 2009 tables lack the UF17–UF20 identifiers used in [the later powder series](../papers/sgw-2011-7231.md) (p. 4, Tables 3a–b), leaving sample continuity unresolved.

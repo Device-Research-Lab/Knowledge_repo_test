@@ -157,6 +157,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ### [Can deliberate removal intercept silica before reinjection?](concepts/silica-recovery.md)
 
+- [Potapov et al. (2009)](papers/sgw-2009-5546.md) — What did ultrafiltration retain in Mutnovsky water?
 - [Electrical demand of silica recovery](papers/sgw-2001-166.md) — Potapov 2001
 - [Aging before separation](papers/sgw-2002-39.md) — Potapov 2002
 - [Choosing an extraction process](papers/sgw-2006-3026.md) — Potapov 2006

@@ -1,0 +1,21 @@
+{
+  "identifier": "IGAstandard:5546",
+  "version": "Published proceedings PDF",
+  "title": "Experiments on Silica Concentration in Hydrothermal Solutions by Ultrafiltration",
+  "authors": [
+    "V. V. Potapov",
+    "V. A. Gorbach",
+    "V. N. Kashpura",
+    "A. A. Ermachihin",
+    "E. V. Shunina"
+  ],
+  "year": 2009,
+  "status": "Published",
+  "full_text": "https://pangea.stanford.edu/ERE/pdf/IGAstandard/SGW/2009/potapov.pdf",
+  "retrieved": "2026-12-20",
+  "venue": "Proceedings, Workshop on Geothermal Reservoir Engineering, Stanford University, SGP-TR-187, English translation by I. V. Maslovskaya",
+  "record": "https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=5546",
+  "sha256": "125205c2bb55cb92195350e51fc91a908bd17955e378436e3df9fa6217960511",
+  "archive_authors": "Potapov V.V., Gorbach V.A., Kashpura V.N., Ermachihin A.A., Shunina E.V., translated by Maslovskaya I.V.",
+  "archive_title": "Experiments on Silica Concentration in Hydrothermal Solutions by Ultrafiltration"
+}
