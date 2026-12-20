@@ -113,3 +113,7 @@ Added [Allis and Shook (1999)](papers/sgw-1999-272.md) and revised the [comparis
 ## 2026-12-20 · What a corroded quartz surface records
 
 Added [Moore et al. (1998)](papers/sgw-1998-359.md) and revised the [comparison](concepts/steam-storage.md) to distinguish quartz dissolution from renewed growth during boiling.
+
+## 2026-12-20 · One age model behind two accounts
+
+Added [Hulen et al. (1997)](papers/sgw-1997-424.md) and revised the [comparison](concepts/steam-storage.md) to distinguish adularia precipitation from the inferred onset of steam domination.

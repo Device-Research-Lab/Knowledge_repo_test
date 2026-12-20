@@ -31,3 +31,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## What a corroded quartz surface records
 
 [Moore et al. (1998)](../papers/sgw-1998-359.md) (pp. 2–3 and 6–8, Figs. 2–3) place dissolution and renewed growth near the top of a developing heat pipe. That supports a return path for condensate as in [Truesdell (1991)](../papers/sgw-1991-2313.md) (pp. 3–4). The textures alone cannot identify the trigger. [Allis and Shook (1999)](../papers/sgw-1999-272.md) (pp. 3–4, Fig. 4) generate counterflow without venting. Distinguishing that case from the venting proposed by Moore requires independent evidence of discharge or pore volume change during the same growth interval.
+
+## One age model behind two accounts
+
+[Hulen et al. (1997)](../papers/sgw-1997-424.md) (pp. 5–7, Fig. 5) give 260 °C as the endpoint of rapid cooling in model 2. [Moore et al. (1998)](../papers/sgw-1998-359.md) (p. 6, Boiling and the Timing of Mineralization) cite this work for cooling to 245 °C. Use 260 °C when reconstructing the original model and keep the 15 °C discrepancy visible. Both accounts rely on the same adularia history. The quartz textures add evidence for boiling, but the two papers do not provide independent dates for its onset.
