@@ -121,3 +121,7 @@ Added [Hulen et al. (1997)](papers/sgw-1997-424.md) and revised the [comparison]
 ## 2026-12-20 · A sampling limit on evidence for dilution
 
 Added [Moore (1992)](papers/sgw-1992-2288.md) and revised the [comparison](concepts/steam-storage.md) to distinguish measured salinity from assigned lower bounds.
+
+## 2026-12-20 · Where leaching preceded mineral filling
+
+Added [Sternfeld and Walters (1989)](papers/sgw-1989-2582.md) and revised the [comparison](concepts/steam-storage.md) to distinguish quartz fraction from net silica addition.

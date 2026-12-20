@@ -41,6 +41,7 @@ The ten reviews below connect 100 Stanford workshop papers. They include experim
 
 ## [Where does steam come from as reservoir pressure falls?](concepts/steam-storage.md)
 
+- [Sternfeld and Walters (1989)](papers/sgw-1989-2582.md) — Does bleached graywacke mark the former steam reservoir roof?
 - [Moore (1992)](papers/sgw-1992-2288.md) — Did dilute water reach the hottest parts of The Geysers?
 - [Hulen et al. (1997)](papers/sgw-1997-424.md) — When did the SB-15-D vein cool through 290 °C?
 - [Moore et al. (1998)](papers/sgw-1998-359.md) — Why did quartz dissolve and then grow again at The Geysers?

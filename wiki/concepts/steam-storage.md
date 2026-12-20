@@ -39,3 +39,7 @@ A production curve alone cannot tell us how much water rock surfaces retain. Com
 ## A sampling limit on evidence for dilution
 
 [Moore (1992)](../papers/sgw-1992-2288.md) (pp. 3–5, Figs. 3–4) finds 0–0.4 wt% NaCl equivalent commonly in the caprock and only sporadically in the normal steam reservoir. [Moore et al. (1998)](../papers/sgw-1998-359.md) (pp. 2–3 and 7, Fig. 3) add a growth sequence at SB-15-D, where dilute inclusions follow quartz corrosion. That sequence strengthens the condensate interpretation locally. Testing how far condensate penetrated requires comparable sensitivity to salt-poor inclusions in the deeper samples and a way to correlate vein generations across wells.
+
+## Where leaching preceded mineral filling
+
+[Sternfeld and Walters (1989)](../papers/sgw-1989-2582.md) (pp. 2–6, Table I and Fig. 3) infer acid attack before filling of cavities and again after boiling. The later [Moore et al. (1998)](../papers/sgw-1998-359.md) study (pp. 1–3, Fig. 3 and pp. 7–8) cites the same 15-of-19 survey, then identifies corrosion within a growing quartz crystal at SB-15-D. That internal surface adds evidence for interrupted growth at one site. The repeated well count supplies no second survey, and correlating individual dissolution episodes still requires matching vein generations.
